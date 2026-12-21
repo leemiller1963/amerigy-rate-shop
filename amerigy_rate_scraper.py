@@ -10,6 +10,7 @@ Outputs rates.json for the shop.amerigyenergy.com page.
 """
 
 import json
+import re
 import requests
 import time
 from datetime import datetime, timezone
@@ -180,6 +181,65 @@ SUPPLIER_CONFIG = {
 }
 
 
+# ── PRICE-POINT HELPERS ───────────────────────────────────────────────────────
+# Each plan carries the all-in price (¢/kWh, delivery included) at 500, 1000 and
+# 2000 kWh. The shop page uses the three points to estimate a bill at any usage
+# and to flag plans whose price swings with usage (bill credits, minimum-usage fees).
+
+def cents(v, decimal_if_below=None):
+    """Parse '14.5¢', '14.5', 0.145 etc. into cents per kWh (float) or None."""
+    if v is None:
+        return None
+    try:
+        x = float(str(v).replace("¢", "").replace("$", "").strip())
+    except (ValueError, TypeError):
+        return None
+    if x <= 0:
+        return None
+    if decimal_if_below is not None and x < decimal_if_below:
+        x *= 100
+    return round(x, 2)
+
+
+def usage_sensitive(p500, p1000, p2000):
+    """True when the bill is not a straight line in usage (credits, tiers, minimum fees)."""
+    if not (p500 and p1000 and p2000):
+        return False
+    b5, b10, b20 = p500 * 5, p1000 * 10, p2000 * 20       # dollars at each usage
+    slope = (b20 - b10) / 1000.0
+    fixed = b10 - 1000 * slope
+    predicted_b5 = fixed + 500 * slope
+    return fixed < -1 or abs(predicted_b5 - b5) > 3.0
+
+
+def money(v):
+    try:
+        x = float(str(v).replace("$", "").replace(",", "").strip())
+    except (ValueError, TypeError):
+        return None
+    return x
+
+
+def clean_url(u):
+    u = (u or "").strip()
+    if not u.lower().startswith("http"):
+        return ""
+    # Chariot returns links on a private network address that customers can't open
+    if re.match(r"https?://(10\.|172\.(1[6-9]|2\d|3[01])\.|192\.168\.)", u):
+        return ""
+    return u
+
+
+def add_points(plan, p500, p1000, p2000, etf="", efl="", tos="", yrac=""):
+    plan["p500"], plan["p1000"], plan["p2000"] = p500, p1000, p2000
+    plan["usage_sensitive"] = usage_sensitive(p500, p1000, p2000)
+    plan["etf"] = etf or ""
+    plan["efl_url"] = clean_url(efl)
+    plan["tos_url"] = clean_url(tos)
+    plan["yrac_url"] = clean_url(yrac)
+    return plan
+
+
 def match_supplier(company_name):
     """Match a Power to Choose company_name to our supplier config."""
     cn = (company_name or "").lower().strip()
@@ -232,12 +292,15 @@ def fetch_bkv_plans():
                     renewable = int(float(p.get("Renewable", 0)))
                 except (ValueError, TypeError):
                     renewable = 0
-                plans.append({
+                etf = money(p.get("ETF"))
+                plans.append(add_points({
                     "supplier": "BKV Energy", "term": term, "rate": rate,
                     "renewable_pct": renewable, "enroll_url": enroll, "logo": logo,
                     "service_area": mapped, "plan_name": p.get("Title", ""),
                     "source": "bkv_api",
-                })
+                }, cents(p.get("kWh500")), cents(p.get("kWh1000")), cents(p.get("kWh2000")),
+                   etf=(f"${etf:,.0f}" if etf else ""),
+                   efl=p.get("EFL"), tos=p.get("TOS"), yrac=p.get("YRAC")))
                 area_plans += 1
         print(f"  BKV {area_key}: {area_plans} plans")
 
@@ -304,12 +367,15 @@ def fetch_chariot_plans():
                     renewable = int(float(p.get("Renewable", 0)))
                 except (ValueError, TypeError):
                     renewable = 100
-                plans.append({
+                etf = money(p.get("ETF"))
+                plans.append(add_points({
                     "supplier": "Chariot Energy", "term": term, "rate": rate,
                     "renewable_pct": renewable, "enroll_url": enroll, "logo": logo,
                     "service_area": mapped, "plan_name": p.get("Title", ""),
                     "source": "chariot_api",
-                })
+                }, cents(p.get("kWh500")), cents(p.get("kWh1000")), cents(p.get("kWh2000")),
+                   etf=(f"${etf:,.0f}" if etf else ""),
+                   efl=p.get("EFL"), tos=p.get("TOS"), yrac=p.get("YRAC")))
                 area_count += 1
         print(f"  Chariot {area_key}: {area_count} plans")
 
@@ -376,7 +442,12 @@ def fetch_atlantic_plans():
                 renewable = int(float(o.get("renewable_percent", 0)))
             except (ValueError, TypeError):
                 renewable = 0
-            plans.append({
+            fee = money(o.get("cancellation_fee_amount"))
+            ftype = (o.get("cancellation_fee_type") or "").lower()
+            etf = ""
+            if fee:
+                etf = f"${fee:,.0f} per month left" if "month" in ftype else f"${fee:,.0f}"
+            plans.append(add_points({
                 "supplier":      "Atlantex Power",
                 "term":          term,
                 "rate":          rate,
@@ -386,7 +457,9 @@ def fetch_atlantic_plans():
                 "service_area":  area_key,
                 "plan_name":     o.get("plan_display_name", ""),
                 "source":        "atlantic_api",
-            })
+            }, cents(o.get("rate_average_500"), 5), cents(o.get("rate_average_1000"), 5),
+               cents(o.get("rate_average_2000"), 5), etf=etf,
+               efl=o.get("efl_link"), tos=o.get("tos_link"), yrac=o.get("yrac_link")))
             area_count += 1
         if area_count > 0:
             print(f"  Atlantic {area_key}: {area_count} plans")
@@ -442,7 +515,12 @@ def fetch_apge_plans():
             except (ValueError, TypeError):
                 renewable = 0
 
-            plans.append({
+            etfv = money(o.get("etfValue"))
+            etft = (o.get("etfType") or "").lower()
+            etf = ""
+            if etfv:
+                etf = f"${etfv:,.0f} per month left" if "month" in etft else f"${etfv:,.0f}"
+            plans.append(add_points({
                 "supplier":      "APG&E",
                 "term":          term,
                 "rate":          rate,
@@ -452,7 +530,11 @@ def fetch_apge_plans():
                 "service_area":  area_key,
                 "plan_name":     o.get("name", ""),
                 "source":        "apge_api",
-            })
+            }, cents(o.get("displayPricePerKilowattHour500")),
+               cents(o.get("displayPricePerKilowattHour1000")),
+               cents(o.get("displayPricePerKilowattHour2000")), etf=etf))
+            if o.get("promotionName") or "credit" in (o.get("esgPricePlan") or "").lower():
+                plans[-1]["usage_sensitive"] = True
             area_count += 1
         print(f"  APG&E {ldc}: {area_count} plans")
 
@@ -552,6 +634,12 @@ def process_ptc_plans(raw_plans, exclude=None):
         }
         if "base_fee_note" in config:
             plan["base_fee_note"] = config["base_fee_note"]
+        fee = money(p.get("[CancelFee]"))
+        add_points(plan, cents(p.get("[kwh500]"), 5), cents(p.get("[kwh1000]"), 5),
+                   cents(p.get("[kwh2000]"), 5), etf=(f"${fee:,.0f}" if fee else ""),
+                   efl=p.get("[FactsURL]"), tos=p.get("[TermsURL]"), yrac=p.get("[YRACURL]"))
+        if (p.get("[MinUsageFeesCredits]") or "").strip().lower() in ("true", "1", "yes"):
+            plan["usage_sensitive"] = True
 
         best[key] = plan
 
@@ -774,6 +862,9 @@ def build_rates_json():
     for p in plans:
         if p["supplier"] not in ("Think Energy", "BKV Energy", "APG&E", "Chariot Energy", "Atlantex Power") and p.get("source") not in ("bkv_api", "apge_api", "chariot_api", "atlantic_api"):
             p["rate"] = round(p["rate"] + 1.0, 1)
+            for k in ("p500", "p1000", "p2000"):
+                if p.get(k):
+                    p[k] = round(p[k] + 1.0, 2)
 
     # Remove plans under 12 months — Amerigy focuses on longer-term contracts
     plans = [p for p in plans if p["term"] >= 12]
@@ -795,6 +886,14 @@ def build_rates_json():
 
     with open("rates.json", "w") as f:
         json.dump(output, f, indent=2)
+
+    # Bake the rates into index.html so the page (and Google) gets real prices
+    # without waiting on a second request.
+    try:
+        import prerender
+        prerender.bake("index.html", output)
+    except Exception as e:
+        print(f"  Pre-render skipped: {e}")
 
     print(f"\n✓ rates.json written: {len(plans)} plans ({len(plans)} live, 0 fallback)")
     print(f"  Updated: {output['updated_display']}")

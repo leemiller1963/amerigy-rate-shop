@@ -1,1152 +1,413 @@
+<!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Compare Texas Electricity Rates & Plans | Amerigy Energy</title>
-<meta name="description" content="Compare fixed-rate Texas electricity plans from 7 suppliers in Oncor, CenterPoint, AEP, TNMP and Lubbock areas. Amerigy is a PUCT-licensed broker (#BR190721) in Lufkin, TX.">
+<title>Compare Texas Electricity Plans by Your Real Bill | Amerigy Energy</title>
+<meta name="description" content="Enter your ZIP and how much power you use, and see the estimated monthly bill for every fixed-rate plan we carry in Oncor, CenterPoint, AEP, TNMP and Lubbock. Amerigy is a PUCT-licensed broker (#BR190721) in Lufkin, TX.">
 <link rel="canonical" href="https://shop.amerigyenergy.com/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Amerigy Energy">
-<meta property="og:title" content="Compare Texas Electricity Rates & Plans | Amerigy Energy">
-<meta property="og:description" content="Fixed-rate Texas electricity plans from 7 suppliers, compared by utility area. PUCT-licensed broker #BR190721.">
+<meta property="og:title" content="Compare Texas Electricity Plans by Your Real Bill | Amerigy Energy">
+<meta property="og:description" content="See the estimated monthly bill for each fixed-rate plan at your usage — not just the advertised rate. PUCT-licensed broker #BR190721.">
 <meta property="og:url" content="https://shop.amerigyenergy.com/">
 <meta name="twitter:card" content="summary">
 <script type="application/ld+json">
 {"@context":"https://schema.org","@graph":[
- {"@type":"WebPage","name":"Compare Texas Electricity Rates & Plans","url":"https://shop.amerigyenergy.com/","isPartOf":{"@type":"WebSite","name":"Amerigy Energy","url":"https://amerigyenergy.com/"}},
+ {"@type":"WebPage","name":"Compare Texas Electricity Plans by Your Real Bill","url":"https://shop.amerigyenergy.com/","isPartOf":{"@type":"WebSite","name":"Amerigy Energy","url":"https://amerigyenergy.com/"}},
  {"@type":"FAQPage","mainEntity":[
-  {"@type":"Question","name":"How do I know which utility area I'm in?","acceptedAnswer":{"@type":"Answer","text":"Your utility (the transmission and distribution company) is printed on your electric bill. Common ones are Oncor, CenterPoint, AEP Texas, TNMP and Lubbock Power & Light. It stays the same when you switch electricity suppliers."}},
-  {"@type":"Question","name":"Why compare only within my own utility area?","acceptedAnswer":{"@type":"Answer","text":"The rates shown include delivery charges, and those charges are different in each utility area. A rate in one area can't be compared directly with a rate in another."}},
-  {"@type":"Question","name":"Can I choose my electricity supplier everywhere in Texas?","acceptedAnswer":{"@type":"Answer","text":"No. Cities with their own municipal utility, such as Austin and San Antonio, and areas served by electric co-ops or non-competitive utilities, don't have retail choice. Some cities, such as Lufkin and Nacogdoches, are split, so it depends on your address."}},
-  {"@type":"Question","name":"What should I check before I enroll?","acceptedAnswer":{"@type":"Answer","text":"Open the plan's Electricity Facts Label from the supplier. It lists the rate at different usage levels, monthly fees, the early-termination fee and the contract length."}}
+  {"@type":"Question","name":"How do you estimate my monthly bill?","acceptedAnswer":{"@type":"Answer","text":"Every Texas plan publishes its price at 500, 1,000 and 2,000 kWh, with delivery charges included. We use those three prices to work out the bill at your usage, month by month, using a typical Texas pattern where summer bills run higher than spring and fall. It's an estimate; the Electricity Facts Label is the official price."}},
+  {"@type":"Question","name":"Why not just compare the price per kWh?","acceptedAnswer":{"@type":"Answer","text":"The advertised price is only true at one usage level. Plans with bill credits or minimum-usage fees can look cheap at 1,000 kWh and cost much more the months you use less or more. Comparing the bill at your own usage avoids that trap."}},
+  {"@type":"Question","name":"Can I choose my electricity supplier everywhere in Texas?","acceptedAnswer":{"@type":"Answer","text":"No. Cities with their own municipal utility, such as Austin and San Antonio, and areas served by electric co-ops or utilities outside ERCOT's competitive market don't have retail choice. Some cities, such as Lufkin and Nacogdoches, are split, so it depends on your address."}},
+  {"@type":"Question","name":"What should I check before I enroll?","acceptedAnswer":{"@type":"Answer","text":"Open the plan's Electricity Facts Label. It lists the price at different usage levels, any monthly fee, the early-termination fee and the contract length. We link it on every plan."}}
  ]}
 ]}
 </script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@400;500;600;700&family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@400;500;600;700&family=Montserrat:wght@600;700;800&display=swap" rel="stylesheet">
 <style>
-  /* ─── BRAND TOKENS — matched to amerigyenergy.com ─── */
-  /* Primary: #8c1e1e (deep burgundy) · Font: Quicksand / Montserrat */
   :root {
-    --primary:    #8c1e1e;
-    --primary-dk: #7f1111;
-    --primary-lt: #f9eded;
-    --navy:       #8c1e1e;
-    --navy-soft:  #a82828;
-    --orange:     #8c1e1e;
-    --orange-dk:  #7f1111;
-    --orange-lt:  #f9eded;
-    --white:      #ffffff;
-    --off-white:  #f8f8f8;
-    --gray-light: #eaeaea;
-    --gray-mid:   #c5c5c5;
-    --gray-text:  #666666;
-    --body-text:  #000000;
-    --green:      #2e7d32;
-    --green-lt:   #e8f5e9;
-    --border:     #e0e0e0;
-    --shadow-sm:  0 1px 4px rgba(140,30,30,0.08);
-    --shadow-md:  0 4px 16px rgba(140,30,30,0.12);
-    --shadow-lg:  0 8px 32px rgba(140,30,30,0.15);
-    --radius:     3px;
-    --radius-lg:  6px;
+    --primary: #8c1e1e; --primary-dk: #6f1414; --primary-lt: #f9eded; --primary-soft: #a82828;
+    --ink: #1d1d1f; --muted: #5f5f66; --line: #e3e3e6; --bg: #f7f7f8; --white: #fff;
+    --green: #2e7d32; --green-lt: #e8f5e9; --amber: #9a5b00; --amber-lt: #fff6e0;
+    --radius: 6px; --radius-lg: 10px;
+    --shadow: 0 4px 18px rgba(60,10,10,.10);
   }
-
   *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
-
-  body {
-    font-family: 'Quicksand', sans-serif;
-    background: var(--off-white);
-    color: var(--body-text);
-    min-height: 100vh;
-    font-size: 16px;
-    line-height: 1.875;
-    font-weight: 400;
-    letter-spacing: 0px;
-  }
-
-  /* ─── HEADER ─────────────────────────────────────────────────── */
-  header {
-    background: var(--navy);
-    border-bottom: 3px solid var(--orange);
-    position: sticky;
-    top: 0;
-    z-index: 100;
-  }
-
-  .header-inner {
-    max-width: 1200px;
-    margin: 0 auto;
-    padding: 0 24px;
-    height: 70px;
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    gap: 20px;
-  }
-
-  .logo {
-    display: flex;
-    align-items: center;
-    gap: 12px;
-    text-decoration: none;
-    flex-shrink: 0;
-  }
-
-  .logo-mark {
-    background: var(--orange);
-    color: var(--white);
-    width: 38px;
-    height: 38px;
-    border-radius: 8px;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    font-size: 18px;
-    font-weight: 800;
-  }
-
-  .logo-name {
-    font-size: 18px;
-    font-weight: 700;
-    color: var(--white);
-    letter-spacing: -0.3px;
-  }
-
-  .logo-name span { color: var(--orange); }
-
-  .header-center {
-    flex: 1;
-    text-align: center;
-  }
-
-  .live-badge {
-    display: inline-flex;
-    align-items: center;
-    gap: 6px;
-    background: rgba(255,255,255,0.08);
-    border: 1px solid rgba(255,255,255,0.15);
-    border-radius: 100px;
-    padding: 5px 14px;
-    font-size: 12px;
-    color: rgba(255,255,255,0.75);
-  }
-
-  .live-dot {
-    width: 6px;
-    height: 6px;
-    background: #4ade80;
-    border-radius: 50%;
-    animation: blink 2s infinite;
-    flex-shrink: 0;
-  }
-
-  @keyframes blink { 0%,100%{opacity:1} 50%{opacity:0.3} }
-
-  .header-right {
-    display: flex;
-    align-items: center;
-    gap: 12px;
-    flex-shrink: 0;
-  }
-
-  .updated-text {
-    font-size: 11px;
-    color: rgba(255,255,255,0.5);
-    text-align: right;
-    line-height: 1.4;
-  }
-
-  .updated-text strong { color: #4ade80; display: block; }
-
-  .btn-call-header {
-    background: var(--orange);
-    color: var(--white);
-    text-decoration: none;
-    padding: 9px 18px;
-    border-radius: var(--radius);
-    font-size: 13px;
-    font-weight: 600;
-    white-space: nowrap;
-    transition: background 0.2s, transform 0.15s;
-  }
-
-  .btn-call-header:hover {
-    background: var(--orange-dk);
-    transform: translateY(-1px);
-  }
-
-  /* ─── NAV STRIP ───────────────────────────────────────────────── */
-  .nav-strip {
-    background: var(--white);
-    border-bottom: 1px solid var(--border);
-  }
-
-  .nav-inner {
-    max-width: 1200px;
-    margin: 0 auto;
-    padding: 0 24px;
-    display: flex;
-    align-items: center;
-    gap: 4px;
-    height: 46px;
-  }
-
-  .nav-link {
-    color: var(--gray-text);
-    text-decoration: none;
-    font-size: 13px;
-    font-weight: 500;
-    padding: 6px 12px;
-    border-radius: 6px;
-    transition: color 0.15s, background 0.15s;
-  }
-
-  .nav-link:hover { color: var(--primary); background: var(--primary-lt); }
-  .nav-link.active { color: var(--primary); font-weight: 700; }
-
-  /* ─── HERO ────────────────────────────────────────────────────── */
-  .hero {
-    background: linear-gradient(135deg, var(--navy) 0%, var(--navy-soft) 100%);
-    padding: 56px 24px 48px;
-    text-align: center;
-    position: relative;
-    overflow: hidden;
-  }
-
-  .hero::after {
-    content: '';
-    position: absolute;
-    bottom: -1px;
-    left: 0; right: 0;
-    height: 40px;
-    background: var(--off-white);
-    clip-path: ellipse(55% 100% at 50% 100%);
-  }
-
-  .hero-eyebrow {
-    display: inline-block;
-    background: rgba(255,255,255,0.12);
-    border: 1px solid rgba(255,255,255,0.25);
-    color: rgba(255,255,255,0.9);
-    font-size: 12px;
-    font-weight: 600;
-    letter-spacing: 0.8px;
-    text-transform: uppercase;
-    padding: 5px 14px;
-    border-radius: 100px;
-    margin-bottom: 20px;
-  }
-
-  .hero h1 {
-    font-size: clamp(28px, 5vw, 48px);
-    font-weight: 800;
-    color: var(--white);
-    line-height: 1.15;
-    letter-spacing: -0.5px;
-    margin-bottom: 14px;
-    font-family: 'Montserrat', sans-serif;
-  }
-
-  .hero h1 span { color: #ffffff; }
-
-  .hero-sub {
-    color: rgba(255,255,255,0.65);
-    font-size: 16px;
-    font-weight: 400;
-    max-width: 520px;
-    margin: 0 auto 32px;
-  }
-
-  /* ─── ZIP SEARCH ──────────────────────────────────────────────── */
-  .zip-wrap {
-    max-width: 460px;
-    margin: 0 auto 20px;
-    display: flex;
-    border-radius: var(--radius);
-    overflow: hidden;
-    box-shadow: 0 4px 24px rgba(0,0,0,0.25);
-  }
-
-  .zip-wrap input {
-    flex: 1;
-    border: none;
-    background: var(--white);
-    color: var(--navy);
-    font-size: 18px;
-    font-weight: 600;
-    padding: 14px 20px;
-    font-family: 'Quicksand', sans-serif;
-  }
-
-  .zip-wrap input::placeholder {
-    color: var(--gray-mid);
-    font-weight: 400;
-    letter-spacing: 0.5px;
-    font-size: 15px;
-  }
-
-  .zip-wrap button {
-    background: var(--orange);
-    border: none;
-    color: var(--white);
-    font-family: 'Quicksand', sans-serif;
-    font-weight: 700;
-    font-size: 14px;
-    padding: 14px 24px;
-    cursor: pointer;
-    white-space: nowrap;
-    transition: background 0.2s;
-    letter-spacing: 0.3px;
-  }
-
-  .zip-wrap button:hover { background: var(--orange-dk); }
-
-  .area-pills {
-    display: flex;
-    gap: 8px;
-    justify-content: center;
-    flex-wrap: wrap;
-    padding-bottom: 16px;
-  }
-
-  .area-pill {
-    background: rgba(255,255,255,0.1);
-    border: 1px solid rgba(255,255,255,0.2);
-    color: rgba(255,255,255,0.7);
-    padding: 6px 14px;
-    border-radius: 100px;
-    font-size: 12px;
-    font-weight: 600;
-    cursor: pointer;
-    transition: all 0.2s;
-    white-space: nowrap;
-    font-family: 'Quicksand', sans-serif;
-  }
-
-  .area-pill:hover {
-    background: rgba(255,255,255,0.15);
-    color: var(--white);
-  }
-
-  .area-pill.active {
-    background: var(--orange);
-    border-color: var(--orange);
-    color: var(--white);
-  }
-
-  /* ─── STATS BAR ───────────────────────────────────────────────── */
-  .stats-bar {
-    background: var(--white);
-    border-bottom: 1px solid var(--border);
-    box-shadow: var(--shadow-sm);
-  }
-
-  .stats-inner {
-    max-width: 1200px;
-    margin: 0 auto;
-    padding: 0 24px;
-    display: grid;
-    grid-template-columns: repeat(4, 1fr);
-  }
-
-  .stat-cell {
-    padding: 18px 20px;
-    border-right: 1px solid var(--border);
-    text-align: center;
-  }
-
-  .stat-cell:last-child { border-right: none; }
-
-  .stat-val {
-    font-size: 26px;
-    font-weight: 800;
-    color: var(--primary);
-    letter-spacing: -0.5px;
-    line-height: 1;
-    margin-bottom: 3px;
-    font-family: 'Montserrat', sans-serif;
-  }
-
-  .stat-val.highlight { color: var(--primary); }
-
-  .stat-lbl {
-    font-size: 11px;
-    color: var(--gray-text);
-    font-weight: 500;
-    text-transform: uppercase;
-    letter-spacing: 0.5px;
-  }
-
-  /* ─── TOOLBAR ─────────────────────────────────────────────────── */
-  .toolbar {
-    max-width: 1200px;
-    margin: 0 auto;
-    padding: 24px 24px 12px;
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    flex-wrap: wrap;
-    gap: 14px;
-  }
-
-  .toolbar-left h2 {
-    font-size: 20px;
-    font-weight: 700;
-    color: var(--primary);
-    letter-spacing: -0.3px;
-    font-family: 'Montserrat', sans-serif;
-  }
-
-  .toolbar-left p {
-    font-size: 13px;
-    color: var(--gray-text);
-    margin-top: 2px;
-  }
-
-  .toolbar-right {
-    display: flex;
-    align-items: center;
-    gap: 8px;
-    flex-wrap: wrap;
-  }
-
-  .filter-label {
-    font-size: 12px;
-    font-weight: 600;
-    color: var(--gray-text);
-    text-transform: uppercase;
-    letter-spacing: 0.5px;
-  }
-
-  .filter-btn {
-    background: var(--white);
-    border: 1px solid var(--border);
-    color: var(--gray-text);
-    padding: 7px 14px;
-    border-radius: var(--radius);
-    font-size: 13px;
-    font-family: 'Quicksand', sans-serif;
-    font-weight: 600;
-    cursor: pointer;
-    transition: all 0.15s;
-  }
-
-  .filter-btn:hover { border-color: var(--primary); color: var(--primary); }
-
-  .filter-btn.active {
-    background: var(--primary);
-    border-color: var(--primary);
-    color: var(--white);
-  }
-
-  .sort-select {
-    background: var(--white);
-    border: 1px solid var(--border);
-    color: var(--body-text);
-    padding: 7px 12px;
-    border-radius: var(--radius);
-    font-size: 13px;
-    font-family: 'Quicksand', sans-serif;
-    cursor: pointer;
-    outline: none;
-  }
-
-  /* ─── UPDATE NOTICE ───────────────────────────────────────────── */
-  .update-notice {
-    max-width: 1200px;
-    margin: 0 auto;
-    padding: 0 24px 16px;
-  }
-
-  .update-notice-inner {
-    background: var(--primary-lt);
-    border: 1px solid rgba(140,30,30,0.2);
-    border-radius: var(--radius);
-    padding: 11px 16px;
-    font-size: 13px;
-    color: var(--primary);
-    font-weight: 600;
-    display: flex;
-    align-items: center;
-    gap: 8px;
-  }
-
-  /* ─── PLANS GRID ──────────────────────────────────────────────── */
-  .plans-wrap {
-    max-width: 1200px;
-    margin: 0 auto;
-    padding: 0 24px 72px;
-  }
-
-  .plans-grid {
-    display: grid;
-    grid-template-columns: repeat(auto-fill, minmax(310px, 1fr));
-    gap: 18px;
-  }
-
-  /* ─── PLAN CARD ───────────────────────────────────────────────── */
-  .card {
-    background: var(--white);
-    border: 1px solid var(--border);
-    border-radius: var(--radius-lg);
-    overflow: hidden;
-    transition: transform 0.2s, box-shadow 0.2s, border-color 0.2s;
-    position: relative;
-    animation: fadeUp 0.35s ease both;
-  }
-
-  @keyframes fadeUp {
-    from { opacity: 0; transform: translateY(14px); }
-    to   { opacity: 1; transform: translateY(0); }
-  }
-
-  .card:hover {
-    transform: translateY(-3px);
-    box-shadow: var(--shadow-lg);
-    border-color: var(--orange);
-  }
-
-  .card.best {
-    border-color: var(--orange);
-    box-shadow: 0 0 0 2px rgba(244,120,32,0.15), var(--shadow-md);
-  }
-
-  .best-ribbon {
-    position: absolute;
-    top: 0; right: 0;
-    background: var(--orange);
-    color: var(--white);
-    font-size: 10px;
-    font-weight: 700;
-    text-transform: uppercase;
-    letter-spacing: 0.5px;
-    padding: 5px 12px;
-    border-bottom-left-radius: 10px;
-  }
-
-  /* Card header */
-  .card-top {
-    padding: 18px 18px 14px;
-    display: flex;
-    align-items: center;
-    gap: 12px;
-    border-bottom: 1px solid var(--gray-light);
-  }
-
-  .supplier-icon {
-    width: 80px;
-    height: 50px;
-    border-radius: 8px;
-    border: 1px solid var(--gray-light);
-    background: #ffffff;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    overflow: hidden;
-    flex-shrink: 0;
-  }
-
-  .supplier-icon img {
-    width: 100%;
-    height: 100%;
-    object-fit: contain;
-    padding: 6px;
-  }
-
-  .supplier-icon span {
-    font-size: 11px;
-    font-weight: 700;
-    color: var(--primary);
-    text-align: center;
-    line-height: 1.2;
-  }
-
-  .card-meta { flex: 1; min-width: 0; }
-
-  .card-supplier {
-    font-size: 15px;
-    font-weight: 700;
-    color: var(--primary);
-    white-space: nowrap;
-    overflow: hidden;
-    text-overflow: ellipsis;
-    font-family: 'Montserrat', sans-serif;
-  }
-
-  .card-area {
-    font-size: 12px;
-    color: var(--gray-text);
-    margin-top: 2px;
-    display: flex;
-    align-items: center;
-    gap: 4px;
-  }
-
-  .area-dot {
-    width: 5px;
-    height: 5px;
-    background: var(--primary);
-    border-radius: 50%;
-    display: inline-block;
-  }
-
-  /* Price section */
-  .card-price-section {
-    padding: 20px 18px 14px;
-    text-align: center;
-    background: linear-gradient(180deg, var(--off-white) 0%, var(--white) 100%);
-    border-bottom: 1px solid var(--gray-light);
-    position: relative;
-  }
-
-  .price-display {
-    display: inline-flex;
-    align-items: flex-start;
-    gap: 1px;
-    line-height: 1;
-  }
-
-  .price-symbol {
-    font-size: 20px;
-    font-weight: 700;
-    color: var(--gray-text);
-    margin-top: 8px;
-  }
-
-  .price-whole {
-    font-size: 60px;
-    font-weight: 800;
-    color: var(--primary);
-    letter-spacing: -2px;
-    font-family: 'Montserrat', sans-serif;
-  }
-
-  .price-dec {
-    font-size: 26px;
-    font-weight: 700;
-    color: var(--gray-text);
-    margin-top: 10px;
-    letter-spacing: -0.5px;
-  }
-
-  .price-unit {
-    font-size: 12px;
-    color: var(--gray-text);
-    margin-top: 4px;
-    font-weight: 500;
-  }
-
-  .price-fee {
-    display: inline-block;
-    margin-top: 6px;
-    font-size: 12px;
-    font-weight: 600;
-    padding: 3px 10px;
-    border-radius: 100px;
-  }
-
-  .fee-none { background: var(--green-lt); color: var(--green); }
-  .fee-has  { background: #fff8e6; color: #b45309; }
-
-  /* Details grid */
-  .card-details {
-    padding: 14px 18px;
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 10px;
-    border-bottom: 1px solid var(--gray-light);
-  }
-
-  .detail {
-    display: flex;
-    flex-direction: column;
-    gap: 2px;
-  }
-
-  .detail-key {
-    font-size: 10px;
-    text-transform: uppercase;
-    letter-spacing: 0.5px;
-    font-weight: 600;
-    color: var(--gray-text);
-  }
-
-  .detail-value {
-    font-size: 13px;
-    font-weight: 700;
-    color: var(--body-text);
-  }
-
-  /* Tags */
-  .card-tags {
-    padding: 10px 18px;
-    display: flex;
-    gap: 5px;
-    flex-wrap: wrap;
-    border-bottom: 1px solid var(--gray-light);
-  }
-
-  .tag {
-    font-size: 10px;
-    font-weight: 600;
-    padding: 3px 9px;
-    border-radius: 100px;
-    border: 1px solid transparent;
-  }
-
-  .tag-green { background: #e8f5e9; color: #2e7d32; border-color: rgba(46,125,50,0.2); }
-  .tag-orange { background: var(--primary-lt); color: var(--primary); border-color: rgba(140,30,30,0.2); }
-  .tag-navy { background: #f3e9e9; color: var(--primary); border-color: rgba(140,30,30,0.15); }
-
-  /* Actions */
-  .card-actions {
-    padding: 14px 18px;
-    display: flex;
-    flex-direction: column;
-    gap: 8px;
-  }
-
-  .btn-enroll {
-    display: block;
-    background: var(--orange);
-    color: var(--white);
-    text-align: center;
-    text-decoration: none;
-    padding: 12px;
-    border-radius: var(--radius);
-    font-weight: 700;
-    font-size: 14px;
-    letter-spacing: 0.2px;
-    transition: background 0.2s, transform 0.15s;
-  }
-
-  .btn-enroll:hover { background: var(--orange-dk); transform: translateY(-1px); }
-
-  .btn-call-card {
-    display: block;
-    background: transparent;
-    border: 1px solid var(--border);
-    color: var(--gray-text);
-    text-align: center;
-    text-decoration: none;
-    padding: 10px;
-    border-radius: var(--radius);
-    font-size: 13px;
-    font-weight: 500;
-    transition: all 0.15s;
-  }
-
-  .btn-call-card:hover {
-    border-color: var(--primary);
-    color: var(--primary);
-    background: var(--primary-lt);
-  }
-
-  /* ─── NO RESULTS ──────────────────────────────────────────────── */
-  .no-results {
-    display: none;
-    text-align: center;
-    padding: 60px 20px;
-  }
-
-  .no-results h3 {
-    font-size: 20px;
-    font-weight: 700;
-    color: var(--primary);
-    margin-bottom: 8px;
-    font-family: 'Montserrat', sans-serif;
-  }
-
-  .no-results p { color: var(--gray-text); }
-  .no-results a { color: var(--primary); }
-
-  /* ─── FOOTER ──────────────────────────────────────────────────── */
-  footer {
-    background: var(--navy);
-    color: rgba(255,255,255,0.55);
-    padding: 32px 24px;
-    font-size: 12px;
-    text-align: center;
-    line-height: 1.7;
-  }
-
-  footer strong { color: rgba(255,255,255,0.85); }
-  footer a { color: #e88080; text-decoration: none; }
-
-  .zip-msg { max-width: 560px; margin: -8px auto 16px; padding: 0 12px; font-size: 14px; line-height: 1.5; color: #fff; min-height: 0; }
-  .zip-msg:empty { display: none; }
-  .zip-msg a { color: #fff; text-decoration: underline; font-weight: 700; }
-  .more-wrap { text-align: center; margin: 24px 0 8px; }
-  .more-wrap button { background: var(--primary); color: #fff; border: 0; border-radius: var(--radius); padding: 12px 28px; font-family: 'Quicksand', sans-serif; font-size: 15px; font-weight: 700; cursor: pointer; }
-  .more-wrap button:hover { background: var(--primary-dk); }
-  .quote-sec { background: var(--white); border-top: 1px solid var(--border); padding: 48px 24px; }
-  .quote-inner, .faq-inner { max-width: 760px; margin: 0 auto; }
-  .quote-inner h2, .faq-inner h2 { font-family: 'Montserrat', sans-serif; font-size: 26px; font-weight: 800; color: var(--primary); margin-bottom: 12px; line-height: 1.25; }
-  .quote-inner p { color: var(--gray-text); margin-bottom: 20px; line-height: 1.6; }
-  .quote-inner a { color: var(--primary); font-weight: 700; }
-  .faq-sec { background: var(--off-white); border-top: 1px solid var(--border); padding: 48px 24px; }
-  .faq-inner h3 { font-family: 'Montserrat', sans-serif; font-size: 17px; font-weight: 700; margin: 24px 0 6px; }
-  .faq-inner p { color: var(--gray-text); line-height: 1.65; }
-  .next-update-bar {
-    background: var(--gray-light);
-    border-top: 1px solid var(--border);
-    padding: 10px 24px;
-    text-align: center;
-    font-size: 12px;
-    color: var(--gray-text);
-  }
-
-  /* ─── RESPONSIVE ──────────────────────────────────────────────── */
-  @media (max-width: 760px) {
-    .stats-inner { grid-template-columns: repeat(2, 1fr); }
-    .stat-cell:nth-child(2) { border-right: none; }
-    .header-center { display: none; }
-    .updated-text { display: none; }
-    .hero h1 { font-size: 28px; }
-    .plans-grid { grid-template-columns: 1fr; }
-    .toolbar { flex-direction: column; align-items: flex-start; }
+  html { scroll-behavior: smooth; }
+  body { font-family: 'Quicksand', system-ui, sans-serif; background: var(--bg); color: var(--ink); font-size: 16px; line-height: 1.6; }
+  h1, h2, h3, .mont { font-family: 'Montserrat', system-ui, sans-serif; }
+  a { color: var(--primary); }
+  button { font-family: inherit; }
+  .wrap { max-width: 1120px; margin: 0 auto; padding: 0 20px; }
+  .sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+
+  /* header + nav */
+  header { background: var(--primary); position: sticky; top: 0; z-index: 50; }
+  .hdr { display: flex; align-items: center; justify-content: space-between; height: 64px; gap: 16px; }
+  .hdr img { height: 40px; width: auto; display: block; }
+  .hdr-call { background: #fff; color: var(--primary); font-weight: 700; text-decoration: none; padding: 8px 16px; border-radius: var(--radius); font-size: 14px; white-space: nowrap; }
+  .hdr-upd { color: rgba(255,255,255,.75); font-size: 12px; }
+  nav.strip { background: #fff; border-bottom: 1px solid var(--line); }
+  nav.strip .wrap { display: flex; gap: 4px; height: 44px; align-items: center; overflow-x: auto; }
+  nav.strip a { color: var(--muted); text-decoration: none; font-size: 14px; font-weight: 600; padding: 6px 12px; border-radius: var(--radius); white-space: nowrap; }
+  nav.strip a.on, nav.strip a:hover { color: var(--primary); background: var(--primary-lt); }
+
+  /* hero + finder */
+  .hero { background: linear-gradient(140deg, var(--primary) 0%, var(--primary-soft) 100%); color: #fff; padding: 44px 0 64px; }
+  .eyebrow { display: inline-block; font-size: 12px; font-weight: 700; letter-spacing: .8px; text-transform: uppercase; background: rgba(255,255,255,.14); border: 1px solid rgba(255,255,255,.3); border-radius: 100px; padding: 4px 12px; margin-bottom: 14px; }
+  .hero h1 { font-size: clamp(28px, 4.6vw, 44px); line-height: 1.15; font-weight: 800; max-width: 760px; }
+  .hero p.sub { color: rgba(255,255,255,.85); max-width: 640px; margin: 12px 0 26px; font-size: 17px; }
+  .finder { background: #fff; color: var(--ink); border-radius: var(--radius-lg); box-shadow: 0 10px 40px rgba(0,0,0,.25); padding: 22px; max-width: 860px; }
+  .step-lbl { font-weight: 700; font-size: 14px; color: var(--primary); margin-bottom: 8px; display: flex; gap: 8px; align-items: center; }
+  .step-lbl b { background: var(--primary); color: #fff; width: 22px; height: 22px; border-radius: 50%; display: inline-flex; align-items: center; justify-content: center; font-size: 12px; }
+  .zip-row input { width: 100%; max-width: 260px; font-size: 20px; font-weight: 700; padding: 12px 14px; border: 2px solid var(--line); border-radius: var(--radius); font-family: inherit; }
+  .zip-row input:focus, .kwh-in:focus { outline: none; border-color: var(--primary); }
+  .zip-note { font-size: 14px; margin-top: 8px; color: var(--muted); }
+  .zip-note:empty { display: none; }
+  .zip-note .util-pick { display: flex; gap: 6px; flex-wrap: wrap; margin-top: 8px; }
+  .chip { border: 2px solid var(--line); background: #fff; border-radius: 100px; padding: 7px 14px; font-weight: 700; font-size: 14px; cursor: pointer; color: var(--ink); }
+  .chip small { display: block; font-weight: 500; font-size: 11px; color: var(--muted); line-height: 1.2; }
+  .chip:hover { border-color: var(--primary); }
+  .chip.on { border-color: var(--primary); background: var(--primary-lt); color: var(--primary); }
+  .usage-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 8px; }
+  .usage-grid .chip { border-radius: var(--radius); text-align: left; padding: 10px 12px; }
+  .kwh-row { margin-top: 10px; display: none; align-items: center; gap: 8px; flex-wrap: wrap; font-size: 14px; color: var(--muted); }
+  .kwh-row.show { display: flex; }
+  .kwh-in { width: 130px; font-size: 18px; font-weight: 700; padding: 8px 10px; border: 2px solid var(--line); border-radius: var(--radius); font-family: inherit; }
+  .finder-go { margin-top: 18px; display: flex; gap: 14px; align-items: center; flex-wrap: wrap; }
+  .btn { display: inline-block; border: 0; border-radius: var(--radius); cursor: pointer; font-weight: 700; text-decoration: none; text-align: center; }
+  .btn-main { background: var(--primary); color: #fff; padding: 14px 26px; font-size: 16px; }
+  .btn-main:hover { background: var(--primary-dk); }
+  .btn-line { background: #fff; color: var(--primary); border: 2px solid var(--primary); padding: 10px 16px; font-size: 14px; }
+  .btn-line:hover { background: var(--primary-lt); }
+  .btn-sm { padding: 8px 14px; font-size: 14px; }
+  .biz-link { font-size: 14px; color: var(--muted); }
+  .grid-2 { display: grid; grid-template-columns: 1fr 1.6fr; gap: 22px; }
+  .trust { display: flex; gap: 22px; flex-wrap: wrap; margin-top: 22px; font-size: 14px; color: rgba(255,255,255,.9); }
+  .trust span::before { content: '✓ '; font-weight: 800; }
+
+  /* results */
+  #results { display: none; padding: 28px 0 40px; }
+  #results.show { display: block; }
+  .res-head { display: flex; justify-content: space-between; align-items: flex-end; gap: 12px; flex-wrap: wrap; margin-bottom: 16px; }
+  .res-head h2 { font-size: 24px; color: var(--primary); }
+  .res-head p { color: var(--muted); font-size: 14px; }
+  .picks { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin-bottom: 30px; }
+  .pick { background: #fff; border: 1px solid var(--line); border-radius: var(--radius-lg); padding: 18px; display: flex; flex-direction: column; gap: 10px; position: relative; }
+  .pick.first { border: 2px solid var(--primary); box-shadow: var(--shadow); }
+  .pick .why { font-size: 12px; font-weight: 800; letter-spacing: .6px; text-transform: uppercase; color: var(--primary); }
+  .sup { display: flex; gap: 10px; align-items: center; }
+  .sup img { width: 64px; height: 38px; object-fit: contain; border: 1px solid var(--line); border-radius: 6px; padding: 3px; background: #fff; flex-shrink: 0; }
+  .sup .nm { font-weight: 700; line-height: 1.25; }
+  .sup .nm small { display: block; color: var(--muted); font-weight: 500; font-size: 13px; }
+  .bill { font-family: 'Montserrat', sans-serif; font-size: 38px; font-weight: 800; color: var(--primary); line-height: 1; }
+  .bill small { font-size: 15px; font-weight: 600; color: var(--muted); }
+  .facts { font-size: 14px; color: var(--muted); display: grid; grid-template-columns: 1fr 1fr; gap: 2px 12px; }
+  .facts b { color: var(--ink); }
+  .docs { font-size: 13px; display: flex; gap: 10px; flex-wrap: wrap; }
+  .docs a { color: var(--muted); }
+  .pick .btn-main { width: 100%; margin-top: auto; }
+  .tagrow { display: flex; gap: 6px; flex-wrap: wrap; }
+  .tag { font-size: 11px; font-weight: 700; padding: 2px 8px; border-radius: 100px; background: var(--green-lt); color: var(--green); }
+  .tag.warn { background: var(--amber-lt); color: var(--amber); }
+  .tag.plain { background: var(--primary-lt); color: var(--primary); }
+
+  .list-tools { display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; margin-bottom: 10px; }
+  .list-tools h3 { font-size: 19px; }
+  .seg { display: inline-flex; border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden; background: #fff; }
+  .seg button { border: 0; background: #fff; padding: 7px 12px; font-weight: 700; font-size: 13px; cursor: pointer; color: var(--muted); }
+  .seg button.on { background: var(--primary); color: #fff; }
+  .toggle { font-size: 13px; color: var(--muted); display: flex; gap: 6px; align-items: center; cursor: pointer; }
+  .plan-list { background: #fff; border: 1px solid var(--line); border-radius: var(--radius-lg); overflow: hidden; }
+  .row { display: grid; grid-template-columns: 2.2fr 1fr .8fr .8fr 1.1fr 1.3fr; gap: 12px; align-items: center; padding: 14px 16px; border-top: 1px solid var(--line); }
+  .row:first-child { border-top: 0; }
+  .row.head { background: var(--bg); font-size: 12px; font-weight: 700; text-transform: uppercase; letter-spacing: .5px; color: var(--muted); padding: 10px 16px; }
+  .row .big { font-weight: 800; font-size: 20px; color: var(--primary); font-family: 'Montserrat', sans-serif; }
+  .row .sm { font-size: 13px; color: var(--muted); }
+  .row .acts { display: flex; gap: 8px; justify-content: flex-end; align-items: center; }
+  .cmp { font-size: 13px; color: var(--muted); display: flex; gap: 4px; align-items: center; cursor: pointer; white-space: nowrap; }
+  .row .warnline { grid-column: 1 / -1; font-size: 13px; color: var(--amber); background: var(--amber-lt); border-radius: var(--radius); padding: 6px 10px; }
+  .more { text-align: center; padding: 14px; }
+  .none { padding: 30px; text-align: center; color: var(--muted); }
+
+  .broker-card { margin-top: 24px; background: #fff; border: 1px solid var(--line); border-left: 4px solid var(--primary); border-radius: var(--radius-lg); padding: 18px 20px; display: flex; gap: 16px; justify-content: space-between; align-items: center; flex-wrap: wrap; }
+  .broker-card h3 { font-size: 18px; }
+  .broker-card p { color: var(--muted); font-size: 14px; }
+
+  /* compare tray + modals */
+  .tray { position: fixed; left: 0; right: 0; bottom: 0; background: var(--ink); color: #fff; padding: 12px 0; z-index: 60; transform: translateY(110%); transition: transform .2s; }
+  .tray.show { transform: none; }
+  .tray .wrap { display: flex; justify-content: space-between; align-items: center; gap: 12px; }
+  .tray .btn-main { background: #fff; color: var(--primary); padding: 10px 18px; }
+  .tray .clear { background: none; border: 0; color: rgba(255,255,255,.7); cursor: pointer; text-decoration: underline; font-size: 14px; }
+  .modal { position: fixed; inset: 0; background: rgba(20,10,10,.55); z-index: 80; display: none; align-items: flex-start; justify-content: center; padding: 24px 12px; overflow-y: auto; }
+  .modal.show { display: flex; }
+  .sheet { background: #fff; border-radius: var(--radius-lg); max-width: 640px; width: 100%; padding: 24px; position: relative; }
+  .sheet.wide { max-width: 1000px; }
+  .x { position: absolute; top: 10px; right: 12px; background: none; border: 0; font-size: 26px; cursor: pointer; color: var(--muted); line-height: 1; }
+  .sheet h2 { font-size: 22px; color: var(--primary); margin-bottom: 4px; padding-right: 30px; }
+  .sheet .lead-sub { color: var(--muted); font-size: 14px; margin-bottom: 16px; }
+  .sum { background: var(--bg); border-radius: var(--radius); padding: 12px 14px; display: flex; justify-content: space-between; gap: 12px; align-items: center; margin-bottom: 16px; flex-wrap: wrap; }
+  .form-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+  .form-grid label { font-size: 13px; font-weight: 700; display: flex; flex-direction: column; gap: 4px; }
+  .form-grid input, .form-grid select { font-family: inherit; font-size: 16px; padding: 10px 12px; border: 2px solid var(--line); border-radius: var(--radius); }
+  .form-grid input:focus, .form-grid select:focus { outline: none; border-color: var(--primary); }
+  .full { grid-column: 1 / -1; }
+  .check { font-size: 13px; font-weight: 500 !important; flex-direction: row !important; gap: 8px !important; align-items: flex-start; color: var(--muted); }
+  .check input { margin-top: 3px; }
+  .consent { font-size: 12px; color: var(--muted); margin-top: 12px; line-height: 1.5; }
+  .sheet-acts { display: flex; gap: 10px; margin-top: 16px; flex-wrap: wrap; }
+  .sheet-acts .btn { flex: 1; min-width: 200px; }
+  .skip { display: block; text-align: center; margin-top: 12px; font-size: 13px; color: var(--muted); }
+  .err { color: #b00020; font-size: 13px; margin-top: 8px; min-height: 1em; }
+  .done { text-align: center; padding: 20px 0; }
+  .done h2 { margin-bottom: 8px; }
+  .cmp-table { width: 100%; border-collapse: collapse; font-size: 14px; margin-top: 12px; }
+  .cmp-table th, .cmp-table td { border-bottom: 1px solid var(--line); padding: 8px; text-align: left; vertical-align: top; }
+  .cmp-table thead th { font-size: 15px; }
+  .cmp-table td.lo { background: var(--green-lt); font-weight: 700; }
+  .scroll-x { overflow-x: auto; }
+
+  /* static sections */
+  section.band { padding: 44px 0; border-top: 1px solid var(--line); background: #fff; }
+  section.band.alt { background: var(--bg); }
+  section.band h2 { font-size: 26px; color: var(--primary); margin-bottom: 10px; line-height: 1.25; }
+  section.band p.lede { color: var(--muted); margin-bottom: 18px; max-width: 760px; }
+  .today-table { width: 100%; border-collapse: collapse; background: #fff; border: 1px solid var(--line); border-radius: var(--radius-lg); overflow: hidden; font-size: 15px; }
+  .today-table caption { text-align: left; font-weight: 700; padding: 0 0 8px; color: var(--muted); font-size: 14px; }
+  .today-table th, .today-table td { padding: 12px 14px; border-top: 1px solid var(--line); text-align: left; }
+  .today-table thead th { background: var(--bg); font-size: 12px; text-transform: uppercase; letter-spacing: .5px; color: var(--muted); border-top: 0; }
+  .today-table tbody th span { display: block; font-weight: 500; font-size: 12px; color: var(--muted); }
+  .how { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+  .how div { background: #fff; border: 1px solid var(--line); border-radius: var(--radius-lg); padding: 18px; }
+  .how h3 { font-size: 17px; margin-bottom: 6px; }
+  .how p { color: var(--muted); font-size: 15px; }
+  .faq h3 { font-size: 17px; margin: 20px 0 4px; }
+  .faq p { color: var(--muted); max-width: 820px; }
+  footer { background: var(--primary); color: rgba(255,255,255,.75); padding: 30px 0 90px; font-size: 13px; text-align: center; line-height: 1.7; }
+  footer a { color: #fff; }
+  footer strong { color: #fff; }
+
+  @media (max-width: 860px) {
+    .picks, .how { grid-template-columns: 1fr; }
+    .row { grid-template-columns: 1fr 1fr; }
+    .row.head { display: none; }
+    .row .c-plan { grid-column: 1 / -1; }
+    .row .acts { grid-column: 1 / -1; justify-content: stretch; }
+    .row .acts .btn { flex: 1; }
+    .form-grid { grid-template-columns: 1fr; }
+    .hdr-upd { display: none; }
   }
 </style>
-<!-- Google tag (gtag.js) GA4 + conversion events. Added 2026-11-10 -->
+<!-- Google tag (gtag.js) GA4 + conversion events -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-Z3STEFFP0D"></script>
 <script>
 window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}
 gtag('js',new Date());gtag('config','G-Z3STEFFP0D');
 document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href]');if(!a)return;var h=a.getAttribute('href')||'';
-if(a.classList.contains('btn-enroll')){var host='';try{host=new URL(a.href).hostname;}catch(err){}gtag('event','enroll_click',{supplier_host:host});}
-else if(h.indexOf('tel:')===0){gtag('event','phone_click',{link_text:(a.textContent||'').trim().slice(0,60),page_path:location.pathname});}},true);
+if(h.indexOf('tel:')===0){gtag('event','phone_click',{link_text:(a.textContent||'').trim().slice(0,60),page_path:location.pathname});}
+else if(a.dataset.doc){gtag('event','plan_doc_open',{doc:a.dataset.doc});}},true);
 var amxLeadSent=false;window.addEventListener('message',function(e){try{if(amxLeadSent)return;if(!/leadconnectorhq\.com|msgsndr\.com/.test(e.origin||''))return;var d=e.data;if(Array.isArray(d)&&d[0]==='set-sticky-contacts'){amxLeadSent=true;gtag('event','generate_lead',{form_name:'Shop quote form',page_path:location.pathname});}}catch(err){}});
 </script>
 </head>
 <body>
 
-<!-- ═══ HEADER ══════════════════════════════════════════════════════════════ -->
 <header>
-  <div class="header-inner">
-    <a href="https://amerigyenergy.com/" class="logo">
-      <img src="https://amerigyenergy.com/wp-content/smush-webp/2026/03/Secondary_White.png.webp" alt="Amerigy Energy" style="height:42px;width:auto;display:block;">
-    </a>
-    <div class="header-center">
-      <div class="live-badge">
-        <div class="live-dot"></div>
-        <span>Rates updated <span id="lastUpdatedTime">loading...</span></span>
-      </div>
-    </div>
-    <div class="header-right">
-      <div class="updated-text">
-        <strong id="updateStatus">● AUTO-UPDATED</strong>
-      </div>
-      <a href="tel:8776318875" class="btn-call-header">📞 877-631-8875</a>
-    </div>
+  <div class="wrap hdr">
+    <a href="https://amerigyenergy.com/"><img src="https://amerigyenergy.com/wp-content/smush-webp/2026/03/Secondary_White.png.webp" alt="Amerigy Energy"></a>
+    <span class="hdr-upd" id="hdrUpd"></span>
+    <a href="tel:8776318875" class="hdr-call">📞 877-631-8875</a>
   </div>
 </header>
-
-<!-- ═══ NAV ══════════════════════════════════════════════════════════════════ -->
-<nav class="nav-strip">
-  <div class="nav-inner">
-    <a href="https://amerigyenergy.com/" class="nav-link">Home</a>
-    <a href="https://amerigyenergy.com/commercial/" class="nav-link">Commercial</a>
-    <a href="https://shop.amerigyenergy.com/" class="nav-link active">Rate Shop</a>
-    <a href="https://amerigyenergy.com/about/" class="nav-link">About</a>
-    <a href="https://amerigyenergy.com/contact/" class="nav-link">Contact</a>
+<nav class="strip" aria-label="Site">
+  <div class="wrap">
+    <a href="https://amerigyenergy.com/">Home</a>
+    <a href="https://amerigyenergy.com/commercial/">Commercial</a>
+    <a href="https://shop.amerigyenergy.com/" class="on">Shop Home Plans</a>
+    <a href="https://amerigyenergy.com/about/">About</a>
+    <a href="https://amerigyenergy.com/contact/">Contact</a>
   </div>
 </nav>
 
-<!-- ═══ HERO ══════════════════════════════════════════════════════════════════ -->
 <section class="hero">
-  <div class="hero-eyebrow">Texas Electricity Broker · PUCT #BR190721</div>
-  <h1>Compare Texas Electricity<br><span>Rates & Plans</span></h1>
-  <p class="hero-sub">We work for you — not the suppliers. All plans are fixed-rate and include TDU delivery charges.</p>
+  <div class="wrap">
+    <span class="eyebrow">Texas electricity broker · PUCT #BR190721</span>
+    <h1>See what you'll actually pay — not just the advertised rate</h1>
+    <p class="sub">Tell us your ZIP and how much power you use. We'll estimate the monthly bill for every fixed-rate plan we carry and show you the three best.</p>
 
-  <div class="zip-wrap">
-    <input type="text" id="zipInput" placeholder="Enter your ZIP code" maxlength="5" inputmode="numeric">
-    <button onclick="filterByZip()">FIND RATES</button>
-  </div>
-  <div id="zipMsg" class="zip-msg" role="status" aria-live="polite"></div>
-
-  <div class="area-pills">
-    <button class="area-pill active" onclick="setArea('all', this)">All Areas</button>
-    <button class="area-pill" onclick="setArea('oncor', this)">Oncor · DFW / East TX</button>
-    <button class="area-pill" onclick="setArea('centerpoint', this)">CenterPoint · Houston</button>
-    <button class="area-pill" onclick="setArea('aep', this)">AEP · West / South TX</button>
-    <button class="area-pill" onclick="setArea('tnmp', this)">TNMP · South / Central / West</button>
-    <button class="area-pill" onclick="setArea('lubbock', this)">Lubbock Power & Light</button>
+    <form class="finder" id="finder" onsubmit="runSearch(event)" novalidate>
+      <div class="grid-2">
+        <div>
+          <div class="step-lbl"><b>1</b> Your ZIP code</div>
+          <div class="zip-row"><input id="zip" inputmode="numeric" maxlength="5" autocomplete="postal-code" placeholder="e.g. 75901" aria-label="ZIP code"></div>
+          <div class="zip-note" id="zipNote" role="status" aria-live="polite"></div>
+        </div>
+        <div>
+          <div class="step-lbl"><b>2</b> About how much power do you use?</div>
+          <div class="usage-grid" id="usageGrid">
+            <button type="button" class="chip" data-kwh="800">Apartment<small>about 800 kWh/mo</small></button>
+            <button type="button" class="chip" data-kwh="1100">Small home<small>about 1,100 kWh/mo</small></button>
+            <button type="button" class="chip on" data-kwh="1500">Average home<small>about 1,500 kWh/mo</small></button>
+            <button type="button" class="chip" data-kwh="2200">Large home<small>about 2,200 kWh/mo</small></button>
+            <button type="button" class="chip" data-kwh="3000">Large + pool or shop<small>about 3,000 kWh/mo</small></button>
+            <button type="button" class="chip" data-kwh="custom">I know my usage<small>from my bill</small></button>
+          </div>
+          <div class="kwh-row" id="kwhRow">
+            <label for="kwhIn">Average kWh a month:</label>
+            <input id="kwhIn" class="kwh-in" inputmode="numeric" maxlength="5" placeholder="1500">
+            <span>Your bill shows it as "kWh used."</span>
+          </div>
+        </div>
+      </div>
+      <div class="finder-go">
+        <button type="submit" class="btn btn-main">Show my best plans →</button>
+        <span class="biz-link">Shopping for a business? <a href="https://amerigyenergy.com/commercial/">Get a free bill review</a></span>
+      </div>
+    </form>
+    <div class="trust"><span>Fixed-rate plans only</span><span>Delivery charges included</span><span>Local brokers in Lufkin, Tyler, Waco, Temple, DFW and Lubbock</span><span>No cost to you</span></div>
   </div>
 </section>
 
-<!-- ═══ STATS ══════════════════════════════════════════════════════════════════ -->
-<div class="stats-bar">
-  <div class="stats-inner">
-    <div class="stat-cell">
-      <div class="stat-val highlight" id="statLowest">—</div>
-      <div class="stat-lbl" id="lblLowest">Lowest Rate ¢/kWh</div>
+<main id="results" aria-live="polite">
+  <div class="wrap">
+    <div class="res-head">
+      <div>
+        <h2 id="resTitle">Your best plans</h2>
+        <p id="resSub"></p>
+      </div>
+      <a href="#finder" class="btn btn-line btn-sm" onclick="document.getElementById('zip').focus()">Change ZIP or usage</a>
     </div>
-    <div class="stat-cell">
-      <div class="stat-val" id="statAvg">—</div>
-      <div class="stat-lbl" id="lblAvg">Average Rate ¢/kWh</div>
+
+    <div class="picks" id="picks"></div>
+
+    <div class="list-tools">
+      <h3>All plans in your area</h3>
+      <div style="display:flex;gap:12px;flex-wrap:wrap;align-items:center">
+        <div class="seg" id="termSeg" role="group" aria-label="Contract length">
+          <button type="button" class="on" data-term="all">All terms</button>
+          <button type="button" data-term="12">12 mo</button>
+          <button type="button" data-term="mid">13–23 mo</button>
+          <button type="button" data-term="long">24+ mo</button>
+        </div>
+        <label class="toggle"><input type="checkbox" id="showTricky"> Show plans with bill credits or usage targets (<span id="trickyCount">0</span>)</label>
+      </div>
     </div>
-    <div class="stat-cell">
-      <div class="stat-val" id="statPlans">—</div>
-      <div class="stat-lbl" id="lblPlans">Plans Available</div>
+    <div class="plan-list" id="planList"></div>
+
+    <div class="broker-card">
+      <div>
+        <h3>Rather have someone do this for you?</h3>
+        <p>A licensed Amerigy broker can check your address, compare plans and handle the switch. Monday–Friday, 8am–6pm.</p>
+      </div>
+      <div style="display:flex;gap:10px;flex-wrap:wrap">
+        <a href="tel:8776318875" class="btn btn-main btn-sm">Call 877-631-8875</a>
+        <a href="#quote" class="btn btn-line btn-sm">Send my info to a broker</a>
+      </div>
     </div>
-    <div class="stat-cell">
-      <div class="stat-val" id="statSuppliers">—</div>
-      <div class="stat-lbl">Suppliers Compared</div>
-    </div>
+  </div>
+</main>
+
+<div class="tray" id="tray" role="region" aria-label="Compare plans">
+  <div class="wrap">
+    <span id="trayTxt">0 plans selected</span>
+    <span style="display:flex;gap:14px;align-items:center">
+      <button type="button" class="clear" onclick="clearCompare()">Clear</button>
+      <button type="button" class="btn btn-main" onclick="openCompare()">Compare side by side</button>
+    </span>
   </div>
 </div>
 
-<!-- ═══ TOOLBAR ════════════════════════════════════════════════════════════════ -->
-<div class="toolbar">
-  <div class="toolbar-left">
-    <h2>Available Plans</h2>
-    <p id="toolbarSub">Showing all service areas, all term lengths</p>
+<!-- checkout -->
+<div class="modal" id="chooseModal" role="dialog" aria-modal="true" aria-labelledby="chooseTitle">
+  <div class="sheet">
+    <button class="x" type="button" onclick="closeModal('chooseModal')" aria-label="Close">×</button>
+    <div id="chooseBody"></div>
   </div>
-  <div class="toolbar-right">
-    <span class="filter-label">Term:</span>
-    <button class="filter-btn active" onclick="filterTerm('all',this)">All</button>
-    <button class="filter-btn" onclick="filterTerm('short',this)">3–6 Mo</button>
-    <button class="filter-btn" onclick="filterTerm('medium',this)">12 Mo</button>
-    <button class="filter-btn" onclick="filterTerm('long',this)">24–36 Mo</button>
-    <span class="filter-label" style="margin-left:4px">Sort:</span>
-    <select class="sort-select" onchange="sortPlans(this.value)">
-      <option value="price">Lowest Price</option>
-      <option value="term">Shortest Term</option>
-      <option value="supplier">By Supplier</option>
-    </select>
+</div>
+<div class="modal" id="cmpModal" role="dialog" aria-modal="true" aria-labelledby="cmpTitle">
+  <div class="sheet wide">
+    <button class="x" type="button" onclick="closeModal('cmpModal')" aria-label="Close">×</button>
+    <h2 id="cmpTitle">Side-by-side</h2>
+    <p class="lead-sub" id="cmpSub"></p>
+    <div class="scroll-x" id="cmpBody"></div>
   </div>
 </div>
 
-<!-- ═══ UPDATE NOTICE ══════════════════════════════════════════════════════════ -->
-<div class="update-notice">
-  <div class="update-notice-inner">
-    ✓ <span>Rates verified <strong id="bannerTime" style="display:inline;color:inherit">loading...</strong> — all prices include TDU delivery. Tap any plan to enroll online with Amerigy's negotiated promo rate.</span>
+<section class="band">
+  <div class="wrap">
+    <h2>Today's lowest rates in each Texas utility area</h2>
+    <p class="lede">Prices include delivery charges and are shown at the two usage levels every plan has to publish. Enter your ZIP and usage above to see your estimated monthly bill.</p>
+    <!--RATES-TABLE--><!--/RATES-TABLE-->
   </div>
-</div>
+</section>
 
-<!-- ═══ PLANS ══════════════════════════════════════════════════════════════════ -->
-<div class="plans-wrap">
-  <div class="plans-grid" id="plansGrid"></div>
-  <div class="more-wrap" id="moreWrap"></div>
-  <div class="no-results" id="noResults">
-    <h3>No plans match your filters</h3>
-    <p>Try adjusting your area or term, or call us at <a href="tel:8776318875">877-631-8875</a> and we'll find your best deal.</p>
+<section class="band alt">
+  <div class="wrap">
+    <h2>How we price plans for you</h2>
+    <div class="how">
+      <div><h3>Your usage, not ours</h3><p>An advertised rate is only true at one usage level. We work out the bill at the usage you pick, month by month, with summer higher than spring and fall.</p></div>
+      <div><h3>No gimmick plans up top</h3><p>Plans with bill credits or minimum-usage fees can look cheap and cost more. We keep them out of your top three and flag them in the list.</p></div>
+      <div><h3>A real person if you want one</h3><p>Our brokers live in the towns they serve. Pick a plan and enroll online, or have a broker finish it for you.</p></div>
+    </div>
   </div>
-</div>
+</section>
 
-<!-- ═══ NEXT UPDATE ════════════════════════════════════════════════════════════ -->
-
-<!-- ═══ QUOTE ══════════════════════════════════════════════════════════════════ -->
-<section class="quote-sec" id="quote">
-  <div class="quote-inner">
+<section class="band" id="quote">
+  <div class="wrap" style="max-width:780px">
     <h2>Not sure which plan fits? Let a broker compare for you.</h2>
-    <p>Tell us where you are and who you pay now. A licensed Amerigy broker will check your address, confirm your utility, and send the plans that fit. Prefer to talk? Call <a href="tel:8776318875">877-631-8875</a>, Monday to Friday, 8am to 6pm. Own a business? See <a href="https://amerigyenergy.com/commercial/">commercial electricity</a>.</p>
+    <p class="lede">Tell us where you are and who you pay now. A licensed Amerigy broker will check your address, confirm your utility, and send the plans that fit. Prefer to talk? Call <a href="tel:8776318875">877-631-8875</a>, Monday to Friday, 8am to 6pm.</p>
     <iframe src="https://api.leadconnectorhq.com/widget/form/xkzxHXo246CU8vZIB9ud" style="width:100%;min-height:760px;border:none;border-radius:3px" id="inline-xkzxHXo246CU8vZIB9ud" data-layout="{'id':'INLINE'}" data-trigger-type="alwaysShow" data-activation-type="alwaysActivated" data-deactivation-type="neverDeactivate" data-form-name="Amerigy Rate Shop Quote" data-height="760" data-layout-iframe-id="inline-xkzxHXo246CU8vZIB9ud" data-form-id="xkzxHXo246CU8vZIB9ud" title="Get a free electricity quote" loading="lazy"></iframe>
     <script src="https://link.msgsndr.com/js/form_embed.js" async></script>
   </div>
 </section>
 
-<!-- ═══ FAQ ════════════════════════════════════════════════════════════════════ -->
-<section class="faq-sec">
-  <div class="faq-inner">
+<section class="band alt faq">
+  <div class="wrap">
     <h2>Questions about comparing Texas electricity plans</h2>
-    <h3>How do I know which utility area I'm in?</h3>
-    <p>Your utility is printed on your electric bill. Common ones are Oncor, CenterPoint, AEP Texas, TNMP and Lubbock Power &amp; Light. It stays the same when you switch suppliers. The utility still delivers your power and fixes outages.</p>
-    <h3>Why compare only within my own utility area?</h3>
-    <p>The rates here include delivery charges, and delivery charges differ by utility. A 12¢ plan in one area isn't comparable to a 12¢ plan in another, so pick your area first.</p>
-    <h3>Can I choose my supplier everywhere in Texas?</h3>
-    <p>No. Cities with their own municipal utility, such as Austin and San Antonio, and areas served by electric co-ops don't have retail choice. Some cities, such as Lufkin and Nacogdoches, are split, so it depends on the address. If you aren't sure, a broker can check it for you.</p>
+    <h3>How do you estimate my monthly bill?</h3>
+    <p>Every Texas plan publishes its price at 500, 1,000 and 2,000 kWh, with delivery charges included. We use those three prices to work out the bill at your usage, month by month, using a typical Texas pattern where summer bills run higher than spring and fall. It's an estimate; the Electricity Facts Label is the official price.</p>
+    <h3>Why not just compare the price per kWh?</h3>
+    <p>The advertised price is only true at one usage level. Plans with bill credits or minimum-usage fees can look cheap at 1,000 kWh and cost much more the months you use less or more. Comparing the bill at your own usage avoids that trap.</p>
+    <h3>Can I choose my electricity supplier everywhere in Texas?</h3>
+    <p>No. Cities with their own municipal utility, such as Austin and San Antonio, and areas served by electric co-ops or utilities outside ERCOT's competitive market don't have retail choice. Some cities, such as Lufkin and Nacogdoches, are split, so it depends on your address. If you aren't sure, a broker can check it for you.</p>
     <h3>What should I check before I enroll?</h3>
-    <p>Open the plan's Electricity Facts Label on the supplier's enroll page. It shows the rate at different usage levels, any monthly fee, the early-termination fee and the contract length. Rates here are for 2,000 kWh a month, so your bill will be different if you use more or less.</p>
+    <p>Open the plan's Electricity Facts Label. It lists the price at different usage levels, any monthly fee, the early-termination fee and the contract length. We link it on every plan where the supplier provides it; otherwise it's on the supplier's enrollment page.</p>
+    <h3>Will my power go out when I switch?</h3>
+    <p>No. Your utility still delivers the power and handles outages. Only the company that bills you changes.</p>
   </div>
 </section>
 
-<!-- ═══ FOOTER ═════════════════════════════════════════════════════════════════ -->
 <footer>
-  <strong>Amerigy Energy LLC</strong> · 1511 S Chestnut St, Lufkin TX 75901 · <a href="tel:8776318875">1-877-631-8875</a> · PUCT #BR190721<br>
-  Rates refresh automatically; the time at the top of the page shows the last update. All plans are fixed-rate and include TDU delivery charges unless noted. Electricity is a commodity — like the stock market, prices can change at any moment. <a href="https://amerigyenergy.com/disclosures">Disclosures</a>
+  <div class="wrap">
+    <strong>Amerigy Energy LLC</strong> · 1511 S Chestnut St, Lufkin TX 75901 · <a href="tel:8776318875">1-877-631-8875</a> · PUCT #BR190721<br>
+    Estimated bills use each plan's published prices at 500, 1,000 and 2,000 kWh and a typical Texas monthly usage pattern. Your actual bill depends on your usage and the plan's Electricity Facts Label. Rates refresh twice a day and can change at any time. <a href="https://amerigyenergy.com/disclosures">Disclosures</a>
+  </div>
 </footer>
 
-<!-- rates.json is fetched at runtime and refreshed by GitHub Actions -->
+<!--RATES-DATA--><!--/RATES-DATA-->
 <script>
-let RATE_DATA = null;
-// ── STATE ──────────────────────────────────────────────────────────────────
-let currentArea = 'all';
-let currentTerm = 'all';
-let currentSort = 'price';
-let filtered = [];
-let shown = 24;
-const PAGE = 24;
+/* ── SETTINGS ─────────────────────────────────────────────────────────────
+   LEAD_WEBHOOK: GoHighLevel inbound-webhook URL. When set, the plan checkout
+   saves the shopper's contact info and chosen plan before they leave for the
+   supplier's site. Leave blank to skip that step.                          */
+const LEAD_WEBHOOK = '';
 
-// ── HELPERS ────────────────────────────────────────────────────────────────
-function initials(name) {
-  return name.split(' ').map(w => w[0]).join('').slice(0,3);
-}
+const AREAS = {
+  oncor:       { label: 'Oncor',                 where: 'Dallas–Fort Worth, East and Central Texas' },
+  centerpoint: { label: 'CenterPoint',           where: 'Houston area' },
+  aep:         { label: 'AEP Texas',             where: 'Corpus Christi, the Valley, West Texas' },
+  tnmp:        { label: 'TNMP',                  where: 'parts of Central, South and West Texas' },
+  lubbock:     { label: 'Lubbock Power & Light', where: 'Lubbock' }
+};
+// Share of a year's usage in each month (Jan–Dec): typical Texas home, summer-heavy.
+const SEASON = [.085,.075,.065,.06,.075,.10,.115,.12,.10,.075,.06,.07];
+const MONTHS = ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
 
-function termLabel(m) {
-  if (m === 12) return '1 Year (12 mo)';
-  if (m === 24) return '2 Years (24 mo)';
-  if (m === 36) return '3 Years (36 mo)';
-  return m + ' Months';
-}
+let DATA = null, PLANS = [];
+const S = { zip: '', area: '', kwh: 1500, usageLabel: 'Average home', term: 'all', tricky: false, shown: 15, compare: [] };
 
-function timeAgo(iso) {
-  const mins = Math.floor((Date.now() - new Date(iso)) / 60000);
-  if (mins < 60) return `${mins} min ago`;
-  const hrs = Math.floor(mins / 60);
-  if (hrs < 24) return `${hrs}h ago`;
-  return `${Math.floor(hrs/24)}d ago`;
-}
-
-function fmtTime(iso) {
-  return new Date(iso).toLocaleString('en-US', {
-    month: 'short', day: 'numeric',
-    hour: 'numeric', minute: '2-digit',
-    hour12: true, timeZoneName: 'short'
-  });
-}
-
-// ── RENDER ─────────────────────────────────────────────────────────────────
-function renderCard(plan, i) {
-  const whole = Math.floor(plan.rateKwh);
-  const dec   = Math.round((plan.rateKwh - whole) * 10);
-
-  const logoHtml = plan.logo
-    ? `<img src="${plan.logo}" alt="${plan.supplier}" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">`
-    : '';
-  const fallback = `<span style="display:${plan.logo ? 'none' : 'flex'};align-items:center;justify-content:center;width:100%;height:100%">${initials(plan.supplier)}</span>`;
-
-  const tags = plan.tags.map(t => {
-    const cls = (t.includes('Green') || t.includes('Solar') || t.includes('Clean') || t.includes('Renewable'))
-      ? 'tag-green'
-      : (t.includes('Fee') || t.includes('Fixed') || t.includes('Budget'))
-        ? 'tag-navy' : 'tag-orange';
-    return `<span class="tag ${cls}">${t}</span>`;
-  }).join('');
-
-  const feeHtml = plan.baseFee > 0
-    ? `<span class="price-fee fee-has">+$${plan.baseFee.toFixed(2)}/mo base fee</span>`
-    : `<span class="price-fee fee-none">✓ No monthly base fee</span>`;
-
-  return `
-  <div class="card${plan.bestValue ? ' best' : ''}" style="animation-delay:${i*0.04}s">
-    ${plan.bestValue ? '<div class="best-ribbon">⭐ Best Value</div>' : ''}
-    <div class="card-top">
-      <div class="supplier-icon">${logoHtml}${fallback}</div>
-      <div class="card-meta">
-        <div class="card-supplier">${plan.supplier}</div>
-        <div class="card-area"><span class="area-dot"></span>${plan.areaLabel}</div>
-      </div>
-    </div>
-    <div class="card-price-section">
-      <div class="price-display">
-        <div class="price-symbol">¢</div>
-        <div class="price-whole">${whole}</div>
-        <div class="price-dec">.${dec}</div>
-      </div>
-      <div class="price-unit">per kWh · includes TDU delivery</div>
-      ${feeHtml}
-    </div>
-    <div class="card-details">
-      <div class="detail">
-        <div class="detail-key">Contract</div>
-        <div class="detail-value">${termLabel(plan.termMonths)}</div>
-      </div>
-      <div class="detail">
-        <div class="detail-key">Rate Type</div>
-        <div class="detail-value">Fixed Rate</div>
-      </div>
-      <div class="detail">
-        <div class="detail-key">Service Area</div>
-        <div class="detail-value">${plan.areaLabel}</div>
-      </div>
-      <div class="detail">
-        <div class="detail-key">Renewable</div>
-        <div class="detail-value">${plan.renewable}%</div>
-      </div>
-    </div>
-    <div class="card-tags">${tags}</div>
-    <div class="card-actions">
-      <a href="${plan.enrollUrl}" target="_blank" class="btn-enroll">Enroll Online →</a>
-      <a href="tel:8776318875" class="btn-call-card">📞 Call to Enroll · 877-631-8875</a>
-    </div>
-  </div>`;
-}
-
-// ── FILTER + SORT ──────────────────────────────────────────────────────────
-function apply() {
-  if (!RATE_DATA) return;
-  filtered = RATE_DATA.plans.filter(p => {
-    if (currentArea !== 'all' && p.area !== currentArea) return false;
-    if (currentTerm === 'short'  && p.termMonths > 6)  return false;
-    if (currentTerm === 'medium' && p.termMonths !== 12) return false;
-    if (currentTerm === 'long'   && p.termMonths < 24) return false;
-    return true;
-  });
-  if (currentSort === 'price')    filtered.sort((a,b) => a.rateKwh - b.rateKwh);
-  if (currentSort === 'term')     filtered.sort((a,b) => a.termMonths - b.termMonths);
-  if (currentSort === 'supplier') filtered.sort((a,b) => a.supplier.localeCompare(b.supplier));
-
-  const grid = document.getElementById('plansGrid');
-  const none = document.getElementById('noResults');
-  const more = document.getElementById('moreWrap');
-  if (!filtered.length) { grid.innerHTML = ''; none.style.display = 'block'; more.innerHTML = ''; }
-  else {
-    none.style.display = 'none';
-    grid.innerHTML = filtered.slice(0, shown).map(renderCard).join('');
-    more.innerHTML = filtered.length > shown
-      ? `<button onclick="showMore()">Show more plans (${filtered.length - shown} left)</button>` : '';
-  }
-
-  // stats
-  const pool = filtered.length ? filtered : RATE_DATA.plans;
-  const rates = pool.map(p => p.rateKwh);
-  document.getElementById('statLowest').textContent = Math.min(...rates).toFixed(1) + '¢';
-  if (currentArea === 'all') {
-    // Rates include delivery charges that differ by utility, so a blended average is misleading.
-    document.getElementById('lblLowest').textContent = 'Lowest Rate, Any Area';
-    document.getElementById('statAvg').textContent = [...new Set(pool.map(p => p.area))].length;
-    document.getElementById('lblAvg').textContent = 'Utility Areas';
-    document.getElementById('lblPlans').textContent = 'Plans Compared';
-  } else {
-    document.getElementById('lblLowest').textContent = 'Lowest Rate ¢/kWh';
-    document.getElementById('statAvg').textContent = (rates.reduce((a,b)=>a+b,0)/rates.length).toFixed(1) + '¢';
-    document.getElementById('lblAvg').textContent = 'Average Rate ¢/kWh';
-    document.getElementById('lblPlans').textContent = 'Plans Available';
-  }
-  document.getElementById('statPlans').textContent = pool.length;
-  document.getElementById('statSuppliers').textContent = [...new Set(pool.map(p=>p.supplier))].length;
-
-  // toolbar subtitle
-  const areaNames = { all:'all service areas', oncor:'Oncor', centerpoint:'CenterPoint', aep:'AEP', tnmp:'TNMP', lubbock:'Lubbock' };
-  const termNames  = { all:'all term lengths', short:'3–6 month', medium:'12-month', long:'24–36 month' };
-  document.getElementById('toolbarSub').textContent =
-    `Showing ${areaNames[currentArea]}, ${termNames[currentTerm]}`;
-}
-
-// ── CONTROLS ───────────────────────────────────────────────────────────────
-function showMore() { shown += PAGE; apply(); }
-
-function setArea(area, btn) {
-  currentArea = area; shown = PAGE;
-  const zm = document.getElementById('zipMsg'); if (zm) zm.textContent = '';
-  document.querySelectorAll('.area-pill').forEach(b => b.classList.remove('active'));
-  if (btn) btn.classList.add('active');
-  apply();
-}
-
-function filterTerm(term, btn) {
-  currentTerm = term; shown = PAGE;
-  document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
-  if (btn) btn.classList.add('active');
-  apply();
-}
-
-function sortPlans(val) { currentSort = val; shown = PAGE; apply(); }
-
-// ZIP → utility area. Matched on the first 3 digits, with exceptions for ZIPs inside a prefix.
-// 'check' = utility depends on the address; 'none' = mostly no retail choice.
+/* ── ZIP → utility (first 3 digits, with exceptions) ───────────────────── */
 const ZIP_AREA = {
   oncor: ['750','751','752','753','754','757','758','760','761','765','766','767','797'],
   centerpoint: ['770','771','772'],
@@ -1155,157 +416,305 @@ const ZIP_AREA = {
   check: ['759','762','763','764','768','769','773','774','775','779','780','781','785','786','788','789','793','794','795','796','798']
 };
 const ZIP_EXACT = { '76528':'tnmp', '78130':'tnmp', '78131':'tnmp', '78132':'tnmp' };
-function lubbockCityZip(z) { const n = +z; return (n >= 79401 && n <= 79416) || n === 79423 || n === 79424; }
 function classifyZip(z) {
   if (ZIP_EXACT[z]) return ZIP_EXACT[z];
-  if (lubbockCityZip(z)) return 'lubbock';
+  const n = +z; if ((n >= 79401 && n <= 79416) || n === 79423 || n === 79424) return 'lubbock';
   const pre = z.slice(0,3);
   for (const k of Object.keys(ZIP_AREA)) if (ZIP_AREA[k].includes(pre)) return k;
   return 'unknown';
 }
 
-function filterByZip() {
-  const zip = document.getElementById('zipInput').value.trim();
-  const msg = document.getElementById('zipMsg');
-  const say = html => { msg.innerHTML = html; };
-  if (!/^\d{5}$/.test(zip)) { say('Enter a 5-digit ZIP code.'); return; }
-  const call = '<a href="tel:8776318875">877-631-8875</a>';
-  const labels = { oncor:'Oncor', centerpoint:'CenterPoint', aep:'AEP Texas', tnmp:'TNMP', lubbock:'Lubbock Power & Light' };
-  let area = classifyZip(zip);
-  if (['oncor','centerpoint','aep','tnmp','lubbock'].includes(area)) {
-    say(`Showing ${labels[area]} plans for ${zip}. Your utility is printed on your bill. If it's a different one, pick it below or call ${call}.`);
-  } else if (area === 'none') {
-    say(`Most of ${zip} is served by a municipal utility, co-op or other utility with no retail choice, so you probably can't pick a supplier. Call ${call} or <a href="#quote">ask a broker to check your address</a>.`);
-    area = 'all';
-  } else if (area === 'check') {
-    say(`In the ${zip} area your utility depends on your address. Check your bill, call ${call}, or <a href="#quote">ask a broker to check</a>. Showing all areas below.`);
-    area = 'all';
-  } else {
-    say(`We couldn't match ${zip} to a utility area. Pick your utility below, call ${call}, or <a href="#quote">ask a broker to check</a>.`);
-    area = 'all';
+/* ── MATH ──────────────────────────────────────────────────────────────── */
+// Bill in dollars at u kWh, from the three published price points (piecewise linear in the bill).
+function billAt(p, u) {
+  const pts = [];
+  if (p.p5)  pts.push([500,  p.p5  * 5]);
+  if (p.p10) pts.push([1000, p.p10 * 10]);
+  if (p.p20) pts.push([2000, p.p20 * 20]);
+  if (pts.length === 0) return null;
+  if (pts.length === 1) return pts[0][1] / pts[0][0] * u;
+  let a = pts[0], b = pts[1];
+  for (let i = 1; i < pts.length; i++) { if (u <= pts[i][0]) { a = pts[i-1]; b = pts[i]; break; } a = pts[i-1]; b = pts[i]; }
+  const bill = a[1] + (b[1] - a[1]) / (b[0] - a[0]) * (u - a[0]);
+  return Math.max(bill, 0);
+}
+function costs(p, kwh) {
+  const months = SEASON.map(w => billAt(p, kwh * 12 * w));
+  const annual = months.reduce((x, y) => x + y, 0);
+  return { months, annual, monthly: annual / 12, cents: annual / (kwh * 12) * 100 };
+}
+const $ = n => '$' + Math.round(n).toLocaleString();
+const esc = s => String(s == null ? '' : s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+
+/* ── DATA ──────────────────────────────────────────────────────────────── */
+function loadData(json) {
+  DATA = json;
+  PLANS = json.plans.map((p, i) => ({
+    id: i, supplier: p.s, name: p.n || (p.s + ' ' + p.t), area: p.a, term: p.t,
+    p5: p.p5, p10: p.p10, p20: p.p20 || p.r, green: p.g || 0, tricky: !!p.x,
+    etf: p.etf || '', efl: p.efl || '', tos: p.tos || '', yrac: p.yrac || '', fee: p.fee || '',
+    logo: (json.suppliers[p.s] || {}).logo || '', enroll: (json.suppliers[p.s] || {}).enroll || ''
+  }));
+  if (json.updated) {
+    const d = new Date(json.updated);
+    document.getElementById('hdrUpd').textContent = 'Rates updated ' + d.toLocaleString('en-US', { month:'short', day:'numeric', hour:'numeric', minute:'2-digit' });
   }
-  document.querySelectorAll('.area-pill').forEach(b => b.classList.remove('active'));
-  const target = document.querySelector(`.area-pill[onclick*="'${area}'"]`);
-  if (target) target.classList.add('active');
-  currentArea = area; shown = PAGE;
-  apply();
-  document.querySelector('.plans-wrap').scrollIntoView({ behavior:'smooth' });
+}
+function fromRatesJson(j) {
+  const sup = {};
+  j.plans.forEach(p => { if (!sup[p.supplier]) sup[p.supplier] = { logo: p.logo, enroll: p.enroll_url }; });
+  return { updated: j.updated_at, suppliers: sup, plans: j.plans.map(p => ({
+    s: p.supplier, n: p.plan_name, a: p.service_area, t: p.term, r: p.rate, p5: p.p500, p10: p.p1000, p20: p.p2000 || p.rate,
+    g: p.renewable_pct, x: p.usage_sensitive ? 1 : 0, etf: p.etf, efl: p.efl_url, tos: p.tos_url, yrac: p.yrac_url, fee: p.base_fee_note })) };
 }
 
-// ── TIMESTAMPS ─────────────────────────────────────────────────────────────
-function updateTimestamps() {
-  if (!RATE_DATA) return;
-  const fmt  = fmtTime(RATE_DATA.lastUpdated);
-  const next = fmtTime(RATE_DATA.nextUpdate).replace(/.*,\s*/, '');
-  const ago  = timeAgo(RATE_DATA.lastUpdated);
-
-  // Countdown to next refresh
-  const msLeft = new Date(RATE_DATA.nextUpdate) - Date.now();
-  let countdown = '';
-  if (msLeft > 0) {
-    const h = Math.floor(msLeft / 3600000);
-    const m = Math.floor((msLeft % 3600000) / 60000);
-    countdown = h > 0 ? ` (in ${h}h ${m}m)` : ` (in ${m}m)`;
-  }
-
-  const lastEl   = document.getElementById('lastUpdatedTime');
-  const bannerEl = document.getElementById('bannerTime');
-  const nextEl   = document.getElementById('nextUpdateTime');
-  const barEl    = document.getElementById('nextUpdateBar');
-
-  if (lastEl)   lastEl.textContent   = fmt;
-  if (bannerEl) bannerEl.textContent = fmt;
-}
-function initTimestamps() {
-  updateTimestamps();
-  setInterval(updateTimestamps, 60000); // refresh every minute
-}
-
-// ── INIT ───────────────────────────────────────────────────────────────────
-function ratesJsonToRateData(json) {
-  // Convert rates.json format → RATE_DATA format expected by the page
-  const areaKeyMap = {
-    'oncor':       { key: 'oncor',       label: 'Oncor' },
-    'centerpoint': { key: 'centerpoint', label: 'CenterPoint' },
-    'aep':         { key: 'aep',         label: 'AEP' },
-    'tnmp':        { key: 'tnmp',        label: 'TNMP' },
-    'lubbock':     { key: 'lubbock',     label: 'Lubbock' },
-  };
-
-  // Find lowest rate per area for bestValue flag
-  const lowestByArea = {};
-  json.plans.forEach(p => {
-    const ak = p.service_area || 'oncor';
-    if (!lowestByArea[ak] || p.rate < lowestByArea[ak]) lowestByArea[ak] = p.rate;
-  });
-
-  const plans = json.plans.map((p, i) => {
-    const ak = p.service_area || 'oncor';
-    const areaInfo = areaKeyMap[ak] || { key: ak, label: ak };
-    const renewable = p.renewable_pct || 0;
-    const tags = [];
-    if (!p.base_fee_note) tags.push('No Base Fee');
-    else tags.push(p.base_fee_note);
-    if (renewable === 100) { tags.push('100% Clean'); tags.push('Green Energy'); }
-    else if (renewable > 0) tags.push(`${renewable}% Renewable`);
-    if (p.term <= 6) tags.push('Short Term');
-    else tags.push('Fixed Rate');
-
-    return {
-      id: `${p.supplier.toLowerCase().replace(/[^a-z0-9]/g,'-')}-${ak}-${p.term}`,
-      supplier:   p.supplier,
-      logo:       p.logo,
-      planName:   p.plan_name || `${p.supplier} ${p.term}mo`,
-      area:       areaInfo.key,
-      areaLabel:  areaInfo.label,
-      termMonths: p.term,
-      rateKwh:    p.rate,
-      baseFee:    0,
-      renewable:  renewable,
-      tags:       tags,
-      enrollUrl:  p.enroll_url,
-      bestValue:  p.rate === lowestByArea[ak],
-    };
-  });
-
-  // Calculate next update time (next 7AM or 7PM CT)
-  const now = new Date();
-  const ct = new Date(now.toLocaleString('en-US', { timeZone: 'America/Chicago' }));
-  const h = ct.getHours();
-  const nextHour = h < 7 ? 7 : h < 19 ? 19 : 31; // 31 = 7AM next day
-  const nextCT = new Date(ct);
-  nextCT.setHours(nextHour < 24 ? nextHour : nextHour - 24, 0, 0, 0);
-  if (nextHour >= 24) nextCT.setDate(nextCT.getDate() + 1);
-
-  return {
-    lastUpdated: json.updated_at,
-    nextUpdate:  nextCT.toISOString(),
-    source:      json.source || 'live',
-    errors:      [],
-    plans:       plans,
-  };
-}
-
-document.addEventListener('DOMContentLoaded', () => {
-  document.getElementById('zipInput').addEventListener('keypress', e => {
-    if (e.key === 'Enter') filterByZip();
-  });
-
-  // Show loading state
-  document.querySelector('#lastUpdatedTime').textContent = 'loading…';
-
-  fetch('rates.json?v=' + Date.now())
-    .then(r => r.json())
-    .then(json => {
-      RATE_DATA = ratesJsonToRateData(json);
-      initTimestamps();
-      apply();
-    })
-    .catch(err => {
-      console.error('Failed to load rates.json:', err);
-      document.querySelector('#lastUpdatedTime').textContent = 'unavailable';
-    });
+/* ── FINDER ────────────────────────────────────────────────────────────── */
+document.getElementById('usageGrid').addEventListener('click', e => {
+  const b = e.target.closest('.chip'); if (!b) return;
+  document.querySelectorAll('#usageGrid .chip').forEach(c => c.classList.remove('on'));
+  b.classList.add('on');
+  const custom = b.dataset.kwh === 'custom';
+  document.getElementById('kwhRow').classList.toggle('show', custom);
+  if (custom) document.getElementById('kwhIn').focus();
+  else { S.kwh = +b.dataset.kwh; S.usageLabel = b.firstChild.textContent.trim(); }
 });
+document.getElementById('termSeg').addEventListener('click', e => {
+  const b = e.target.closest('button'); if (!b) return;
+  document.querySelectorAll('#termSeg button').forEach(x => x.classList.remove('on'));
+  b.classList.add('on'); S.term = b.dataset.term; S.shown = 15; renderList();
+});
+document.getElementById('showTricky').addEventListener('change', e => { S.tricky = e.target.checked; S.shown = 15; renderList(); });
+
+function zipNote(html) { document.getElementById('zipNote').innerHTML = html; }
+function utilPicker(intro) {
+  return intro + '<div class="util-pick">' + Object.keys(AREAS).map(k =>
+    `<button type="button" class="chip" onclick="pickArea('${k}')">${AREAS[k].label}</button>`).join('') +
+    '</div><div style="margin-top:6px">Not sure? <a href="#quote">Have a broker check your address</a> or call <a href="tel:8776318875">877-631-8875</a>.</div>';
+}
+function pickArea(k) { S.area = k; zipNote(`Showing <b>${AREAS[k].label}</b> plans.`); showResults(); }
+
+function runSearch(e) {
+  if (e) e.preventDefault();
+  const zip = document.getElementById('zip').value.trim();
+  const customOn = document.querySelector('#usageGrid .chip.on')?.dataset.kwh === 'custom';
+  if (customOn) {
+    const k = parseInt(document.getElementById('kwhIn').value.replace(/\D/g, ''), 10);
+    if (!(k >= 100 && k <= 20000)) { zipNote('Enter your average monthly kWh — a number between 100 and 20,000.'); return; }
+    S.kwh = k; S.usageLabel = k.toLocaleString() + ' kWh a month';
+  }
+  if (!/^\d{5}$/.test(zip)) { zipNote('Enter your 5-digit ZIP code.'); document.getElementById('zip').focus(); return; }
+  S.zip = zip;
+  const a = classifyZip(zip);
+  gtag('event', 'shop_search', { zip3: zip.slice(0,3), area: a, kwh: S.kwh });
+  if (AREAS[a]) { S.area = a; zipNote(`${zip} is in the <b>${AREAS[a].label}</b> area. If your bill names a different utility, <a href="#" onclick="zipNote(utilPicker('Pick the utility on your bill:'));return false">change it</a>.`); showResults(); }
+  else if (a === 'check') { zipNote(utilPicker(`<b>${zip}</b> is split between utilities, so it depends on your address. Pick the one on your bill:`)); hideResults(); }
+  else if (a === 'none') { zipNote(`Most of <b>${zip}</b> is served by a city utility, co-op or other utility without retail choice, so you probably can't pick a supplier there. <a href="#quote">Have a broker check your address</a> to be sure.`); hideResults(); }
+  else { zipNote(utilPicker(`We couldn't match <b>${zip}</b> to a utility. Pick the one on your bill:`)); hideResults(); }
+}
+function hideResults() { document.getElementById('results').classList.remove('show'); }
+function showResults() {
+  const r = document.getElementById('results');
+  r.classList.add('show'); S.shown = 15; S.compare = []; updateTray();
+  document.getElementById('resTitle').textContent = `Your best plans in the ${AREAS[S.area].label} area`;
+  const lbl = /kWh/.test(S.usageLabel) ? '' : ` (${S.usageLabel.toLowerCase()})`;
+  document.getElementById('resSub').textContent = `Estimated at about ${S.kwh.toLocaleString()} kWh a month${lbl}, with summer bills higher than spring and fall.`;
+  renderPicks(); renderList();
+  r.scrollIntoView({ behavior: 'smooth' });
+}
+
+/* ── RESULTS ───────────────────────────────────────────────────────────── */
+function areaPlans() {
+  return PLANS.filter(p => p.area === S.area).map(p => Object.assign({}, p, costs(p, S.kwh)))
+              .filter(p => p.annual > 0).sort((a, b) => a.annual - b.annual || b.term - a.term);
+}
+function docLinks(p) {
+  const out = [];
+  if (p.efl)  out.push(`<a href="${esc(p.efl)}" target="_blank" rel="noopener" data-doc="efl">Facts label (EFL)</a>`);
+  if (p.tos)  out.push(`<a href="${esc(p.tos)}" target="_blank" rel="noopener" data-doc="tos">Terms</a>`);
+  if (p.yrac) out.push(`<a href="${esc(p.yrac)}" target="_blank" rel="noopener" data-doc="yrac">Your rights</a>`);
+  if (!out.length) out.push('<span style="color:var(--muted)">Facts label on the enrollment page</span>');
+  return out.join('');
+}
+function tags(p) {
+  const t = [];
+  if (p.tricky) t.push('<span class="tag warn">Bill depends on hitting a usage target</span>');
+  else t.push('<span class="tag">No bill credits</span>');
+  t.push('<span class="tag plain">Fixed rate</span>');
+  if (p.green >= 100) t.push('<span class="tag">100% renewable</span>');
+  else if (p.green > 0) t.push(`<span class="tag">${p.green}% renewable</span>`);
+  return t.join('');
+}
+function logo(p) { return p.logo ? `<img src="${esc(p.logo)}" alt="${esc(p.supplier)}" loading="lazy" onerror="this.style.display='none'">` : ''; }
+
+function renderPicks() {
+  const all = areaPlans().filter(p => !p.tricky);
+  const box = document.getElementById('picks');
+  if (!all.length) { box.innerHTML = ''; return; }
+  const used = new Set(), picks = [];
+  const take = (why, list) => { const p = list.find(x => !used.has(x.id)); if (p) { used.add(p.id); picks.push([why, p]); } };
+  take('Lowest estimated cost', all);
+  take('Longest price lock', all.filter(p => p.term >= 24));
+  take('Best 12-month plan', all.filter(p => p.term === 12));
+  if (picks.length < 3) take('Also worth a look', all);
+  box.innerHTML = picks.map(([why, p], i) => `
+    <article class="pick${i === 0 ? ' first' : ''}">
+      <div class="why">${why}</div>
+      <div class="sup">${logo(p)}<div class="nm">${esc(p.supplier)}<small>${esc(p.name)}</small></div></div>
+      <div><div class="bill">${$(p.monthly)}<small> /mo avg</small></div>
+        <div class="sm" style="color:var(--muted);font-size:14px">about ${$(p.annual)} a year · ${p.cents.toFixed(1)}¢ per kWh at your usage</div></div>
+      <div class="facts"><span>Contract <b>${p.term} mo</b></span><span>Cancel fee <b>${esc(p.etf || 'see EFL')}</b></span></div>
+      <div class="tagrow">${tags(p)}</div>
+      <div class="docs">${docLinks(p)}</div>
+      <button type="button" class="btn btn-main" onclick="choose(${p.id})">Choose this plan</button>
+      <label class="cmp"><input type="checkbox" ${S.compare.includes(p.id) ? 'checked' : ''} onchange="toggleCompare(${p.id}, this.checked)"> Compare</label>
+    </article>`).join('');
+}
+
+function renderList() {
+  const box = document.getElementById('planList');
+  let list = areaPlans();
+  document.getElementById('trickyCount').textContent = list.filter(p => p.tricky).length;
+  if (!S.tricky) list = list.filter(p => !p.tricky);
+  if (S.term === '12') list = list.filter(p => p.term === 12);
+  if (S.term === 'mid') list = list.filter(p => p.term > 12 && p.term < 24);
+  if (S.term === 'long') list = list.filter(p => p.term >= 24);
+  if (!list.length) { box.innerHTML = '<div class="none">No plans match. Try another contract length, or call <a href="tel:8776318875">877-631-8875</a>.</div>'; return; }
+  const rows = list.slice(0, S.shown).map(p => `
+    <div class="row">
+      <div class="c-plan"><div class="sup">${logo(p)}<div class="nm">${esc(p.supplier)}<small>${esc(p.name)}</small></div></div>
+        <div class="docs" style="margin-top:6px">${docLinks(p)}</div></div>
+      <div><div class="big">${$(p.monthly)}</div><div class="sm">/mo avg · ${$(p.annual)}/yr</div></div>
+      <div><b>${p.cents.toFixed(1)}¢</b><div class="sm">per kWh</div></div>
+      <div><b>${p.term} mo</b><div class="sm">contract</div></div>
+      <div><b>${esc(p.etf || 'See EFL')}</b><div class="sm">cancel fee</div></div>
+      <div class="acts"><label class="cmp"><input type="checkbox" ${S.compare.includes(p.id) ? 'checked' : ''} onchange="toggleCompare(${p.id}, this.checked)"> Compare</label>
+        <button type="button" class="btn btn-main btn-sm" onclick="choose(${p.id})">Choose</button></div>
+      ${p.tricky ? '<div class="warnline">This plan has a bill credit, usage tier or minimum-usage fee. Your bill can jump in months you use less or more than its target, so our estimate may be off. Read the facts label before you choose it.</div>' : ''}
+    </div>`).join('');
+  box.innerHTML = `<div class="row head"><div>Plan</div><div>Est. bill</div><div>Your price</div><div>Term</div><div>Cancel fee</div><div></div></div>${rows}` +
+    (list.length > S.shown ? `<div class="more"><button type="button" class="btn btn-line btn-sm" onclick="S.shown+=15;renderList()">Show ${Math.min(15, list.length - S.shown)} more (${list.length - S.shown} left)</button></div>` : '');
+}
+
+/* ── COMPARE ───────────────────────────────────────────────────────────── */
+function toggleCompare(id, on) {
+  S.compare = S.compare.filter(x => x !== id);
+  if (on) { if (S.compare.length >= 3) { alertTray(); renderPicks(); renderList(); return; } S.compare.push(id); }
+  updateTray(); renderPicks(); renderList();
+}
+function alertTray() { const t = document.getElementById('trayTxt'); t.textContent = 'You can compare up to 3 plans'; setTimeout(updateTray, 2000); }
+function updateTray() {
+  const n = S.compare.length;
+  document.getElementById('tray').classList.toggle('show', n > 0);
+  document.getElementById('trayTxt').textContent = n === 1 ? '1 plan selected — pick one or two more' : `${n} plans selected`;
+}
+function clearCompare() { S.compare = []; updateTray(); renderPicks(); renderList(); }
+function openCompare() {
+  const ps = S.compare.map(id => Object.assign({}, PLANS[id], costs(PLANS[id], S.kwh)));
+  if (!ps.length) return;
+  gtag('event', 'compare_open', { count: ps.length });
+  const lo = (vals) => Math.min(...vals);
+  const row = (label, fn, num) => {
+    const vals = ps.map(fn);
+    const best = num ? lo(vals.map(v => +v)) : null;
+    return `<tr><th scope="row">${label}</th>${vals.map(v => `<td class="${num && +v === best && ps.length > 1 ? 'lo' : ''}">${num ? $(v) : v}</td>`).join('')}</tr>`;
+  };
+  let html = `<table class="cmp-table"><thead><tr><th></th>${ps.map(p => `<th>${esc(p.supplier)}<br><span style="font-weight:500;color:var(--muted)">${esc(p.name)}</span></th>`).join('')}</tr></thead><tbody>`;
+  html += row('Est. monthly average', p => p.monthly, true);
+  html += row('Est. 12-month total', p => p.annual, true);
+  html += row('Your price per kWh', p => p.cents.toFixed(1) + '¢');
+  html += row('Contract', p => p.term + ' months');
+  html += row('Cancel fee', p => esc(p.etf || 'See EFL'));
+  html += row('Renewable', p => p.green + '%');
+  html += row('Usage target / bill credit', p => p.tricky ? '<span class="tag warn">Yes — check EFL</span>' : 'No');
+  MONTHS.forEach((m, i) => { html += row(m + ' (est.)', p => p.months[i], true); });
+  html += `<tr><th></th>${ps.map(p => `<td><button class="btn btn-main btn-sm" onclick="closeModal('cmpModal');choose(${p.id})">Choose</button><div class="docs" style="margin-top:6px">${docLinks(p)}</div></td>`).join('')}</tr></tbody></table>`;
+  document.getElementById('cmpSub').textContent = `Estimated at about ${S.kwh.toLocaleString()} kWh a month in the ${AREAS[S.area].label} area. Green cells are the lowest.`;
+  document.getElementById('cmpBody').innerHTML = html;
+  openModal('cmpModal');
+}
+
+/* ── CHECKOUT ──────────────────────────────────────────────────────────── */
+let CHOSEN = null;
+function choose(id) {
+  const p = Object.assign({}, PLANS[id], costs(PLANS[id], S.kwh)); CHOSEN = p;
+  gtag('event', 'plan_choose', { supplier: p.supplier, term: p.term, area: S.area });
+  document.getElementById('chooseBody').innerHTML = `
+    <h2 id="chooseTitle">Good choice. Let's get you set up.</h2>
+    <p class="lead-sub">We'll save your plan so a broker can help if anything snags. Then enroll online in a few minutes, or have us finish it for you.</p>
+    <div class="sum"><div class="sup">${logo(p)}<div class="nm">${esc(p.supplier)}<small>${esc(p.name)} · ${p.term} months</small></div></div>
+      <div style="text-align:right"><div class="bill" style="font-size:28px">${$(p.monthly)}<small> /mo avg</small></div><div class="docs" style="justify-content:flex-end">${docLinks(p)}</div></div></div>
+    <form id="leadForm" class="form-grid" novalidate onsubmit="return false">
+      <label>First name<input name="first_name" autocomplete="given-name" required></label>
+      <label>Last name<input name="last_name" autocomplete="family-name" required></label>
+      <label>Email<input name="email" type="email" autocomplete="email" required></label>
+      <label>Mobile phone<input name="phone" type="tel" autocomplete="tel" required></label>
+      <label>Service address<input name="address" autocomplete="street-address" placeholder="Street address"></label>
+      <label>ZIP<input name="zip" value="${esc(S.zip)}" inputmode="numeric" maxlength="5"></label>
+      <label>Are you…<select name="move_type"><option value="switch">Switching providers at this address</option><option value="move_in">Moving in to a new address</option></select></label>
+      <label>Start date (if moving)<input name="start_date" type="date"></label>
+      <label class="check full"><input type="checkbox" name="renewal_watch" value="yes"> Remind me 60 and 30 days before this contract ends, with fresh prices for my address.</label>
+    </form>
+    <div class="err" id="leadErr"></div>
+    <div class="sheet-acts">
+      <button type="button" class="btn btn-main" onclick="submitLead('online')">Save &amp; enroll online →</button>
+      <button type="button" class="btn btn-line" onclick="submitLead('broker')">Have a broker finish it for me</button>
+    </div>
+    <p class="consent">By continuing you agree Amerigy Energy may contact you by phone, text or email about this plan and your electricity service. Message and data rates may apply; reply STOP to opt out. We don't sell your information.</p>
+    <a href="${esc(p.enroll)}" target="_blank" rel="noopener" class="skip" onclick="gtag('event','enroll_click',{supplier:'${esc(p.supplier)}',with_lead:false});">Skip this and go straight to ${esc(p.supplier)}'s enrollment page</a>`;
+  openModal('chooseModal');
+}
+function submitLead(path) {
+  const f = document.getElementById('leadForm'); const d = Object.fromEntries(new FormData(f).entries());
+  const err = document.getElementById('leadErr');
+  if (!d.first_name || !d.last_name) { err.textContent = 'Please enter your name.'; return; }
+  if (!/^\S+@\S+\.\S+$/.test(d.email || '')) { err.textContent = 'Please enter a valid email.'; return; }
+  if ((d.phone || '').replace(/\D/g, '').length < 10) { err.textContent = 'Please enter a 10-digit phone number.'; return; }
+  err.textContent = '';
+  const p = CHOSEN;
+  const lead = Object.assign(d, {
+    source: 'shop.amerigyenergy.com', next_step: path === 'online' ? 'enroll_online' : 'broker_finish',
+    utility: AREAS[S.area].label, usage_kwh_month: S.kwh, supplier: p.supplier, plan_name: p.name, term_months: p.term,
+    est_monthly_bill: Math.round(p.monthly), est_annual_cost: Math.round(p.annual), price_cents_kwh: +p.cents.toFixed(2),
+    enroll_url: p.enroll, efl_url: p.efl, page_url: location.href, submitted_at: new Date().toISOString()
+  });
+  sendLead(lead);
+  gtag('event', 'generate_lead', { form_name: 'Shop plan checkout', next_step: lead.next_step, supplier: p.supplier });
+  if (path === 'online') {
+    gtag('event', 'enroll_click', { supplier: p.supplier, with_lead: true });
+    window.open(p.enroll, '_blank', 'noopener');
+    document.getElementById('chooseBody').innerHTML = `<div class="done"><h2>${esc(p.supplier)}'s enrollment page is open in a new tab.</h2>
+      <p class="lead-sub">Have your ESI ID or a recent bill handy. If anything doesn't match what you saw here, stop and call us at <a href="tel:8776318875">877-631-8875</a> — we'll sort it out.</p>
+      <a class="btn btn-main" href="${esc(p.enroll)}" target="_blank" rel="noopener">Open enrollment again</a></div>`;
+  } else {
+    document.getElementById('chooseBody').innerHTML = `<div class="done"><h2>Thanks, ${esc(d.first_name)}. We've got it from here.</h2>
+      <p class="lead-sub">A licensed Amerigy broker will call you about the ${esc(p.supplier)} ${p.term}-month plan, Monday–Friday, 8am–6pm. Need us sooner? Call <a href="tel:8776318875">877-631-8875</a>.</p></div>`;
+  }
+}
+function sendLead(lead) {
+  if (!LEAD_WEBHOOK) return;
+  const body = JSON.stringify(lead);
+  fetch(LEAD_WEBHOOK, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body, keepalive: true })
+    .catch(() => fetch(LEAD_WEBHOOK, { method: 'POST', mode: 'no-cors', headers: { 'Content-Type': 'text/plain' }, body, keepalive: true }).catch(() => {}));
+}
+
+/* ── MODALS ────────────────────────────────────────────────────────────── */
+let lastFocus = null;
+function openModal(id) { lastFocus = document.activeElement; const m = document.getElementById(id); m.classList.add('show'); document.body.style.overflow = 'hidden'; setTimeout(() => (m.querySelector('input,button') || m).focus(), 30); }
+function closeModal(id) { document.getElementById(id).classList.remove('show'); document.body.style.overflow = ''; if (lastFocus) lastFocus.focus(); }
+document.querySelectorAll('.modal').forEach(m => m.addEventListener('click', e => { if (e.target === m) closeModal(m.id); }));
+document.addEventListener('keydown', e => { if (e.key === 'Escape') document.querySelectorAll('.modal.show').forEach(m => closeModal(m.id)); });
+
+/* ── START ─────────────────────────────────────────────────────────────── */
+(function init() {
+  const inline = document.getElementById('rates-data');
+  if (inline) { try { loadData(JSON.parse(inline.textContent)); } catch (e) { console.error(e); } }
+  // Pick up a newer rates.json if the page itself was cached.
+  fetch('rates.json?v=' + Date.now()).then(r => r.ok ? r.json() : null).then(j => {
+    if (j && (!DATA || j.updated_at > DATA.updated)) { loadData(fromRatesJson(j)); if (S.area) { renderPicks(); renderList(); } }
+  }).catch(() => {});
+  const q = new URLSearchParams(location.search);
+  if (q.get('zip')) { document.getElementById('zip').value = q.get('zip').slice(0,5); if (DATA) runSearch(); }
+})();
 </script>
 </body>
 </html>
