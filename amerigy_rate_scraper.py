@@ -10,6 +10,7 @@ Outputs rates.json for the shop.amerigyenergy.com page.
 """
 
 import json
+import os
 import requests
 import time
 from datetime import datetime, timezone
@@ -21,7 +22,7 @@ PTC_CSV_URL = "https://www.powertochoose.org/en-us/Plan/ExportToCsv"
 
 # ── BKV BROKER API ────────────────────────────────────────────────────────────
 BKV_API_URL  = "https://brokerapi.bkvenergy.com/v3/broker/GetPlans"
-BKV_API_KEY  = "lLMq-ADt0BHRP-yUgF"
+BKV_API_KEY = os.environ.get("BKV_API_KEY", "")
 BKV_PROMO    = "AFFAME0001"
 
 BKV_UTIL_TO_AREA = {
@@ -39,7 +40,7 @@ BKV_ZIPS = {
 
 # ── CHARIOT ENERGY BROKER API ─────────────────────────────────────────────────
 CHARIOT_API_URL  = "http://35.174.234.23:8084/v3/broker/GetPlans"
-CHARIOT_API_KEY  = "IKt1-VJEZ05li-UU5M"
+CHARIOT_API_KEY = os.environ.get("CHARIOT_API_KEY", "")
 CHARIOT_PROMO    = "AMERIGY050"
 
 CHARIOT_UTIL_TO_AREA = {
@@ -61,8 +62,8 @@ CHARIOT_ZIPS = {
 # Rate endpoint: POST /GetRates with postal_code + promo_code + tdsp_duns_number
 # Rate field: rate_average_2000 (already in cents, e.g. 17.15)
 ATLANTIC_API_BASE = "https://api.atl.energy/prod/sales/api/atlantexpower"
-ATLANTIC_USER     = "amerigy"
-ATLANTIC_PASS     = "XwMyYhkOq3aHoZKP"
+ATLANTIC_USER = os.environ.get("ATLANTIC_USER", "")
+ATLANTIC_PASS = os.environ.get("ATLANTIC_PASS", "")
 ATLANTIC_PROMO    = "AMERIGY"
 
 # TDSP DUNS numbers → area keys (from Atlantic Energy API docs + ERCOT registry)
@@ -77,7 +78,7 @@ ATLANTIC_DUNS_TO_AREA = {
 
 # ── APG&E BROKER API ──────────────────────────────────────────────────────────
 APGE_API_URL      = "https://api.apge.com:9810/v1/OfferLookup"
-APGE_API_KEY      = "6KUugqm0HGJJyliOk25Xutzwb4bNKUwKoTwiakA2XAG8p3VQScaeSvuqrk1ow2tM"
+APGE_API_KEY = os.environ.get("APGE_API_KEY", "")
 APGE_CAMPAIGN     = "Amerigy"
 APGE_LDC_TO_AREA  = {
     "ONC": "oncor",
