@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-21T06:56:08Z",
-  "updated_display": "6:56 AM UTC, December 21, 2026",
+  "updated_at": "2026-12-21T15:04:17Z",
+  "updated_display": "3:04 PM UTC, December 21, 2026",
   "source": "powertochoose",
   "service_areas_live": [
     "Oncor (DFW / East Texas)",
@@ -23,7 +23,15 @@
       "logo": "https://amerigyenergy.com/wp-content/uploads/2020/03/Frontier-Utilities.jpg",
       "service_area": "aep",
       "plan_name": "Frontier Power Saver 12",
-      "source": "powertochoose"
+      "source": "powertochoose",
+      "p500": 12.5,
+      "p1000": 12.1,
+      "p2000": 12.0,
+      "usage_sensitive": false,
+      "etf": "$150",
+      "efl_url": "https://eflviewer.frontierutilities.com/eflviewer.aspx?lang=EN&prodcode=FPOWSVR12&tdspcode=AEP_CENT",
+      "tos_url": "https://eflviewer.frontierutilities.com/eflviewer.aspx?lang=EN&prodcode=TOS",
+      "yrac_url": "https://eflviewer.frontierutilities.com/eflviewer.aspx?lang=EN&prodcode=YRAC"
     },
     {
       "supplier": "APG&E",
@@ -34,7 +42,15 @@
       "logo": "https://amerigyenergy.com/wp-content/uploads/2021/01/APGE2_result-e1611274352488.jpg",
       "service_area": "aep",
       "plan_name": "Amerigy 12",
-      "source": "apge_api"
+      "source": "apge_api",
+      "p500": 12.6,
+      "p1000": 12.3,
+      "p2000": 12.1,
+      "usage_sensitive": false,
+      "etf": "$125",
+      "efl_url": "",
+      "tos_url": "",
+      "yrac_url": ""
     },
     {
       "supplier": "APG&E",
@@ -45,40 +61,72 @@
       "logo": "https://amerigyenergy.com/wp-content/uploads/2021/01/APGE2_result-e1611274352488.jpg",
       "service_area": "aep",
       "plan_name": "Amerigy 12",
-      "source": "apge_api"
+      "source": "apge_api",
+      "p500": 12.7,
+      "p1000": 12.3,
+      "p2000": 12.2,
+      "usage_sensitive": false,
+      "etf": "$125",
+      "efl_url": "",
+      "tos_url": "",
+      "yrac_url": ""
+    },
+    {
+      "supplier": "APG&E",
+      "term": 17,
+      "rate": 12.2,
+      "renewable_pct": 5,
+      "enroll_url": "https://www.apge.com/amerigy",
+      "logo": "https://amerigyenergy.com/wp-content/uploads/2021/01/APGE2_result-e1611274352488.jpg",
+      "service_area": "aep",
+      "plan_name": "Amerigy 17",
+      "source": "apge_api",
+      "p500": 12.7,
+      "p1000": 12.4,
+      "p2000": 12.2,
+      "usage_sensitive": false,
+      "etf": "$175",
+      "efl_url": "",
+      "tos_url": "",
+      "yrac_url": ""
+    },
+    {
+      "supplier": "APG&E",
+      "term": 18,
+      "rate": 12.2,
+      "renewable_pct": 5,
+      "enroll_url": "https://www.apge.com/amerigy",
+      "logo": "https://amerigyenergy.com/wp-content/uploads/2021/01/APGE2_result-e1611274352488.jpg",
+      "service_area": "aep",
+      "plan_name": "Amerigy 18",
+      "source": "apge_api",
+      "p500": 12.7,
+      "p1000": 12.4,
+      "p2000": 12.2,
+      "usage_sensitive": false,
+      "etf": "$175",
+      "efl_url": "",
+      "tos_url": "",
+      "yrac_url": ""
     },
     {
       "supplier": "APG&E",
       "term": 15,
-      "rate": 12.2,
+      "rate": 12.3,
       "renewable_pct": 5,
       "enroll_url": "https://www.apge.com/amerigy",
       "logo": "https://amerigyenergy.com/wp-content/uploads/2021/01/APGE2_result-e1611274352488.jpg",
       "service_area": "aep",
       "plan_name": "Amerigy 15",
-      "source": "apge_api"
-    },
-    {
-      "supplier": "APG&E",
-      "term": 17,
-      "rate": 12.2,
-      "renewable_pct": 5,
-      "enroll_url": "https://www.apge.com/amerigy",
-      "logo": "https://amerigyenergy.com/wp-content/uploads/2021/01/APGE2_result-e1611274352488.jpg",
-      "service_area": "aep",
-      "plan_name": "Amerigy 17",
-      "source": "apge_api"
-    },
-    {
-      "supplier": "APG&E",
-      "term": 18,
-      "rate": 12.2,
-      "renewable_pct": 5,
-      "enroll_url": "https://www.apge.com/amerigy",
-      "logo": "https://amerigyenergy.com/wp-content/uploads/2021/01/APGE2_result-e1611274352488.jpg",
-      "service_area": "aep",
-      "plan_name": "Amerigy 18",
-      "source": "apge_api"
+      "source": "apge_api",
+      "p500": 12.7,
+      "p1000": 12.4,
+      "p2000": 12.3,
+      "usage_sensitive": false,
+      "etf": "$175",
+      "efl_url": "",
+      "tos_url": "",
+      "yrac_url": ""
     },
     {
       "supplier": "APG&E",
@@ -89,7 +137,15 @@
       "logo": "https://amerigyenergy.com/wp-content/uploads/2021/01/APGE2_result-e1611274352488.jpg",
       "service_area": "aep",
       "plan_name": "Amerigy 17",
-      "source": "apge_api"
+      "source": "apge_api",
+      "p500": 12.9,
+      "p1000": 12.6,
+      "p2000": 12.4,
+      "usage_sensitive": false,
+      "etf": "$175",
+      "efl_url": "",
+      "tos_url": "",
+      "yrac_url": ""
     },
     {
       "supplier": "APG&E",
@@ -100,7 +156,15 @@
       "logo": "https://amerigyenergy.com/wp-content/uploads/2021/01/APGE2_result-e1611274352488.jpg",
       "service_area": "aep",
       "plan_name": "Amerigy 18",
-      "source": "apge_api"
+      "source": "apge_api",
+      "p500": 12.9,
+      "p1000": 12.6,
+      "p2000": 12.4,
+      "usage_sensitive": false,
+      "etf": "$175",
+      "efl_url": "",
+      "tos_url": "",
+      "yrac_url": ""
     },
     {
       "supplier": "Think Energy",
@@ -112,7 +176,15 @@
       "service_area": "aep",
       "plan_name": "Think Clean 12",
       "source": "powertochoose",
-      "base_fee_note": "+$4.95/mo base fee"
+      "base_fee_note": "+$4.95/mo base fee",
+      "p500": 13.8,
+      "p1000": 12.9,
+      "p2000": 12.5,
+      "usage_sensitive": false,
+      "etf": "$200",
+      "efl_url": "https://api.thinkenergy.onproton.io/enrollment/get_latest_document?lang=es&product_code=tx.thinkclean.noap.fixed&tdsp_id=6&doc_type=EFL&term=12&promo_code=PTC1",
+      "tos_url": "https://think-docs.s3.us-east-1.amazonaws.com/TOS/2024.11.08/Think+Energy+RESI+TOS_V20241108_ES(US).pdf",
+      "yrac_url": "https://think-docs.s3.amazonaws.com/YRAC/20240130/Think+Energy+RESI+YRAC+20240130_ES(US).pdf"
     },
     {
       "supplier": "APG&E",
@@ -123,7 +195,15 @@
       "logo": "https://amerigyenergy.com/wp-content/uploads/2021/01/APGE2_result-e1611274352488.jpg",
       "service_area": "aep",
       "plan_name": "Amerigy 15",
-      "source": "apge_api"
+      "source": "apge_api",
+      "p500": 13.0,
+      "p1000": 12.7,
+      "p2000": 12.5,
+      "usage_sensitive": false,
+      "etf": "$175",
+      "efl_url": "",
+      "tos_url": "",
+      "yrac_url": ""
     },
     {
       "supplier": "APG&E",
@@ -134,7 +214,15 @@
       "logo": "https://amerigyenergy.com/wp-content/uploads/2021/01/APGE2_result-e1611274352488.jpg",
       "service_area": "lubbock",
       "plan_name": "Amerigy 12",
-      "source": "apge_api"
+      "source": "apge_api",
+      "p500": 13.0,
+      "p1000": 12.7,
+      "p2000": 12.6,
+      "usage_sensitive": false,
+      "etf": "$125",
+      "efl_url": "",
+      "tos_url": "",
+      "yrac_url": ""
     },
     {
       "supplier": "APG&E",
@@ -145,7 +233,15 @@
       "logo": "https://amerigyenergy.com/wp-content/uploads/2021/01/APGE2_result-e1611274352488.jpg",
       "service_area": "aep",
       "plan_name": "SimpleSaver 12",
-      "source": "apge_api"
+      "source": "apge_api",
+      "p500": 18.2,
+      "p1000": 7.9,
+      "p2000": 12.7,
+      "usage_sensitive": true,
+      "etf": "$125",
+      "efl_url": "",
+      "tos_url": "",
+      "yrac_url": ""
     },
     {
       "supplier": "APG&E",
@@ -156,7 +252,15 @@
       "logo": "https://amerigyenergy.com/wp-content/uploads/2021/01/APGE2_result-e1611274352488.jpg",
       "service_area": "aep",
       "plan_name": "Amerigy 24",
-      "source": "apge_api"
+      "source": "apge_api",
+      "p500": 13.2,
+      "p1000": 12.9,
+      "p2000": 12.7,
+      "usage_sensitive": false,
+      "etf": "$175",
+      "efl_url": "",
+      "tos_url": "",
+      "yrac_url": ""
     },
     {
       "supplier": "APG&E",
@@ -167,18 +271,15 @@
       "logo": "https://amerigyenergy.com/wp-content/uploads/2021/01/APGE2_result-e1611274352488.jpg",
       "service_area": "aep",
       "plan_name": "SimpleSaver 12",
-      "source": "apge_api"
-    },
-    {
-      "supplier": "APG&E",
-      "term": 15,
-      "rate": 12.8,
-      "renewable_pct": 5,
-      "enroll_url": "https://www.apge.com/amerigy",
-      "logo": "https://amerigyenergy.com/wp-content/uploads/2021/01/APGE2_result-e1611274352488.jpg",
-      "service_area": "aep",
-      "plan_name": "SimpleSaver 15",
-      "source": "apge_api"
+      "source": "apge_api",
+      "p500": 18.3,
+      "p1000": 7.9,
+      "p2000": 12.8,
+      "usage_sensitive": true,
+      "etf": "$125",
+      "efl_url": "",
+      "tos_url": "",
+      "yrac_url": ""
     },
     {
       "supplier": "APG&E",
@@ -189,7 +290,15 @@
       "logo": "https://amerigyenergy.com/wp-content/uploads/2021/01/APGE2_result-e1611274352488.jpg",
       "service_area": "lubbock",
       "plan_name": "Amerigy 17",
-      "source": "apge_api"
+      "source": "apge_api",
+      "p500": 13.2,
+      "p1000": 13.0,
+      "p2000": 12.8,
+      "usage_sensitive": false,
+      "etf": "$175",
+      "efl_url": "",
+      "tos_url": "",
+      "yrac_url": ""
     },
     {
       "supplier": "APG&E",
@@ -200,7 +309,34 @@
       "logo": "https://amerigyenergy.com/wp-content/uploads/2021/01/APGE2_result-e1611274352488.jpg",
       "service_area": "lubbock",
       "plan_name": "Amerigy 18",
-      "source": "apge_api"
+      "source": "apge_api",
+      "p500": 13.2,
+      "p1000": 13.0,
+      "p2000": 12.8,
+      "usage_sensitive": false,
+      "etf": "$175",
+      "efl_url": "",
+      "tos_url": "",
+      "yrac_url": ""
+    },
+    {
+      "supplier": "APG&E",
+      "term": 15,
+      "rate": 12.9,
+      "renewable_pct": 5,
+      "enroll_url": "https://www.apge.com/amerigy",
+      "logo": "https://amerigyenergy.com/wp-content/uploads/2021/01/APGE2_result-e1611274352488.jpg",
+      "service_area": "aep",
+      "plan_name": "SimpleSaver 15",
+      "source": "apge_api",
+      "p500": 18.3,
+      "p1000": 8.0,
+      "p2000": 12.9,
+      "usage_sensitive": true,
+      "etf": "$175",
+      "efl_url": "",
+      "tos_url": "",
+      "yrac_url": ""
     },
     {
       "supplier": "APG&E",
@@ -211,7 +347,15 @@
       "logo": "https://amerigyenergy.com/wp-content/uploads/2021/01/APGE2_result-e1611274352488.jpg",
       "service_area": "lubbock",
       "plan_name": "Amerigy 15",
-      "source": "apge_api"
+      "source": "apge_api",
+      "p500": 13.3,
+      "p1000": 13.1,
+      "p2000": 12.9,
+      "usage_sensitive": false,
+      "etf": "$175",
+      "efl_url": "",
+      "tos_url": "",
+      "yrac_url": ""
     },
     {
       "supplier": "Chariot Energy",
@@ -222,7 +366,15 @@
       "logo": "https://amerigyenergy.com/wp-content/uploads/2020/03/chariot.png",
       "service_area": "centerpoint",
       "plan_name": "Bright Nights 15",
-      "source": "chariot_api"
+      "source": "chariot_api",
+      "p500": 15.1,
+      "p1000": 13.7,
+      "p2000": 12.9,
+      "usage_sensitive": false,
+      "etf": "$15",
+      "efl_url": "",
+      "tos_url": "",
+      "yrac_url": ""
     },
     {
       "supplier": "Frontier Utilities",
@@ -233,7 +385,15 @@
       "logo": "https://amerigyenergy.com/wp-content/uploads/2020/03/Frontier-Utilities.jpg",
       "service_area": "lubbock",
       "plan_name": "Frontier Power Saver 12",
-      "source": "powertochoose"
+      "source": "powertochoose",
+      "p500": 13.3,
+      "p1000": 13.1,
+      "p2000": 13.0,
+      "usage_sensitive": false,
+      "etf": "$150",
+      "efl_url": "https://eflviewer.frontierutilities.com/eflviewer.aspx?lang=EN&prodcode=FPOWSVR12&tdspcode=LPL",
+      "tos_url": "https://eflviewer.frontierutilities.com/eflviewer.aspx?lang=EN&prodcode=TOS",
+      "yrac_url": "https://eflviewer.frontierutilities.com/eflviewer.aspx?lang=EN&prodcode=YRAC"
     },
     {
       "supplier": "APG&E",
@@ -244,7 +404,15 @@
       "logo": "https://amerigyenergy.com/wp-content/uploads/2021/01/APGE2_result-e1611274352488.jpg",
       "service_area": "aep",
       "plan_name": "Amerigy 24",
-      "source": "apge_api"
+      "source": "apge_api",
+      "p500": 13.5,
+      "p1000": 13.2,
+      "p2000": 13.0,
+      "usage_sensitive": false,
+      "etf": "$175",
+      "efl_url": "",
+      "tos_url": "",
+      "yrac_url": ""
     },
     {
       "supplier": "Frontier Utilities",
@@ -255,7 +423,15 @@
       "logo": "https://amerigyenergy.com/wp-content/uploads/2020/03/Frontier-Utilities.jpg",
       "service_area": "oncor",
       "plan_name": "Frontier Power Saver 12",
-      "source": "powertochoose"
+      "source": "powertochoose",
+      "p500": 13.7,
+      "p1000": 13.3,
+      "p2000": 13.1,
+      "usage_sensitive": false,
+      "etf": "$150",
+      "efl_url": "https://eflviewer.frontierutilities.com/eflviewer.aspx?lang=EN&prodcode=FPOWSVR12&tdspcode=ONCOR_ELEC",
+      "tos_url": "https://eflviewer.frontierutilities.com/eflviewer.aspx?lang=EN&prodcode=TOS",
+      "yrac_url": "https://eflviewer.frontierutilities.com/eflviewer.aspx?lang=EN&prodcode=YRAC"
     },
     {
       "supplier": "BKV Energy",
@@ -266,7 +442,15 @@
       "logo": "https://amerigyenergy.com/wp-content/uploads/2023/09/BKV_Logo_Vertical_RGB.png",
       "service_area": "aep",
       "plan_name": "Verbena 12",
-      "source": "bkv_api"
+      "source": "bkv_api",
+      "p500": 13.6,
+      "p1000": 13.3,
+      "p2000": 13.1,
+      "usage_sensitive": false,
+      "etf": "$20",
+      "efl_url": "https://enroll.bkvenergy.com/Home/EFL?productCode=RN00001493&term=12&promo=AFFAME0001",
+      "tos_url": "https://enroll.bkvenergy.com/Home/TOS?productId=322347&promo=",
+      "yrac_url": "https://enroll.bkvenergy.com/Home/YRAC?productId=322347&promo="
     },
     {
       "supplier": "Chariot Energy",
@@ -277,7 +461,15 @@
       "logo": "https://amerigyenergy.com/wp-content/uploads/2020/03/chariot.png",
       "service_area": "centerpoint",
       "plan_name": "Chariot Test Nights & Weekends",
-      "source": "chariot_api"
+      "source": "chariot_api",
+      "p500": 15.3,
+      "p1000": 13.8,
+      "p2000": 13.1,
+      "usage_sensitive": false,
+      "etf": "$15",
+      "efl_url": "",
+      "tos_url": "",
+      "yrac_url": ""
     },
     {
       "supplier": "BKV Energy",
@@ -288,7 +480,15 @@
       "logo": "https://amerigyenergy.com/wp-content/uploads/2023/09/BKV_Logo_Vertical_RGB.png",
       "service_area": "aep",
       "plan_name": "Verbena 13",
-      "source": "bkv_api"
+      "source": "bkv_api",
+      "p500": 13.6,
+      "p1000": 13.3,
+      "p2000": 13.1,
+      "usage_sensitive": false,
+      "etf": "$20",
+      "efl_url": "https://enroll.bkvenergy.com/Home/EFL?productCode=RN00197363&term=13&promo=AFFAME0001",
+      "tos_url": "https://enroll.bkvenergy.com/Home/TOS?productId=323057&promo=",
+      "yrac_url": "https://enroll.bkvenergy.com/Home/YRAC?productId=323057&promo="
     },
     {
       "supplier": "APG&E",
@@ -299,7 +499,15 @@
       "logo": "https://amerigyenergy.com/wp-content/uploads/2021/01/APGE2_result-e1611274352488.jpg",
       "service_area": "aep",
       "plan_name": "SimpleSaver 15",
-      "source": "apge_api"
+      "source": "apge_api",
+      "p500": 18.6,
+      "p1000": 8.3,
+      "p2000": 13.1,
+      "usage_sensitive": true,
+      "etf": "$175",
+      "efl_url": "",
+      "tos_url": "",
+      "yrac_url": ""
     },
     {
       "supplier": "APG&E",
@@ -310,7 +518,15 @@
       "logo": "https://amerigyenergy.com/wp-content/uploads/2021/01/APGE2_result-e1611274352488.jpg",
       "service_area": "aep",
       "plan_name": "Amerigy 36",
-      "source": "apge_api"
+      "source": "apge_api",
+      "p500": 13.6,
+      "p1000": 13.3,
+      "p2000": 13.1,
+      "usage_sensitive": false,
+      "etf": "$225",
+      "efl_url": "",
+      "tos_url": "",
+      "yrac_url": ""
     },
     {
       "supplier": "Frontier Utilities",
@@ -321,7 +537,15 @@
       "logo": "https://amerigyenergy.com/wp-content/uploads/2020/03/Frontier-Utilities.jpg",
       "service_area": "centerpoint",
       "plan_name": "Frontier Power Saver 12",
-      "source": "powertochoose"
+      "source": "powertochoose",
+      "p500": 13.9,
+      "p1000": 13.4,
+      "p2000": 13.2,
+      "usage_sensitive": false,
+      "etf": "$150",
+      "efl_url": "https://eflviewer.frontierutilities.com/eflviewer.aspx?lang=EN&prodcode=FPOWSVR12&tdspcode=CNP",
+      "tos_url": "https://eflviewer.frontierutilities.com/eflviewer.aspx?lang=EN&prodcode=TOS",
+      "yrac_url": "https://eflviewer.frontierutilities.com/eflviewer.aspx?lang=EN&prodcode=YRAC"
     },
     {
       "supplier": "Think Energy",
@@ -333,7 +557,15 @@
       "service_area": "lubbock",
       "plan_name": "Think Clean 12",
       "source": "powertochoose",
-      "base_fee_note": "+$4.95/mo base fee"
+      "base_fee_note": "+$4.95/mo base fee",
+      "p500": 14.3,
+      "p1000": 13.6,
+      "p2000": 13.2,
+      "usage_sensitive": false,
+      "etf": "$200",
+      "efl_url": "https://api.thinkenergy.onproton.io/enrollment/get_latest_document?lang=es&product_code=tx.thinkclean.noap.fixed&tdsp_id=9&doc_type=EFL&term=12&promo_code=PTC1",
+      "tos_url": "https://think-docs.s3.us-east-1.amazonaws.com/TOS/2024.11.08/Think+Energy+RESI+TOS_V20241108_ES(US).pdf",
+      "yrac_url": "https://think-docs.s3.amazonaws.com/YRAC/20240130/Think+Energy+RESI+YRAC+20240130_ES(US).pdf"
     },
     {
       "supplier": "BKV Energy",
@@ -344,7 +576,15 @@
       "logo": "https://amerigyenergy.com/wp-content/uploads/2023/09/BKV_Logo_Vertical_RGB.png",
       "service_area": "aep",
       "plan_name": "Verbena Green 12",
-      "source": "bkv_api"
+      "source": "bkv_api",
+      "p500": 13.6,
+      "p1000": 13.3,
+      "p2000": 13.2,
+      "usage_sensitive": false,
+      "etf": "$20",
+      "efl_url": "https://enroll.bkvenergy.com/Home/EFL?productCode=RN00001498&term=12&promo=AFFAME0001",
+      "tos_url": "https://enroll.bkvenergy.com/Home/TOS?productId=322327&promo=",
+      "yrac_url": "https://enroll.bkvenergy.com/Home/YRAC?productId=322327&promo="
     },
     {
       "supplier": "APG&E",
@@ -355,7 +595,15 @@
       "logo": "https://amerigyenergy.com/wp-content/uploads/2021/01/APGE2_result-e1611274352488.jpg",
       "service_area": "lubbock",
       "plan_name": "SimpleSaver 12",
-      "source": "apge_api"
+      "source": "apge_api",
+      "p500": 18.6,
+      "p1000": 8.3,
+      "p2000": 13.2,
+      "usage_sensitive": true,
+      "etf": "$125",
+      "efl_url": "",
+      "tos_url": "",
+      "yrac_url": ""
     },
     {
       "supplier": "Think Energy",
@@ -367,7 +615,15 @@
       "service_area": "aep",
       "plan_name": "Think Clean 24",
       "source": "powertochoose",
-      "base_fee_note": "+$4.95/mo base fee"
+      "base_fee_note": "+$4.95/mo base fee",
+      "p500": 14.5,
+      "p1000": 13.7,
+      "p2000": 13.2,
+      "usage_sensitive": false,
+      "etf": "$200",
+      "efl_url": "https://api.thinkenergy.onproton.io/enrollment/get_latest_document?lang=en&product_code=tx.thinkclean.ap.fixed&tdsp_id=6&doc_type=EFL&term=24&promo_code=PTC1",
+      "tos_url": "https://think-docs.s3.us-east-1.amazonaws.com/TOS/2024.11.08/Think+Energy+RESI+TOS_V20241108_EN(US).pdf",
+      "yrac_url": "https://think-docs.s3.amazonaws.com/YRAC/20240130/Think+Energy+RESI+YRAC+20240130_EN(US).pdf"
     },
     {
       "supplier": "APG&E",
@@ -378,7 +634,15 @@
       "logo": "https://amerigyenergy.com/wp-content/uploads/2021/01/APGE2_result-e1611274352488.jpg",
       "service_area": "oncor",
       "plan_name": "Amerigy 12",
-      "source": "apge_api"
+      "source": "apge_api",
+      "p500": 13.9,
+      "p1000": 13.5,
+      "p2000": 13.3,
+      "usage_sensitive": false,
+      "etf": "$125",
+      "efl_url": "",
+      "tos_url": "",
+      "yrac_url": ""
     },
     {
       "supplier": "BKV Energy",
@@ -389,7 +653,15 @@
       "logo": "https://amerigyenergy.com/wp-content/uploads/2023/09/BKV_Logo_Vertical_RGB.png",
       "service_area": "aep",
       "plan_name": "Verbena 14",
-      "source": "bkv_api"
+      "source": "bkv_api",
+      "p500": 13.8,
+      "p1000": 13.4,
+      "p2000": 13.3,
+      "usage_sensitive": false,
+      "etf": "$20",
+      "efl_url": "https://enroll.bkvenergy.com/Home/EFL?productCode=RN00197357&term=14&promo=AFFAME0001",
+      "tos_url": "https://enroll.bkvenergy.com/Home/TOS?productId=323063&promo=",
+      "yrac_url": "https://enroll.bkvenergy.com/Home/YRAC?productId=323063&promo="
     },
     {
       "supplier": "BKV Energy",
@@ -400,7 +672,15 @@
       "logo": "https://amerigyenergy.com/wp-content/uploads/2023/09/BKV_Logo_Vertical_RGB.png",
       "service_area": "aep",
       "plan_name": "Verbena 15",
-      "source": "bkv_api"
+      "source": "bkv_api",
+      "p500": 13.8,
+      "p1000": 13.5,
+      "p2000": 13.3,
+      "usage_sensitive": false,
+      "etf": "$20",
+      "efl_url": "https://enroll.bkvenergy.com/Home/EFL?productCode=RN00089775&term=15&promo=AFFAME0001",
+      "tos_url": "https://enroll.bkvenergy.com/Home/TOS?productId=322799&promo=",
+      "yrac_url": "https://enroll.bkvenergy.com/Home/YRAC?productId=322799&promo="
     },
     {
       "supplier": "BKV Energy",
@@ -411,7 +691,15 @@
       "logo": "https://amerigyenergy.com/wp-content/uploads/2023/09/BKV_Logo_Vertical_RGB.png",
       "service_area": "aep",
       "plan_name": "Verbena 18",
-      "source": "bkv_api"
+      "source": "bkv_api",
+      "p500": 13.8,
+      "p1000": 13.5,
+      "p2000": 13.3,
+      "usage_sensitive": false,
+      "etf": "$20",
+      "efl_url": "https://enroll.bkvenergy.com/Home/EFL?productCode=RN00089781&term=18&promo=AFFAME0001",
+      "tos_url": "https://enroll.bkvenergy.com/Home/TOS?productId=322794&promo=",
+      "yrac_url": "https://enroll.bkvenergy.com/Home/YRAC?productId=322794&promo="
     },
     {
       "supplier": "APG&E",
@@ -422,7 +710,15 @@
       "logo": "https://amerigyenergy.com/wp-content/uploads/2021/01/APGE2_result-e1611274352488.jpg",
       "service_area": "centerpoint",
       "plan_name": "Amerigy 12",
-      "source": "apge_api"
+      "source": "apge_api",
+      "p500": 14.1,
+      "p1000": 13.6,
+      "p2000": 13.4,
+      "usage_sensitive": false,
+      "etf": "$125",
+      "efl_url": "",
+      "tos_url": "",
+      "yrac_url": ""
     },
     {
       "supplier": "Chariot Energy",
@@ -433,7 +729,15 @@
       "logo": "https://amerigyenergy.com/wp-content/uploads/2020/03/chariot.png",
       "service_area": "centerpoint",
       "plan_name": "TXPowerSwitch14 12",
-      "source": "chariot_api"
+      "source": "chariot_api",
+      "p500": 14.1,
+      "p1000": 13.6,
+      "p2000": 13.4,
+      "usage_sensitive": false,
+      "etf": "$99",
+      "efl_url": "",
+      "tos_url": "",
+      "yrac_url": ""
     },
     {
       "supplier": "Chariot Energy",
@@ -444,7 +748,15 @@
       "logo": "https://amerigyenergy.com/wp-content/uploads/2020/03/chariot.png",
       "service_area": "centerpoint",
       "plan_name": "TXPowerSwitch14 12",
-      "source": "chariot_api"
+      "source": "chariot_api",
+      "p500": 14.1,
+      "p1000": 13.6,
+      "p2000": 13.4,
+      "usage_sensitive": false,
+      "etf": "$99",
+      "efl_url": "",
+      "tos_url": "",
+      "yrac_url": ""
     },
     {
       "supplier": "APG&E",
@@ -455,7 +767,15 @@
       "logo": "https://amerigyenergy.com/wp-content/uploads/2021/01/APGE2_result-e1611274352488.jpg",
       "service_area": "centerpoint",
       "plan_name": "Amerigy 17",
-      "source": "apge_api"
+      "source": "apge_api",
+      "p500": 14.2,
+      "p1000": 13.7,
+      "p2000": 13.4,
+      "usage_sensitive": false,
+      "etf": "$175",
+      "efl_url": "",
+      "tos_url": "",
+      "yrac_url": ""
     },
     {
       "supplier": "APG&E",
@@ -466,7 +786,15 @@
       "logo": "https://amerigyenergy.com/wp-content/uploads/2021/01/APGE2_result-e1611274352488.jpg",
       "service_area": "centerpoint",
       "plan_name": "Amerigy 18",
-      "source": "apge_api"
+      "source": "apge_api",
+      "p500": 14.1,
+      "p1000": 13.7,
+      "p2000": 13.4,
+      "usage_sensitive": false,
+      "etf": "$175",
+      "efl_url": "",
+      "tos_url": "",
+      "yrac_url": ""
     },
     {
       "supplier": "APG&E",
@@ -477,18 +805,15 @@
       "logo": "https://amerigyenergy.com/wp-content/uploads/2021/01/APGE2_result-e1611274352488.jpg",
       "service_area": "lubbock",
       "plan_name": "Amerigy 24",
-      "source": "apge_api"
-    },
-    {
-      "supplier": "APG&E",
-      "term": 15,
-      "rate": 13.5,
-      "renewable_pct": 5,
-      "enroll_url": "https://www.apge.com/amerigy",
-      "logo": "https://amerigyenergy.com/wp-content/uploads/2021/01/APGE2_result-e1611274352488.jpg",
-      "service_area": "oncor",
-      "plan_name": "Amerigy 15",
-      "source": "apge_api"
+      "source": "apge_api",
+      "p500": 13.8,
+      "p1000": 13.5,
+      "p2000": 13.4,
+      "usage_sensitive": false,
+      "etf": "$175",
+      "efl_url": "",
+      "tos_url": "",
+      "yrac_url": ""
     },
     {
       "supplier": "APG&E",
@@ -499,7 +824,15 @@
       "logo": "https://amerigyenergy.com/wp-content/uploads/2021/01/APGE2_result-e1611274352488.jpg",
       "service_area": "centerpoint",
       "plan_name": "Amerigy 15",
-      "source": "apge_api"
+      "source": "apge_api",
+      "p500": 14.2,
+      "p1000": 13.7,
+      "p2000": 13.5,
+      "usage_sensitive": false,
+      "etf": "$175",
+      "efl_url": "",
+      "tos_url": "",
+      "yrac_url": ""
     },
     {
       "supplier": "APG&E",
@@ -510,7 +843,15 @@
       "logo": "https://amerigyenergy.com/wp-content/uploads/2021/01/APGE2_result-e1611274352488.jpg",
       "service_area": "lubbock",
       "plan_name": "SimpleSaver 15",
-      "source": "apge_api"
+      "source": "apge_api",
+      "p500": 18.9,
+      "p1000": 8.7,
+      "p2000": 13.5,
+      "usage_sensitive": true,
+      "etf": "$175",
+      "efl_url": "",
+      "tos_url": "",
+      "yrac_url": ""
     },
     {
       "supplier": "APG&E",
@@ -521,7 +862,15 @@
       "logo": "https://amerigyenergy.com/wp-content/uploads/2021/01/APGE2_result-e1611274352488.jpg",
       "service_area": "oncor",
       "plan_name": "Amerigy 17",
-      "source": "apge_api"
+      "source": "apge_api",
+      "p500": 14.1,
+      "p1000": 13.7,
+      "p2000": 13.5,
+      "usage_sensitive": false,
+      "etf": "$175",
+      "efl_url": "",
+      "tos_url": "",
+      "yrac_url": ""
     },
     {
       "supplier": "BKV Energy",
@@ -532,7 +881,15 @@
       "logo": "https://amerigyenergy.com/wp-content/uploads/2023/09/BKV_Logo_Vertical_RGB.png",
       "service_area": "centerpoint",
       "plan_name": "Verbena 18",
-      "source": "bkv_api"
+      "source": "bkv_api",
+      "p500": 14.3,
+      "p1000": 13.8,
+      "p2000": 13.5,
+      "usage_sensitive": false,
+      "etf": "$20",
+      "efl_url": "https://enroll.bkvenergy.com/Home/EFL?productCode=RN00089778&term=18&promo=AFFAME0001",
+      "tos_url": "https://enroll.bkvenergy.com/Home/TOS?productId=322803&promo=",
+      "yrac_url": "https://enroll.bkvenergy.com/Home/YRAC?productId=322803&promo="
     },
     {
       "supplier": "APG&E",
@@ -543,7 +900,34 @@
       "logo": "https://amerigyenergy.com/wp-content/uploads/2021/01/APGE2_result-e1611274352488.jpg",
       "service_area": "oncor",
       "plan_name": "Amerigy 18",
-      "source": "apge_api"
+      "source": "apge_api",
+      "p500": 14.1,
+      "p1000": 13.7,
+      "p2000": 13.5,
+      "usage_sensitive": false,
+      "etf": "$175",
+      "efl_url": "",
+      "tos_url": "",
+      "yrac_url": ""
+    },
+    {
+      "supplier": "APG&E",
+      "term": 15,
+      "rate": 13.6,
+      "renewable_pct": 5,
+      "enroll_url": "https://www.apge.com/amerigy",
+      "logo": "https://amerigyenergy.com/wp-content/uploads/2021/01/APGE2_result-e1611274352488.jpg",
+      "service_area": "oncor",
+      "plan_name": "Amerigy 15",
+      "source": "apge_api",
+      "p500": 14.2,
+      "p1000": 13.8,
+      "p2000": 13.6,
+      "usage_sensitive": false,
+      "etf": "$175",
+      "efl_url": "",
+      "tos_url": "",
+      "yrac_url": ""
     },
     {
       "supplier": "APG&E",
@@ -554,18 +938,15 @@
       "logo": "https://amerigyenergy.com/wp-content/uploads/2021/01/APGE2_result-e1611274352488.jpg",
       "service_area": "aep",
       "plan_name": "Amerigy 36",
-      "source": "apge_api"
-    },
-    {
-      "supplier": "BKV Energy",
-      "term": 12,
-      "rate": 13.7,
-      "renewable_pct": 29,
-      "enroll_url": "https://enroll.bkvenergy.com/Home/Promo?Promocode=AFFAME0001",
-      "logo": "https://amerigyenergy.com/wp-content/uploads/2023/09/BKV_Logo_Vertical_RGB.png",
-      "service_area": "centerpoint",
-      "plan_name": "Verbena 12",
-      "source": "bkv_api"
+      "source": "apge_api",
+      "p500": 14.1,
+      "p1000": 13.8,
+      "p2000": 13.6,
+      "usage_sensitive": false,
+      "etf": "$225",
+      "efl_url": "",
+      "tos_url": "",
+      "yrac_url": ""
     },
     {
       "supplier": "BKV Energy",
@@ -576,7 +957,34 @@
       "logo": "https://amerigyenergy.com/wp-content/uploads/2023/09/BKV_Logo_Vertical_RGB.png",
       "service_area": "centerpoint",
       "plan_name": "Verbena Green 12",
-      "source": "bkv_api"
+      "source": "bkv_api",
+      "p500": 14.4,
+      "p1000": 13.9,
+      "p2000": 13.7,
+      "usage_sensitive": false,
+      "etf": "$20",
+      "efl_url": "https://enroll.bkvenergy.com/Home/EFL?productCode=RN00001495&term=12&promo=AFFAME0001",
+      "tos_url": "https://enroll.bkvenergy.com/Home/TOS?productId=322330&promo=",
+      "yrac_url": "https://enroll.bkvenergy.com/Home/YRAC?productId=322330&promo="
+    },
+    {
+      "supplier": "BKV Energy",
+      "term": 12,
+      "rate": 13.7,
+      "renewable_pct": 29,
+      "enroll_url": "https://enroll.bkvenergy.com/Home/Promo?Promocode=AFFAME0001",
+      "logo": "https://amerigyenergy.com/wp-content/uploads/2023/09/BKV_Logo_Vertical_RGB.png",
+      "service_area": "centerpoint",
+      "plan_name": "Verbena 12",
+      "source": "bkv_api",
+      "p500": 14.4,
+      "p1000": 13.9,
+      "p2000": 13.7,
+      "usage_sensitive": false,
+      "etf": "$20",
+      "efl_url": "https://enroll.bkvenergy.com/Home/EFL?productCode=RN00001490&term=12&promo=AFFAME0001",
+      "tos_url": "https://enroll.bkvenergy.com/Home/TOS?productId=322350&promo=",
+      "yrac_url": "https://enroll.bkvenergy.com/Home/YRAC?productId=322350&promo="
     },
     {
       "supplier": "Atlantex Power",
@@ -587,7 +995,15 @@
       "logo": "https://amerigyenergy.com/wp-content/uploads/2024/10/ae-texas-temp-logo.png",
       "service_area": "oncor",
       "plan_name": "Luminous",
-      "source": "atlantic_api"
+      "source": "atlantic_api",
+      "p500": 14.27,
+      "p1000": 13.86,
+      "p2000": 13.66,
+      "usage_sensitive": false,
+      "etf": "$20 per month left",
+      "efl_url": "https://enroll.atlantexpower.com/EmailHTML/efl.aspx?RateID=3308&BrandID=3&PromoCodeID=38",
+      "tos_url": "https://enroll.atlantexpower.com/App_Assets/EnrollmentFiles/TOS.pdf",
+      "yrac_url": "https://enroll.atlantexpower.com/App_Assets/EnrollmentFiles/YRAC.pdf"
     },
     {
       "supplier": "Atlantex Power",
@@ -598,7 +1014,15 @@
       "logo": "https://amerigyenergy.com/wp-content/uploads/2024/10/ae-texas-temp-logo.png",
       "service_area": "centerpoint",
       "plan_name": "Luminous",
-      "source": "atlantic_api"
+      "source": "atlantic_api",
+      "p500": 14.43,
+      "p1000": 13.94,
+      "p2000": 13.7,
+      "usage_sensitive": false,
+      "etf": "$20 per month left",
+      "efl_url": "https://enroll.atlantexpower.com/EmailHTML/efl.aspx?RateID=3305&BrandID=3&PromoCodeID=38",
+      "tos_url": "https://enroll.atlantexpower.com/App_Assets/EnrollmentFiles/TOS.pdf",
+      "yrac_url": "https://enroll.atlantexpower.com/App_Assets/EnrollmentFiles/YRAC.pdf"
     },
     {
       "supplier": "Atlantex Power",
@@ -609,7 +1033,15 @@
       "logo": "https://amerigyenergy.com/wp-content/uploads/2024/10/ae-texas-temp-logo.png",
       "service_area": "aep",
       "plan_name": "Luminous",
-      "source": "atlantic_api"
+      "source": "atlantic_api",
+      "p500": 14.21,
+      "p1000": 13.89,
+      "p2000": 13.73,
+      "usage_sensitive": false,
+      "etf": "$20 per month left",
+      "efl_url": "https://enroll.atlantexpower.com/EmailHTML/efl.aspx?RateID=3304&BrandID=3&PromoCodeID=38",
+      "tos_url": "https://enroll.atlantexpower.com/App_Assets/EnrollmentFiles/TOS.pdf",
+      "yrac_url": "https://enroll.atlantexpower.com/App_Assets/EnrollmentFiles/YRAC.pdf"
     },
     {
       "supplier": "BKV Energy",
@@ -620,7 +1052,15 @@
       "logo": "https://amerigyenergy.com/wp-content/uploads/2023/09/BKV_Logo_Vertical_RGB.png",
       "service_area": "centerpoint",
       "plan_name": "Verbena 13",
-      "source": "bkv_api"
+      "source": "bkv_api",
+      "p500": 14.4,
+      "p1000": 13.9,
+      "p2000": 13.7,
+      "usage_sensitive": false,
+      "etf": "$20",
+      "efl_url": "https://enroll.bkvenergy.com/Home/EFL?productCode=RN00197366&term=13&promo=AFFAME0001",
+      "tos_url": "https://enroll.bkvenergy.com/Home/TOS?productId=323054&promo=",
+      "yrac_url": "https://enroll.bkvenergy.com/Home/YRAC?productId=323054&promo="
     },
     {
       "supplier": "BKV Energy",
@@ -631,7 +1071,15 @@
       "logo": "https://amerigyenergy.com/wp-content/uploads/2023/09/BKV_Logo_Vertical_RGB.png",
       "service_area": "centerpoint",
       "plan_name": "Verbena 14",
-      "source": "bkv_api"
+      "source": "bkv_api",
+      "p500": 14.4,
+      "p1000": 13.9,
+      "p2000": 13.7,
+      "usage_sensitive": false,
+      "etf": "$20",
+      "efl_url": "https://enroll.bkvenergy.com/Home/EFL?productCode=RN00197360&term=14&promo=AFFAME0001",
+      "tos_url": "https://enroll.bkvenergy.com/Home/TOS?productId=323060&promo=",
+      "yrac_url": "https://enroll.bkvenergy.com/Home/YRAC?productId=323060&promo="
     },
     {
       "supplier": "BKV Energy",
@@ -642,7 +1090,15 @@
       "logo": "https://amerigyenergy.com/wp-content/uploads/2023/09/BKV_Logo_Vertical_RGB.png",
       "service_area": "centerpoint",
       "plan_name": "Verbena 15",
-      "source": "bkv_api"
+      "source": "bkv_api",
+      "p500": 14.4,
+      "p1000": 14.0,
+      "p2000": 13.7,
+      "usage_sensitive": false,
+      "etf": "$20",
+      "efl_url": "https://enroll.bkvenergy.com/Home/EFL?productCode=RN00089772&term=15&promo=AFFAME0001",
+      "tos_url": "https://enroll.bkvenergy.com/Home/TOS?productId=322802&promo=",
+      "yrac_url": "https://enroll.bkvenergy.com/Home/YRAC?productId=322802&promo="
     },
     {
       "supplier": "Chariot Energy",
@@ -653,7 +1109,15 @@
       "logo": "https://amerigyenergy.com/wp-content/uploads/2020/03/chariot.png",
       "service_area": "centerpoint",
       "plan_name": "Free Nights 36",
-      "source": "chariot_api"
+      "source": "chariot_api",
+      "p500": 15.9,
+      "p1000": 14.4,
+      "p2000": 13.7,
+      "usage_sensitive": false,
+      "etf": "$15",
+      "efl_url": "",
+      "tos_url": "",
+      "yrac_url": ""
     },
     {
       "supplier": "Think Energy",
@@ -665,7 +1129,15 @@
       "service_area": "centerpoint",
       "plan_name": "Think Clean 12",
       "source": "powertochoose",
-      "base_fee_note": "+$4.95/mo base fee"
+      "base_fee_note": "+$4.95/mo base fee",
+      "p500": 15.3,
+      "p1000": 14.3,
+      "p2000": 13.8,
+      "usage_sensitive": false,
+      "etf": "$200",
+      "efl_url": "https://api.thinkenergy.onproton.io/enrollment/get_latest_document?lang=en&product_code=tx.thinkclean.noap.fixed&tdsp_id=5&doc_type=EFL&term=12&promo_code=PTC1",
+      "tos_url": "https://think-docs.s3.us-east-1.amazonaws.com/TOS/2024.11.08/Think+Energy+RESI+TOS_V20241108_EN(US).pdf",
+      "yrac_url": "https://think-docs.s3.amazonaws.com/YRAC/20240130/Think+Energy+RESI+YRAC+20240130_EN(US).pdf"
     },
     {
       "supplier": "BKV Energy",
@@ -676,7 +1148,15 @@
       "logo": "https://amerigyenergy.com/wp-content/uploads/2023/09/BKV_Logo_Vertical_RGB.png",
       "service_area": "lubbock",
       "plan_name": "Verbena 12",
-      "source": "bkv_api"
+      "source": "bkv_api",
+      "p500": 14.2,
+      "p1000": 14.0,
+      "p2000": 13.8,
+      "usage_sensitive": false,
+      "etf": "$20",
+      "efl_url": "https://enroll.bkvenergy.com/Home/EFL?productCode=RN00001831&term=12&promo=AFFAME0001",
+      "tos_url": "https://enroll.bkvenergy.com/Home/TOS?productId=322352&promo=",
+      "yrac_url": "https://enroll.bkvenergy.com/Home/YRAC?productId=322352&promo="
     },
     {
       "supplier": "Chariot Energy",
@@ -687,7 +1167,15 @@
       "logo": "https://amerigyenergy.com/wp-content/uploads/2020/03/chariot.png",
       "service_area": "centerpoint",
       "plan_name": "Chariot Preferred 12",
-      "source": "chariot_api"
+      "source": "chariot_api",
+      "p500": 14.5,
+      "p1000": 14.0,
+      "p2000": 13.8,
+      "usage_sensitive": false,
+      "etf": "$150",
+      "efl_url": "",
+      "tos_url": "",
+      "yrac_url": ""
     },
     {
       "supplier": "Chariot Energy",
@@ -698,7 +1186,15 @@
       "logo": "https://amerigyenergy.com/wp-content/uploads/2020/03/chariot.png",
       "service_area": "centerpoint",
       "plan_name": "Chariot Preferred 12",
-      "source": "chariot_api"
+      "source": "chariot_api",
+      "p500": 14.5,
+      "p1000": 14.0,
+      "p2000": 13.8,
+      "usage_sensitive": false,
+      "etf": "$150",
+      "efl_url": "",
+      "tos_url": "",
+      "yrac_url": ""
     },
     {
       "supplier": "Chariot Energy",
@@ -709,7 +1205,15 @@
       "logo": "https://amerigyenergy.com/wp-content/uploads/2020/03/chariot.png",
       "service_area": "centerpoint",
       "plan_name": "TXPowerSwitch22 12",
-      "source": "chariot_api"
+      "source": "chariot_api",
+      "p500": 14.6,
+      "p1000": 14.1,
+      "p2000": 13.8,
+      "usage_sensitive": false,
+      "etf": "$99",
+      "efl_url": "",
+      "tos_url": "",
+      "yrac_url": ""
     },
     {
       "supplier": "Chariot Energy",
@@ -720,7 +1224,15 @@
       "logo": "https://amerigyenergy.com/wp-content/uploads/2020/03/chariot.png",
       "service_area": "centerpoint",
       "plan_name": "Free Nights 15",
-      "source": "chariot_api"
+      "source": "chariot_api",
+      "p500": 16.0,
+      "p1000": 14.6,
+      "p2000": 13.8,
+      "usage_sensitive": false,
+      "etf": "$15",
+      "efl_url": "",
+      "tos_url": "",
+      "yrac_url": ""
     },
     {
       "supplier": "Chariot Energy",
@@ -731,7 +1243,15 @@
       "logo": "https://amerigyenergy.com/wp-content/uploads/2020/03/chariot.png",
       "service_area": "centerpoint",
       "plan_name": "Chariot Choice 18",
-      "source": "chariot_api"
+      "source": "chariot_api",
+      "p500": 14.6,
+      "p1000": 14.1,
+      "p2000": 13.8,
+      "usage_sensitive": false,
+      "etf": "$150",
+      "efl_url": "",
+      "tos_url": "",
+      "yrac_url": ""
     },
     {
       "supplier": "Chariot Energy",
@@ -742,7 +1262,15 @@
       "logo": "https://amerigyenergy.com/wp-content/uploads/2020/03/chariot.png",
       "service_area": "centerpoint",
       "plan_name": "Chariot Choice 18",
-      "source": "chariot_api"
+      "source": "chariot_api",
+      "p500": 14.6,
+      "p1000": 14.1,
+      "p2000": 13.8,
+      "usage_sensitive": false,
+      "etf": "$150",
+      "efl_url": "",
+      "tos_url": "",
+      "yrac_url": ""
     },
     {
       "supplier": "Chariot Energy",
@@ -753,7 +1281,15 @@
       "logo": "https://amerigyenergy.com/wp-content/uploads/2020/03/chariot.png",
       "service_area": "centerpoint",
       "plan_name": "Free Nights 24",
-      "source": "chariot_api"
+      "source": "chariot_api",
+      "p500": 16.1,
+      "p1000": 14.6,
+      "p2000": 13.8,
+      "usage_sensitive": false,
+      "etf": "$15",
+      "efl_url": "",
+      "tos_url": "",
+      "yrac_url": ""
     },
     {
       "supplier": "Chariot Energy",
@@ -764,7 +1300,15 @@
       "logo": "https://amerigyenergy.com/wp-content/uploads/2020/03/chariot.png",
       "service_area": "centerpoint",
       "plan_name": "Chariot Choice 36",
-      "source": "chariot_api"
+      "source": "chariot_api",
+      "p500": 14.6,
+      "p1000": 14.1,
+      "p2000": 13.8,
+      "usage_sensitive": false,
+      "etf": "$150",
+      "efl_url": "",
+      "tos_url": "",
+      "yrac_url": ""
     },
     {
       "supplier": "Chariot Energy",
@@ -775,7 +1319,15 @@
       "logo": "https://amerigyenergy.com/wp-content/uploads/2020/03/chariot.png",
       "service_area": "centerpoint",
       "plan_name": "Chariot Choice 36",
-      "source": "chariot_api"
+      "source": "chariot_api",
+      "p500": 14.6,
+      "p1000": 14.1,
+      "p2000": 13.8,
+      "usage_sensitive": false,
+      "etf": "$150",
+      "efl_url": "",
+      "tos_url": "",
+      "yrac_url": ""
     },
     {
       "supplier": "Chariot Energy",
@@ -786,7 +1338,15 @@
       "logo": "https://amerigyenergy.com/wp-content/uploads/2020/03/chariot.png",
       "service_area": "centerpoint",
       "plan_name": "TXPowerSwitch22 36",
-      "source": "chariot_api"
+      "source": "chariot_api",
+      "p500": 14.6,
+      "p1000": 14.1,
+      "p2000": 13.8,
+      "usage_sensitive": false,
+      "etf": "$149",
+      "efl_url": "",
+      "tos_url": "",
+      "yrac_url": ""
     },
     {
       "supplier": "BKV Energy",
@@ -797,7 +1357,15 @@
       "logo": "https://amerigyenergy.com/wp-content/uploads/2023/09/BKV_Logo_Vertical_RGB.png",
       "service_area": "lubbock",
       "plan_name": "Verbena Green 12",
-      "source": "bkv_api"
+      "source": "bkv_api",
+      "p500": 14.3,
+      "p1000": 14.0,
+      "p2000": 13.9,
+      "usage_sensitive": false,
+      "etf": "$20",
+      "efl_url": "https://enroll.bkvenergy.com/Home/EFL?productCode=RN00001830&term=12&promo=AFFAME0001",
+      "tos_url": "https://enroll.bkvenergy.com/Home/TOS?productId=322332&promo=",
+      "yrac_url": "https://enroll.bkvenergy.com/Home/YRAC?productId=322332&promo="
     },
     {
       "supplier": "APG&E",
@@ -808,7 +1376,15 @@
       "logo": "https://amerigyenergy.com/wp-content/uploads/2021/01/APGE2_result-e1611274352488.jpg",
       "service_area": "oncor",
       "plan_name": "SimpleSaver 12",
-      "source": "apge_api"
+      "source": "apge_api",
+      "p500": 19.5,
+      "p1000": 9.1,
+      "p2000": 13.9,
+      "usage_sensitive": true,
+      "etf": "$125",
+      "efl_url": "",
+      "tos_url": "",
+      "yrac_url": ""
     },
     {
       "supplier": "Chariot Energy",
@@ -819,7 +1395,15 @@
       "logo": "https://amerigyenergy.com/wp-content/uploads/2020/03/chariot.png",
       "service_area": "centerpoint",
       "plan_name": "Free Nights 12",
-      "source": "chariot_api"
+      "source": "chariot_api",
+      "p500": 16.1,
+      "p1000": 14.6,
+      "p2000": 13.9,
+      "usage_sensitive": false,
+      "etf": "$15",
+      "efl_url": "",
+      "tos_url": "",
+      "yrac_url": ""
     },
     {
       "supplier": "BKV Energy",
@@ -830,7 +1414,15 @@
       "logo": "https://amerigyenergy.com/wp-content/uploads/2023/09/BKV_Logo_Vertical_RGB.png",
       "service_area": "lubbock",
       "plan_name": "Verbena 13",
-      "source": "bkv_api"
+      "source": "bkv_api",
+      "p500": 14.2,
+      "p1000": 14.0,
+      "p2000": 13.9,
+      "usage_sensitive": false,
+      "etf": "$20",
+      "efl_url": "https://enroll.bkvenergy.com/Home/EFL?productCode=RN00197367&term=13&promo=AFFAME0001",
+      "tos_url": "https://enroll.bkvenergy.com/Home/TOS?productId=323053&promo=",
+      "yrac_url": "https://enroll.bkvenergy.com/Home/YRAC?productId=323053&promo="
     },
     {
       "supplier": "Chariot Energy",
@@ -841,7 +1433,15 @@
       "logo": "https://amerigyenergy.com/wp-content/uploads/2020/03/chariot.png",
       "service_area": "centerpoint",
       "plan_name": "Chariot Choice 15",
-      "source": "chariot_api"
+      "source": "chariot_api",
+      "p500": 14.7,
+      "p1000": 14.2,
+      "p2000": 13.9,
+      "usage_sensitive": false,
+      "etf": "$150",
+      "efl_url": "",
+      "tos_url": "",
+      "yrac_url": ""
     },
     {
       "supplier": "Chariot Energy",
@@ -852,7 +1452,15 @@
       "logo": "https://amerigyenergy.com/wp-content/uploads/2020/03/chariot.png",
       "service_area": "centerpoint",
       "plan_name": "Chariot Choice 15",
-      "source": "chariot_api"
+      "source": "chariot_api",
+      "p500": 14.7,
+      "p1000": 14.2,
+      "p2000": 13.9,
+      "usage_sensitive": false,
+      "etf": "$150",
+      "efl_url": "",
+      "tos_url": "",
+      "yrac_url": ""
     },
     {
       "supplier": "BKV Energy",
@@ -863,7 +1471,15 @@
       "logo": "https://amerigyenergy.com/wp-content/uploads/2023/09/BKV_Logo_Vertical_RGB.png",
       "service_area": "centerpoint",
       "plan_name": "Verbena Green 24",
-      "source": "bkv_api"
+      "source": "bkv_api",
+      "p500": 14.7,
+      "p1000": 14.2,
+      "p2000": 13.9,
+      "usage_sensitive": false,
+      "etf": "$20",
+      "efl_url": "https://enroll.bkvenergy.com/Home/EFL?productCode=RN00001361&term=24&promo=AFFAME0001",
+      "tos_url": "https://enroll.bkvenergy.com/Home/TOS?productId=322323&promo=",
+      "yrac_url": "https://enroll.bkvenergy.com/Home/YRAC?productId=322323&promo="
     },
     {
       "supplier": "BKV Energy",
@@ -874,7 +1490,15 @@
       "logo": "https://amerigyenergy.com/wp-content/uploads/2023/09/BKV_Logo_Vertical_RGB.png",
       "service_area": "centerpoint",
       "plan_name": "Verbena 24",
-      "source": "bkv_api"
+      "source": "bkv_api",
+      "p500": 14.6,
+      "p1000": 14.1,
+      "p2000": 13.9,
+      "usage_sensitive": false,
+      "etf": "$20",
+      "efl_url": "https://enroll.bkvenergy.com/Home/EFL?productCode=RN00001500&term=24&promo=AFFAME0001",
+      "tos_url": "https://enroll.bkvenergy.com/Home/TOS?productId=322343&promo=",
+      "yrac_url": "https://enroll.bkvenergy.com/Home/YRAC?productId=322343&promo="
     },
     {
       "supplier": "BKV Energy",
@@ -885,7 +1509,15 @@
       "logo": "https://amerigyenergy.com/wp-content/uploads/2023/09/BKV_Logo_Vertical_RGB.png",
       "service_area": "aep",
       "plan_name": "Verbena 24",
-      "source": "bkv_api"
+      "source": "bkv_api",
+      "p500": 14.4,
+      "p1000": 14.1,
+      "p2000": 13.9,
+      "usage_sensitive": false,
+      "etf": "$20",
+      "efl_url": "https://enroll.bkvenergy.com/Home/EFL?productCode=RN00001503&term=24&promo=AFFAME0001",
+      "tos_url": "https://enroll.bkvenergy.com/Home/TOS?productId=322340&promo=",
+      "yrac_url": "https://enroll.bkvenergy.com/Home/YRAC?productId=322340&promo="
     },
     {
       "supplier": "Chariot Energy",
@@ -896,7 +1528,15 @@
       "logo": "https://amerigyenergy.com/wp-content/uploads/2020/03/chariot.png",
       "service_area": "centerpoint",
       "plan_name": "Transparent 24",
-      "source": "chariot_api"
+      "source": "chariot_api",
+      "p500": 13.9,
+      "p1000": 13.9,
+      "p2000": 13.9,
+      "usage_sensitive": false,
+      "etf": "$15",
+      "efl_url": "",
+      "tos_url": "",
+      "yrac_url": ""
     },
     {
       "supplier": "Chariot Energy",
@@ -907,7 +1547,15 @@
       "logo": "https://amerigyenergy.com/wp-content/uploads/2020/03/chariot.png",
       "service_area": "centerpoint",
       "plan_name": "Chariot Choice 24",
-      "source": "chariot_api"
+      "source": "chariot_api",
+      "p500": 14.7,
+      "p1000": 14.2,
+      "p2000": 13.9,
+      "usage_sensitive": false,
+      "etf": "$150",
+      "efl_url": "",
+      "tos_url": "",
+      "yrac_url": ""
     },
     {
       "supplier": "Chariot Energy",
@@ -918,7 +1566,15 @@
       "logo": "https://amerigyenergy.com/wp-content/uploads/2020/03/chariot.png",
       "service_area": "centerpoint",
       "plan_name": "Transparent 24",
-      "source": "chariot_api"
+      "source": "chariot_api",
+      "p500": 13.9,
+      "p1000": 13.9,
+      "p2000": 13.9,
+      "usage_sensitive": false,
+      "etf": "$15",
+      "efl_url": "",
+      "tos_url": "",
+      "yrac_url": ""
     },
     {
       "supplier": "Chariot Energy",
@@ -929,7 +1585,15 @@
       "logo": "https://amerigyenergy.com/wp-content/uploads/2020/03/chariot.png",
       "service_area": "centerpoint",
       "plan_name": "Chariot Choice 24",
-      "source": "chariot_api"
+      "source": "chariot_api",
+      "p500": 14.7,
+      "p1000": 14.2,
+      "p2000": 13.9,
+      "usage_sensitive": false,
+      "etf": "$150",
+      "efl_url": "",
+      "tos_url": "",
+      "yrac_url": ""
     },
     {
       "supplier": "Think Energy",
@@ -941,7 +1605,15 @@
       "service_area": "oncor",
       "plan_name": "Think Clean 12",
       "source": "powertochoose",
-      "base_fee_note": "+$4.95/mo base fee"
+      "base_fee_note": "+$4.95/mo base fee",
+      "p500": 15.3,
+      "p1000": 14.4,
+      "p2000": 14.0,
+      "usage_sensitive": false,
+      "etf": "$200",
+      "efl_url": "https://api.thinkenergy.onproton.io/enrollment/get_latest_document?lang=en&product_code=tx.thinkclean.noap.fixed&tdsp_id=3&doc_type=EFL&term=12&promo_code=PTC1",
+      "tos_url": "https://think-docs.s3.us-east-1.amazonaws.com/TOS/2024.11.08/Think+Energy+RESI+TOS_V20241108_EN(US).pdf",
+      "yrac_url": "https://think-docs.s3.amazonaws.com/YRAC/20240130/Think+Energy+RESI+YRAC+20240130_EN(US).pdf"
     },
     {
       "supplier": "BKV Energy",
@@ -952,7 +1624,15 @@
       "logo": "https://amerigyenergy.com/wp-content/uploads/2023/09/BKV_Logo_Vertical_RGB.png",
       "service_area": "oncor",
       "plan_name": "Verbena 12",
-      "source": "bkv_api"
+      "source": "bkv_api",
+      "p500": 14.6,
+      "p1000": 14.2,
+      "p2000": 14.0,
+      "usage_sensitive": false,
+      "etf": "$20",
+      "efl_url": "https://enroll.bkvenergy.com/Home/EFL?productCode=RN00001355&term=12&promo=AFFAME0001",
+      "tos_url": "https://enroll.bkvenergy.com/Home/TOS?productId=322351&promo=",
+      "yrac_url": "https://enroll.bkvenergy.com/Home/YRAC?productId=322351&promo="
     },
     {
       "supplier": "BKV Energy",
@@ -963,7 +1643,15 @@
       "logo": "https://amerigyenergy.com/wp-content/uploads/2023/09/BKV_Logo_Vertical_RGB.png",
       "service_area": "oncor",
       "plan_name": "Verbena Green 12",
-      "source": "bkv_api"
+      "source": "bkv_api",
+      "p500": 14.6,
+      "p1000": 14.2,
+      "p2000": 14.0,
+      "usage_sensitive": false,
+      "etf": "$20",
+      "efl_url": "https://enroll.bkvenergy.com/Home/EFL?productCode=RN00001352&term=12&promo=AFFAME0001",
+      "tos_url": "https://enroll.bkvenergy.com/Home/TOS?productId=322331&promo=",
+      "yrac_url": "https://enroll.bkvenergy.com/Home/YRAC?productId=322331&promo="
     },
     {
       "supplier": "APG&E",
@@ -974,7 +1662,15 @@
       "logo": "https://amerigyenergy.com/wp-content/uploads/2021/01/APGE2_result-e1611274352488.jpg",
       "service_area": "centerpoint",
       "plan_name": "SimpleSaver 12",
-      "source": "apge_api"
+      "source": "apge_api",
+      "p500": 19.7,
+      "p1000": 9.2,
+      "p2000": 14.0,
+      "usage_sensitive": true,
+      "etf": "$125",
+      "efl_url": "",
+      "tos_url": "",
+      "yrac_url": ""
     },
     {
       "supplier": "Chariot Energy",
@@ -985,7 +1681,15 @@
       "logo": "https://amerigyenergy.com/wp-content/uploads/2020/03/chariot.png",
       "service_area": "centerpoint",
       "plan_name": "Chariot Choice 12",
-      "source": "chariot_api"
+      "source": "chariot_api",
+      "p500": 14.8,
+      "p1000": 14.3,
+      "p2000": 14.0,
+      "usage_sensitive": false,
+      "etf": "$150",
+      "efl_url": "",
+      "tos_url": "",
+      "yrac_url": ""
     },
     {
       "supplier": "Chariot Energy",
@@ -996,7 +1700,15 @@
       "logo": "https://amerigyenergy.com/wp-content/uploads/2020/03/chariot.png",
       "service_area": "centerpoint",
       "plan_name": "Chariot Choice 12",
-      "source": "chariot_api"
+      "source": "chariot_api",
+      "p500": 14.8,
+      "p1000": 14.3,
+      "p2000": 14.0,
+      "usage_sensitive": false,
+      "etf": "$150",
+      "efl_url": "",
+      "tos_url": "",
+      "yrac_url": ""
     },
     {
       "supplier": "BKV Energy",
@@ -1007,7 +1719,15 @@
       "logo": "https://amerigyenergy.com/wp-content/uploads/2023/09/BKV_Logo_Vertical_RGB.png",
       "service_area": "oncor",
       "plan_name": "Verbena 13",
-      "source": "bkv_api"
+      "source": "bkv_api",
+      "p500": 14.6,
+      "p1000": 14.2,
+      "p2000": 14.0,
+      "usage_sensitive": false,
+      "etf": "$20",
+      "efl_url": "https://enroll.bkvenergy.com/Home/EFL?productCode=RN00197365&term=13&promo=AFFAME0001",
+      "tos_url": "https://enroll.bkvenergy.com/Home/TOS?productId=323055&promo=",
+      "yrac_url": "https://enroll.bkvenergy.com/Home/YRAC?productId=323055&promo="
     },
     {
       "supplier": "BKV Energy",
@@ -1018,7 +1738,15 @@
       "logo": "https://amerigyenergy.com/wp-content/uploads/2023/09/BKV_Logo_Vertical_RGB.png",
       "service_area": "lubbock",
       "plan_name": "Verbena 14",
-      "source": "bkv_api"
+      "source": "bkv_api",
+      "p500": 14.3,
+      "p1000": 14.1,
+      "p2000": 14.0,
+      "usage_sensitive": false,
+      "etf": "$20",
+      "efl_url": "https://enroll.bkvenergy.com/Home/EFL?productCode=RN00197361&term=14&promo=AFFAME0001",
+      "tos_url": "https://enroll.bkvenergy.com/Home/TOS?productId=323059&promo=",
+      "yrac_url": "https://enroll.bkvenergy.com/Home/YRAC?productId=323059&promo="
     },
     {
       "supplier": "BKV Energy",
@@ -1029,7 +1757,15 @@
       "logo": "https://amerigyenergy.com/wp-content/uploads/2023/09/BKV_Logo_Vertical_RGB.png",
       "service_area": "lubbock",
       "plan_name": "Verbena 15",
-      "source": "bkv_api"
+      "source": "bkv_api",
+      "p500": 14.4,
+      "p1000": 14.1,
+      "p2000": 14.0,
+      "usage_sensitive": false,
+      "etf": "$20",
+      "efl_url": "https://enroll.bkvenergy.com/Home/EFL?productCode=RN00001984&term=15&promo=AFFAME0001",
+      "tos_url": "https://enroll.bkvenergy.com/Home/TOS?productId=322346&promo=",
+      "yrac_url": "https://enroll.bkvenergy.com/Home/YRAC?productId=322346&promo="
     },
     {
       "supplier": "BKV Energy",
@@ -1040,7 +1776,15 @@
       "logo": "https://amerigyenergy.com/wp-content/uploads/2023/09/BKV_Logo_Vertical_RGB.png",
       "service_area": "lubbock",
       "plan_name": "Verbena 15",
-      "source": "bkv_api"
+      "source": "bkv_api",
+      "p500": 14.4,
+      "p1000": 14.1,
+      "p2000": 14.0,
+      "usage_sensitive": false,
+      "etf": "$20",
+      "efl_url": "https://enroll.bkvenergy.com/Home/EFL?productCode=RN00089777&term=15&promo=AFFAME0001",
+      "tos_url": "https://enroll.bkvenergy.com/Home/TOS?productId=322797&promo=",
+      "yrac_url": "https://enroll.bkvenergy.com/Home/YRAC?productId=322797&promo="
     },
     {
       "supplier": "BKV Energy",
@@ -1051,7 +1795,15 @@
       "logo": "https://amerigyenergy.com/wp-content/uploads/2023/09/BKV_Logo_Vertical_RGB.png",
       "service_area": "oncor",
       "plan_name": "Verbena 18",
-      "source": "bkv_api"
+      "source": "bkv_api",
+      "p500": 14.6,
+      "p1000": 14.2,
+      "p2000": 14.0,
+      "usage_sensitive": false,
+      "etf": "$20",
+      "efl_url": "https://enroll.bkvenergy.com/Home/EFL?productCode=RN00089779&term=18&promo=AFFAME0001",
+      "tos_url": "https://enroll.bkvenergy.com/Home/TOS?productId=322796&promo=",
+      "yrac_url": "https://enroll.bkvenergy.com/Home/YRAC?productId=322796&promo="
     },
     {
       "supplier": "BKV Energy",
@@ -1062,7 +1814,15 @@
       "logo": "https://amerigyenergy.com/wp-content/uploads/2023/09/BKV_Logo_Vertical_RGB.png",
       "service_area": "lubbock",
       "plan_name": "Verbena 18",
-      "source": "bkv_api"
+      "source": "bkv_api",
+      "p500": 14.3,
+      "p1000": 14.1,
+      "p2000": 14.0,
+      "usage_sensitive": false,
+      "etf": "$20",
+      "efl_url": "https://enroll.bkvenergy.com/Home/EFL?productCode=RN00089783&term=18&promo=AFFAME0001",
+      "tos_url": "https://enroll.bkvenergy.com/Home/TOS?productId=322792&promo=",
+      "yrac_url": "https://enroll.bkvenergy.com/Home/YRAC?productId=322792&promo="
     },
     {
       "supplier": "Think Energy",
@@ -1074,7 +1834,15 @@
       "service_area": "lubbock",
       "plan_name": "Think Clean 24",
       "source": "powertochoose",
-      "base_fee_note": "+$4.95/mo base fee"
+      "base_fee_note": "+$4.95/mo base fee",
+      "p500": 15.1,
+      "p1000": 14.3,
+      "p2000": 14.0,
+      "usage_sensitive": false,
+      "etf": "$200",
+      "efl_url": "https://api.thinkenergy.onproton.io/enrollment/get_latest_document?lang=es&product_code=tx.thinkclean.ap.fixed&tdsp_id=9&doc_type=EFL&term=24&promo_code=PTC1",
+      "tos_url": "https://think-docs.s3.us-east-1.amazonaws.com/TOS/2024.11.08/Think+Energy+RESI+TOS_V20241108_ES(US).pdf",
+      "yrac_url": "https://think-docs.s3.amazonaws.com/YRAC/20240130/Think+Energy+RESI+YRAC+20240130_ES(US).pdf"
     },
     {
       "supplier": "BKV Energy",
@@ -1085,7 +1853,15 @@
       "logo": "https://amerigyenergy.com/wp-content/uploads/2023/09/BKV_Logo_Vertical_RGB.png",
       "service_area": "aep",
       "plan_name": "Verbena Green 24",
-      "source": "bkv_api"
+      "source": "bkv_api",
+      "p500": 14.4,
+      "p1000": 14.1,
+      "p2000": 14.0,
+      "usage_sensitive": false,
+      "etf": "$20",
+      "efl_url": "https://enroll.bkvenergy.com/Home/EFL?productCode=RN00001511&term=24&promo=AFFAME0001",
+      "tos_url": "https://enroll.bkvenergy.com/Home/TOS?productId=322321&promo=",
+      "yrac_url": "https://enroll.bkvenergy.com/Home/YRAC?productId=322321&promo="
     },
     {
       "supplier": "APG&E",
@@ -1096,7 +1872,15 @@
       "logo": "https://amerigyenergy.com/wp-content/uploads/2021/01/APGE2_result-e1611274352488.jpg",
       "service_area": "oncor",
       "plan_name": "Amerigy 24",
-      "source": "apge_api"
+      "source": "apge_api",
+      "p500": 14.6,
+      "p1000": 14.2,
+      "p2000": 14.0,
+      "usage_sensitive": false,
+      "etf": "$175",
+      "efl_url": "",
+      "tos_url": "",
+      "yrac_url": ""
     },
     {
       "supplier": "APG&E",
@@ -1107,7 +1891,15 @@
       "logo": "https://amerigyenergy.com/wp-content/uploads/2021/01/APGE2_result-e1611274352488.jpg",
       "service_area": "centerpoint",
       "plan_name": "Amerigy 24",
-      "source": "apge_api"
+      "source": "apge_api",
+      "p500": 14.7,
+      "p1000": 14.2,
+      "p2000": 14.0,
+      "usage_sensitive": false,
+      "etf": "$175",
+      "efl_url": "",
+      "tos_url": "",
+      "yrac_url": ""
     },
     {
       "supplier": "APG&E",
@@ -1118,7 +1910,15 @@
       "logo": "https://amerigyenergy.com/wp-content/uploads/2021/01/APGE2_result-e1611274352488.jpg",
       "service_area": "lubbock",
       "plan_name": "Amerigy 36",
-      "source": "apge_api"
+      "source": "apge_api",
+      "p500": 14.4,
+      "p1000": 14.2,
+      "p2000": 14.0,
+      "usage_sensitive": false,
+      "etf": "$225",
+      "efl_url": "",
+      "tos_url": "",
+      "yrac_url": ""
     },
     {
       "supplier": "Atlantex Power",
@@ -1129,7 +1929,15 @@
       "logo": "https://amerigyenergy.com/wp-content/uploads/2024/10/ae-texas-temp-logo.png",
       "service_area": "oncor",
       "plan_name": "Luminous Green",
-      "source": "atlantic_api"
+      "source": "atlantic_api",
+      "p500": 14.67,
+      "p1000": 14.26,
+      "p2000": 14.06,
+      "usage_sensitive": false,
+      "etf": "$20 per month left",
+      "efl_url": "https://enroll.atlantexpower.com/EmailHTML/efl.aspx?RateID=3360&BrandID=3&PromoCodeID=38",
+      "tos_url": "https://enroll.atlantexpower.com/App_Assets/EnrollmentFiles/TOS.pdf",
+      "yrac_url": "https://enroll.atlantexpower.com/App_Assets/EnrollmentFiles/YRAC.pdf"
     },
     {
       "supplier": "Atlantex Power",
@@ -1140,7 +1948,15 @@
       "logo": "https://amerigyenergy.com/wp-content/uploads/2024/10/ae-texas-temp-logo.png",
       "service_area": "centerpoint",
       "plan_name": "Luminous Green",
-      "source": "atlantic_api"
+      "source": "atlantic_api",
+      "p500": 14.83,
+      "p1000": 14.34,
+      "p2000": 14.1,
+      "usage_sensitive": false,
+      "etf": "$20 per month left",
+      "efl_url": "https://enroll.atlantexpower.com/EmailHTML/efl.aspx?RateID=3357&BrandID=3&PromoCodeID=38",
+      "tos_url": "https://enroll.atlantexpower.com/App_Assets/EnrollmentFiles/TOS.pdf",
+      "yrac_url": "https://enroll.atlantexpower.com/App_Assets/EnrollmentFiles/YRAC.pdf"
     },
     {
       "supplier": "Atlantex Power",
@@ -1151,7 +1967,15 @@
       "logo": "https://amerigyenergy.com/wp-content/uploads/2024/10/ae-texas-temp-logo.png",
       "service_area": "aep",
       "plan_name": "Luminous Green",
-      "source": "atlantic_api"
+      "source": "atlantic_api",
+      "p500": 14.61,
+      "p1000": 14.29,
+      "p2000": 14.13,
+      "usage_sensitive": false,
+      "etf": "$20 per month left",
+      "efl_url": "https://enroll.atlantexpower.com/EmailHTML/efl.aspx?RateID=3356&BrandID=3&PromoCodeID=38",
+      "tos_url": "https://enroll.atlantexpower.com/App_Assets/EnrollmentFiles/TOS.pdf",
+      "yrac_url": "https://enroll.atlantexpower.com/App_Assets/EnrollmentFiles/YRAC.pdf"
     },
     {
       "supplier": "Atlantex Power",
@@ -1162,7 +1986,15 @@
       "logo": "https://amerigyenergy.com/wp-content/uploads/2024/10/ae-texas-temp-logo.png",
       "service_area": "lubbock",
       "plan_name": "Luminous",
-      "source": "atlantic_api"
+      "source": "atlantic_api",
+      "p500": 14.5,
+      "p1000": 14.25,
+      "p2000": 14.12,
+      "usage_sensitive": false,
+      "etf": "$20 per month left",
+      "efl_url": "https://enroll.atlantexpower.com/EmailHTML/efl.aspx?RateID=3307&BrandID=3&PromoCodeID=38",
+      "tos_url": "https://enroll.atlantexpower.com/App_Assets/EnrollmentFiles/TOS.pdf",
+      "yrac_url": "https://enroll.atlantexpower.com/App_Assets/EnrollmentFiles/YRAC.pdf"
     },
     {
       "supplier": "BKV Energy",
@@ -1173,7 +2005,15 @@
       "logo": "https://amerigyenergy.com/wp-content/uploads/2023/09/BKV_Logo_Vertical_RGB.png",
       "service_area": "oncor",
       "plan_name": "Verbena 14",
-      "source": "bkv_api"
+      "source": "bkv_api",
+      "p500": 14.7,
+      "p1000": 14.3,
+      "p2000": 14.1,
+      "usage_sensitive": false,
+      "etf": "$20",
+      "efl_url": "https://enroll.bkvenergy.com/Home/EFL?productCode=RN00197359&term=14&promo=AFFAME0001",
+      "tos_url": "https://enroll.bkvenergy.com/Home/TOS?productId=323061&promo=",
+      "yrac_url": "https://enroll.bkvenergy.com/Home/YRAC?productId=323061&promo="
     },
     {
       "supplier": "BKV Energy",
@@ -1184,18 +2024,15 @@
       "logo": "https://amerigyenergy.com/wp-content/uploads/2023/09/BKV_Logo_Vertical_RGB.png",
       "service_area": "oncor",
       "plan_name": "Verbena 15",
-      "source": "bkv_api"
-    },
-    {
-      "supplier": "APG&E",
-      "term": 15,
-      "rate": 14.1,
-      "renewable_pct": 5,
-      "enroll_url": "https://www.apge.com/amerigy",
-      "logo": "https://amerigyenergy.com/wp-content/uploads/2021/01/APGE2_result-e1611274352488.jpg",
-      "service_area": "oncor",
-      "plan_name": "SimpleSaver 15",
-      "source": "apge_api"
+      "source": "bkv_api",
+      "p500": 14.7,
+      "p1000": 14.3,
+      "p2000": 14.1,
+      "usage_sensitive": false,
+      "etf": "$20",
+      "efl_url": "https://enroll.bkvenergy.com/Home/EFL?productCode=RN00089773&term=15&promo=AFFAME0001",
+      "tos_url": "https://enroll.bkvenergy.com/Home/TOS?productId=322801&promo=",
+      "yrac_url": "https://enroll.bkvenergy.com/Home/YRAC?productId=322801&promo="
     },
     {
       "supplier": "APG&E",
@@ -1206,7 +2043,15 @@
       "logo": "https://amerigyenergy.com/wp-content/uploads/2021/01/APGE2_result-e1611274352488.jpg",
       "service_area": "centerpoint",
       "plan_name": "SimpleSaver 15",
-      "source": "apge_api"
+      "source": "apge_api",
+      "p500": 19.8,
+      "p1000": 9.3,
+      "p2000": 14.1,
+      "usage_sensitive": true,
+      "etf": "$175",
+      "efl_url": "",
+      "tos_url": "",
+      "yrac_url": ""
     },
     {
       "supplier": "Chariot Energy",
@@ -1217,7 +2062,15 @@
       "logo": "https://amerigyenergy.com/wp-content/uploads/2020/03/chariot.png",
       "service_area": "centerpoint",
       "plan_name": "Limitless 18",
-      "source": "chariot_api"
+      "source": "chariot_api",
+      "p500": 14.9,
+      "p1000": 14.4,
+      "p2000": 14.1,
+      "usage_sensitive": false,
+      "etf": "$15",
+      "efl_url": "",
+      "tos_url": "",
+      "yrac_url": ""
     },
     {
       "supplier": "Chariot Energy",
@@ -1228,7 +2081,15 @@
       "logo": "https://amerigyenergy.com/wp-content/uploads/2020/03/chariot.png",
       "service_area": "centerpoint",
       "plan_name": "Limitless 18",
-      "source": "chariot_api"
+      "source": "chariot_api",
+      "p500": 14.9,
+      "p1000": 14.4,
+      "p2000": 14.1,
+      "usage_sensitive": false,
+      "etf": "$15",
+      "efl_url": "",
+      "tos_url": "",
+      "yrac_url": ""
     },
     {
       "supplier": "BKV Energy",
@@ -1239,7 +2100,15 @@
       "logo": "https://amerigyenergy.com/wp-content/uploads/2023/09/BKV_Logo_Vertical_RGB.png",
       "service_area": "centerpoint",
       "plan_name": "Verbena 36",
-      "source": "bkv_api"
+      "source": "bkv_api",
+      "p500": 14.8,
+      "p1000": 14.3,
+      "p2000": 14.1,
+      "usage_sensitive": false,
+      "etf": "$20",
+      "efl_url": "https://enroll.bkvenergy.com/Home/EFL?productCode=RN00001505&term=36&promo=AFFAME0001",
+      "tos_url": "https://enroll.bkvenergy.com/Home/TOS?productId=322337&promo=",
+      "yrac_url": "https://enroll.bkvenergy.com/Home/YRAC?productId=322337&promo="
     },
     {
       "supplier": "BKV Energy",
@@ -1250,7 +2119,15 @@
       "logo": "https://amerigyenergy.com/wp-content/uploads/2023/09/BKV_Logo_Vertical_RGB.png",
       "service_area": "centerpoint",
       "plan_name": "Verbena Green 36",
-      "source": "bkv_api"
+      "source": "bkv_api",
+      "p500": 14.9,
+      "p1000": 14.4,
+      "p2000": 14.1,
+      "usage_sensitive": false,
+      "etf": "$20",
+      "efl_url": "https://enroll.bkvenergy.com/Home/EFL?productCode=RN00001357&term=36&promo=AFFAME0001",
+      "tos_url": "https://enroll.bkvenergy.com/Home/TOS?productId=322317&promo=",
+      "yrac_url": "https://enroll.bkvenergy.com/Home/YRAC?productId=322317&promo="
     },
     {
       "supplier": "Chariot Energy",
@@ -1261,7 +2138,15 @@
       "logo": "https://amerigyenergy.com/wp-content/uploads/2020/03/chariot.png",
       "service_area": "centerpoint",
       "plan_name": "Limitless 36",
-      "source": "chariot_api"
+      "source": "chariot_api",
+      "p500": 14.9,
+      "p1000": 14.4,
+      "p2000": 14.1,
+      "usage_sensitive": false,
+      "etf": "$15",
+      "efl_url": "",
+      "tos_url": "",
+      "yrac_url": ""
     },
     {
       "supplier": "Chariot Energy",
@@ -1272,7 +2157,34 @@
       "logo": "https://amerigyenergy.com/wp-content/uploads/2020/03/chariot.png",
       "service_area": "centerpoint",
       "plan_name": "Limitless 36",
-      "source": "chariot_api"
+      "source": "chariot_api",
+      "p500": 14.9,
+      "p1000": 14.4,
+      "p2000": 14.1,
+      "usage_sensitive": false,
+      "etf": "$15",
+      "efl_url": "",
+      "tos_url": "",
+      "yrac_url": ""
+    },
+    {
+      "supplier": "APG&E",
+      "term": 15,
+      "rate": 14.2,
+      "renewable_pct": 5,
+      "enroll_url": "https://www.apge.com/amerigy",
+      "logo": "https://amerigyenergy.com/wp-content/uploads/2021/01/APGE2_result-e1611274352488.jpg",
+      "service_area": "oncor",
+      "plan_name": "SimpleSaver 15",
+      "source": "apge_api",
+      "p500": 19.8,
+      "p1000": 9.4,
+      "p2000": 14.2,
+      "usage_sensitive": true,
+      "etf": "$175",
+      "efl_url": "",
+      "tos_url": "",
+      "yrac_url": ""
     },
     {
       "supplier": "Chariot Energy",
@@ -1283,7 +2195,15 @@
       "logo": "https://amerigyenergy.com/wp-content/uploads/2020/03/chariot.png",
       "service_area": "centerpoint",
       "plan_name": "Free Days 15",
-      "source": "chariot_api"
+      "source": "chariot_api",
+      "p500": 16.5,
+      "p1000": 15.0,
+      "p2000": 14.2,
+      "usage_sensitive": false,
+      "etf": "$15",
+      "efl_url": "",
+      "tos_url": "",
+      "yrac_url": ""
     },
     {
       "supplier": "Chariot Energy",
@@ -1294,7 +2214,15 @@
       "logo": "https://amerigyenergy.com/wp-content/uploads/2020/03/chariot.png",
       "service_area": "centerpoint",
       "plan_name": "Limitless 15",
-      "source": "chariot_api"
+      "source": "chariot_api",
+      "p500": 15.0,
+      "p1000": 14.5,
+      "p2000": 14.2,
+      "usage_sensitive": false,
+      "etf": "$15",
+      "efl_url": "",
+      "tos_url": "",
+      "yrac_url": ""
     },
     {
       "supplier": "Chariot Energy",
@@ -1305,7 +2233,15 @@
       "logo": "https://amerigyenergy.com/wp-content/uploads/2020/03/chariot.png",
       "service_area": "centerpoint",
       "plan_name": "Limitless 15",
-      "source": "chariot_api"
+      "source": "chariot_api",
+      "p500": 15.0,
+      "p1000": 14.5,
+      "p2000": 14.2,
+      "usage_sensitive": false,
+      "etf": "$15",
+      "efl_url": "",
+      "tos_url": "",
+      "yrac_url": ""
     },
     {
       "supplier": "Chariot Energy",
@@ -1316,7 +2252,15 @@
       "logo": "https://amerigyenergy.com/wp-content/uploads/2020/03/chariot.png",
       "service_area": "centerpoint",
       "plan_name": "Sunflare 18",
-      "source": "chariot_api"
+      "source": "chariot_api",
+      "p500": 15.0,
+      "p1000": 14.5,
+      "p2000": 14.2,
+      "usage_sensitive": false,
+      "etf": "$15",
+      "efl_url": "",
+      "tos_url": "",
+      "yrac_url": ""
     },
     {
       "supplier": "Chariot Energy",
@@ -1327,7 +2271,15 @@
       "logo": "https://amerigyenergy.com/wp-content/uploads/2020/03/chariot.png",
       "service_area": "centerpoint",
       "plan_name": "Free Days 18",
-      "source": "chariot_api"
+      "source": "chariot_api",
+      "p500": 16.5,
+      "p1000": 15.0,
+      "p2000": 14.2,
+      "usage_sensitive": false,
+      "etf": "$15",
+      "efl_url": "",
+      "tos_url": "",
+      "yrac_url": ""
     },
     {
       "supplier": "Chariot Energy",
@@ -1338,7 +2290,15 @@
       "logo": "https://amerigyenergy.com/wp-content/uploads/2020/03/chariot.png",
       "service_area": "centerpoint",
       "plan_name": "Sunflare 18",
-      "source": "chariot_api"
+      "source": "chariot_api",
+      "p500": 15.0,
+      "p1000": 14.5,
+      "p2000": 14.2,
+      "usage_sensitive": false,
+      "etf": "$15",
+      "efl_url": "",
+      "tos_url": "",
+      "yrac_url": ""
     },
     {
       "supplier": "Chariot Energy",
@@ -1349,7 +2309,15 @@
       "logo": "https://amerigyenergy.com/wp-content/uploads/2020/03/chariot.png",
       "service_area": "centerpoint",
       "plan_name": "Limitless 24",
-      "source": "chariot_api"
+      "source": "chariot_api",
+      "p500": 15.0,
+      "p1000": 14.5,
+      "p2000": 14.2,
+      "usage_sensitive": false,
+      "etf": "$15",
+      "efl_url": "",
+      "tos_url": "",
+      "yrac_url": ""
     },
     {
       "supplier": "Chariot Energy",
@@ -1360,7 +2328,15 @@
       "logo": "https://amerigyenergy.com/wp-content/uploads/2020/03/chariot.png",
       "service_area": "centerpoint",
       "plan_name": "Limitless 24",
-      "source": "chariot_api"
+      "source": "chariot_api",
+      "p500": 15.0,
+      "p1000": 14.5,
+      "p2000": 14.2,
+      "usage_sensitive": false,
+      "etf": "$15",
+      "efl_url": "",
+      "tos_url": "",
+      "yrac_url": ""
     },
     {
       "supplier": "Chariot Energy",
@@ -1371,7 +2347,15 @@
       "logo": "https://amerigyenergy.com/wp-content/uploads/2020/03/chariot.png",
       "service_area": "centerpoint",
       "plan_name": "Free Days 36",
-      "source": "chariot_api"
+      "source": "chariot_api",
+      "p500": 16.4,
+      "p1000": 14.9,
+      "p2000": 14.2,
+      "usage_sensitive": false,
+      "etf": "$15",
+      "efl_url": "",
+      "tos_url": "",
+      "yrac_url": ""
     },
     {
       "supplier": "Chariot Energy",
@@ -1382,7 +2366,15 @@
       "logo": "https://amerigyenergy.com/wp-content/uploads/2020/03/chariot.png",
       "service_area": "centerpoint",
       "plan_name": "Sunflare 36",
-      "source": "chariot_api"
+      "source": "chariot_api",
+      "p500": 15.0,
+      "p1000": 14.5,
+      "p2000": 14.2,
+      "usage_sensitive": false,
+      "etf": "$15",
+      "efl_url": "",
+      "tos_url": "",
+      "yrac_url": ""
     },
     {
       "supplier": "Chariot Energy",
@@ -1393,7 +2385,15 @@
       "logo": "https://amerigyenergy.com/wp-content/uploads/2020/03/chariot.png",
       "service_area": "centerpoint",
       "plan_name": "Sunflare 36",
-      "source": "chariot_api"
+      "source": "chariot_api",
+      "p500": 15.0,
+      "p1000": 14.5,
+      "p2000": 14.2,
+      "usage_sensitive": false,
+      "etf": "$15",
+      "efl_url": "",
+      "tos_url": "",
+      "yrac_url": ""
     },
     {
       "supplier": "Chariot Energy",
@@ -1404,7 +2404,15 @@
       "logo": "https://amerigyenergy.com/wp-content/uploads/2020/03/chariot.png",
       "service_area": "centerpoint",
       "plan_name": "Limitless 12",
-      "source": "chariot_api"
+      "source": "chariot_api",
+      "p500": 15.1,
+      "p1000": 14.6,
+      "p2000": 14.3,
+      "usage_sensitive": false,
+      "etf": "$15",
+      "efl_url": "",
+      "tos_url": "",
+      "yrac_url": ""
     },
     {
       "supplier": "Chariot Energy",
@@ -1415,7 +2423,15 @@
       "logo": "https://amerigyenergy.com/wp-content/uploads/2020/03/chariot.png",
       "service_area": "centerpoint",
       "plan_name": "Limitless 12",
-      "source": "chariot_api"
+      "source": "chariot_api",
+      "p500": 15.1,
+      "p1000": 14.6,
+      "p2000": 14.3,
+      "usage_sensitive": false,
+      "etf": "$15",
+      "efl_url": "",
+      "tos_url": "",
+      "yrac_url": ""
     },
     {
       "supplier": "Chariot Energy",
@@ -1426,7 +2442,15 @@
       "logo": "https://amerigyenergy.com/wp-content/uploads/2020/03/chariot.png",
       "service_area": "centerpoint",
       "plan_name": "Sunflare 15",
-      "source": "chariot_api"
+      "source": "chariot_api",
+      "p500": 15.1,
+      "p1000": 14.6,
+      "p2000": 14.3,
+      "usage_sensitive": false,
+      "etf": "$15",
+      "efl_url": "",
+      "tos_url": "",
+      "yrac_url": ""
     },
     {
       "supplier": "Chariot Energy",
@@ -1437,7 +2461,15 @@
       "logo": "https://amerigyenergy.com/wp-content/uploads/2020/03/chariot.png",
       "service_area": "centerpoint",
       "plan_name": "Sunflare 15",
-      "source": "chariot_api"
+      "source": "chariot_api",
+      "p500": 15.1,
+      "p1000": 14.6,
+      "p2000": 14.3,
+      "usage_sensitive": false,
+      "etf": "$15",
+      "efl_url": "",
+      "tos_url": "",
+      "yrac_url": ""
     },
     {
       "supplier": "Chariot Energy",
@@ -1448,7 +2480,15 @@
       "logo": "https://amerigyenergy.com/wp-content/uploads/2020/03/chariot.png",
       "service_area": "centerpoint",
       "plan_name": "Solarize 18",
-      "source": "chariot_api"
+      "source": "chariot_api",
+      "p500": 15.1,
+      "p1000": 14.6,
+      "p2000": 14.3,
+      "usage_sensitive": false,
+      "etf": "$15",
+      "efl_url": "",
+      "tos_url": "",
+      "yrac_url": ""
     },
     {
       "supplier": "Chariot Energy",
@@ -1459,7 +2499,15 @@
       "logo": "https://amerigyenergy.com/wp-content/uploads/2020/03/chariot.png",
       "service_area": "centerpoint",
       "plan_name": "Blaze 18",
-      "source": "chariot_api"
+      "source": "chariot_api",
+      "p500": 15.1,
+      "p1000": 14.6,
+      "p2000": 14.3,
+      "usage_sensitive": false,
+      "etf": "$15",
+      "efl_url": "",
+      "tos_url": "",
+      "yrac_url": ""
     },
     {
       "supplier": "Chariot Energy",
@@ -1470,7 +2518,15 @@
       "logo": "https://amerigyenergy.com/wp-content/uploads/2020/03/chariot.png",
       "service_area": "centerpoint",
       "plan_name": "Blaze 18",
-      "source": "chariot_api"
+      "source": "chariot_api",
+      "p500": 15.1,
+      "p1000": 14.6,
+      "p2000": 14.3,
+      "usage_sensitive": false,
+      "etf": "$15",
+      "efl_url": "",
+      "tos_url": "",
+      "yrac_url": ""
     },
     {
       "supplier": "Chariot Energy",
@@ -1481,7 +2537,15 @@
       "logo": "https://amerigyenergy.com/wp-content/uploads/2020/03/chariot.png",
       "service_area": "centerpoint",
       "plan_name": "Solarize 18",
-      "source": "chariot_api"
+      "source": "chariot_api",
+      "p500": 15.1,
+      "p1000": 14.6,
+      "p2000": 14.3,
+      "usage_sensitive": false,
+      "etf": "$15",
+      "efl_url": "",
+      "tos_url": "",
+      "yrac_url": ""
     },
     {
       "supplier": "Chariot Energy",
@@ -1492,7 +2556,15 @@
       "logo": "https://amerigyenergy.com/wp-content/uploads/2020/03/chariot.png",
       "service_area": "centerpoint",
       "plan_name": "Sunflare 24",
-      "source": "chariot_api"
+      "source": "chariot_api",
+      "p500": 15.1,
+      "p1000": 14.6,
+      "p2000": 14.3,
+      "usage_sensitive": false,
+      "etf": "$15",
+      "efl_url": "",
+      "tos_url": "",
+      "yrac_url": ""
     },
     {
       "supplier": "Chariot Energy",
@@ -1503,7 +2575,15 @@
       "logo": "https://amerigyenergy.com/wp-content/uploads/2020/03/chariot.png",
       "service_area": "centerpoint",
       "plan_name": "Free Days 24",
-      "source": "chariot_api"
+      "source": "chariot_api",
+      "p500": 16.5,
+      "p1000": 15.0,
+      "p2000": 14.3,
+      "usage_sensitive": false,
+      "etf": "$15",
+      "efl_url": "",
+      "tos_url": "",
+      "yrac_url": ""
     },
     {
       "supplier": "Chariot Energy",
@@ -1514,7 +2594,15 @@
       "logo": "https://amerigyenergy.com/wp-content/uploads/2020/03/chariot.png",
       "service_area": "centerpoint",
       "plan_name": "Sunflare 24",
-      "source": "chariot_api"
+      "source": "chariot_api",
+      "p500": 15.1,
+      "p1000": 14.6,
+      "p2000": 14.3,
+      "usage_sensitive": false,
+      "etf": "$15",
+      "efl_url": "",
+      "tos_url": "",
+      "yrac_url": ""
     },
     {
       "supplier": "Chariot Energy",
@@ -1525,7 +2613,15 @@
       "logo": "https://amerigyenergy.com/wp-content/uploads/2020/03/chariot.png",
       "service_area": "centerpoint",
       "plan_name": "Solarize 36",
-      "source": "chariot_api"
+      "source": "chariot_api",
+      "p500": 15.1,
+      "p1000": 14.6,
+      "p2000": 14.3,
+      "usage_sensitive": false,
+      "etf": "$15",
+      "efl_url": "",
+      "tos_url": "",
+      "yrac_url": ""
     },
     {
       "supplier": "Chariot Energy",
@@ -1536,7 +2632,15 @@
       "logo": "https://amerigyenergy.com/wp-content/uploads/2020/03/chariot.png",
       "service_area": "centerpoint",
       "plan_name": "Blaze 36",
-      "source": "chariot_api"
+      "source": "chariot_api",
+      "p500": 15.1,
+      "p1000": 14.6,
+      "p2000": 14.3,
+      "usage_sensitive": false,
+      "etf": "$15",
+      "efl_url": "",
+      "tos_url": "",
+      "yrac_url": ""
     },
     {
       "supplier": "Chariot Energy",
@@ -1547,7 +2651,15 @@
       "logo": "https://amerigyenergy.com/wp-content/uploads/2020/03/chariot.png",
       "service_area": "centerpoint",
       "plan_name": "Blaze 36",
-      "source": "chariot_api"
+      "source": "chariot_api",
+      "p500": 15.1,
+      "p1000": 14.6,
+      "p2000": 14.3,
+      "usage_sensitive": false,
+      "etf": "$15",
+      "efl_url": "",
+      "tos_url": "",
+      "yrac_url": ""
     },
     {
       "supplier": "Chariot Energy",
@@ -1558,7 +2670,15 @@
       "logo": "https://amerigyenergy.com/wp-content/uploads/2020/03/chariot.png",
       "service_area": "centerpoint",
       "plan_name": "Free Weekends Plus 36",
-      "source": "chariot_api"
+      "source": "chariot_api",
+      "p500": 16.5,
+      "p1000": 15.0,
+      "p2000": 14.3,
+      "usage_sensitive": false,
+      "etf": "$15",
+      "efl_url": "",
+      "tos_url": "",
+      "yrac_url": ""
     },
     {
       "supplier": "Chariot Energy",
@@ -1569,7 +2689,15 @@
       "logo": "https://amerigyenergy.com/wp-content/uploads/2020/03/chariot.png",
       "service_area": "centerpoint",
       "plan_name": "Solarize 36",
-      "source": "chariot_api"
+      "source": "chariot_api",
+      "p500": 15.1,
+      "p1000": 14.6,
+      "p2000": 14.3,
+      "usage_sensitive": false,
+      "etf": "$15",
+      "efl_url": "",
+      "tos_url": "",
+      "yrac_url": ""
     },
     {
       "supplier": "Chariot Energy",
@@ -1580,7 +2708,15 @@
       "logo": "https://amerigyenergy.com/wp-content/uploads/2020/03/chariot.png",
       "service_area": "centerpoint",
       "plan_name": "Sunflare 12",
-      "source": "chariot_api"
+      "source": "chariot_api",
+      "p500": 15.2,
+      "p1000": 14.7,
+      "p2000": 14.4,
+      "usage_sensitive": false,
+      "etf": "$15",
+      "efl_url": "",
+      "tos_url": "",
+      "yrac_url": ""
     },
     {
       "supplier": "Chariot Energy",
@@ -1591,7 +2727,15 @@
       "logo": "https://amerigyenergy.com/wp-content/uploads/2020/03/chariot.png",
       "service_area": "centerpoint",
       "plan_name": "Transparent 12",
-      "source": "chariot_api"
+      "source": "chariot_api",
+      "p500": 14.4,
+      "p1000": 14.4,
+      "p2000": 14.4,
+      "usage_sensitive": false,
+      "etf": "$15",
+      "efl_url": "",
+      "tos_url": "",
+      "yrac_url": ""
     },
     {
       "supplier": "Chariot Energy",
@@ -1602,7 +2746,15 @@
       "logo": "https://amerigyenergy.com/wp-content/uploads/2020/03/chariot.png",
       "service_area": "centerpoint",
       "plan_name": "Free Days 12",
-      "source": "chariot_api"
+      "source": "chariot_api",
+      "p500": 16.6,
+      "p1000": 15.1,
+      "p2000": 14.4,
+      "usage_sensitive": false,
+      "etf": "$15",
+      "efl_url": "",
+      "tos_url": "",
+      "yrac_url": ""
     },
     {
       "supplier": "Chariot Energy",
@@ -1613,7 +2765,15 @@
       "logo": "https://amerigyenergy.com/wp-content/uploads/2020/03/chariot.png",
       "service_area": "centerpoint",
       "plan_name": "GridPlus 12",
-      "source": "chariot_api"
+      "source": "chariot_api",
+      "p500": 21.4,
+      "p1000": 8.4,
+      "p2000": 14.4,
+      "usage_sensitive": true,
+      "etf": "$15",
+      "efl_url": "",
+      "tos_url": "",
+      "yrac_url": ""
     },
     {
       "supplier": "Chariot Energy",
@@ -1624,7 +2784,15 @@
       "logo": "https://amerigyenergy.com/wp-content/uploads/2020/03/chariot.png",
       "service_area": "centerpoint",
       "plan_name": "Transparent 12",
-      "source": "chariot_api"
+      "source": "chariot_api",
+      "p500": 14.4,
+      "p1000": 14.4,
+      "p2000": 14.4,
+      "usage_sensitive": false,
+      "etf": "$15",
+      "efl_url": "",
+      "tos_url": "",
+      "yrac_url": ""
     },
     {
       "supplier": "Chariot Energy",
@@ -1635,7 +2803,15 @@
       "logo": "https://amerigyenergy.com/wp-content/uploads/2020/03/chariot.png",
       "service_area": "centerpoint",
       "plan_name": "Sunflare 12",
-      "source": "chariot_api"
+      "source": "chariot_api",
+      "p500": 15.2,
+      "p1000": 14.7,
+      "p2000": 14.4,
+      "usage_sensitive": false,
+      "etf": "$15",
+      "efl_url": "",
+      "tos_url": "",
+      "yrac_url": ""
     },
     {
       "supplier": "Chariot Energy",
@@ -1646,7 +2822,15 @@
       "logo": "https://amerigyenergy.com/wp-content/uploads/2020/03/chariot.png",
       "service_area": "centerpoint",
       "plan_name": "Solarize 15",
-      "source": "chariot_api"
+      "source": "chariot_api",
+      "p500": 15.2,
+      "p1000": 14.7,
+      "p2000": 14.4,
+      "usage_sensitive": false,
+      "etf": "$15",
+      "efl_url": "",
+      "tos_url": "",
+      "yrac_url": ""
     },
     {
       "supplier": "Chariot Energy",
@@ -1657,7 +2841,15 @@
       "logo": "https://amerigyenergy.com/wp-content/uploads/2020/03/chariot.png",
       "service_area": "centerpoint",
       "plan_name": "Blaze 15",
-      "source": "chariot_api"
+      "source": "chariot_api",
+      "p500": 15.2,
+      "p1000": 14.7,
+      "p2000": 14.4,
+      "usage_sensitive": false,
+      "etf": "$15",
+      "efl_url": "",
+      "tos_url": "",
+      "yrac_url": ""
     },
     {
       "supplier": "Chariot Energy",
@@ -1668,7 +2860,15 @@
       "logo": "https://amerigyenergy.com/wp-content/uploads/2020/03/chariot.png",
       "service_area": "centerpoint",
       "plan_name": "Blaze 15",
-      "source": "chariot_api"
+      "source": "chariot_api",
+      "p500": 15.2,
+      "p1000": 14.7,
+      "p2000": 14.4,
+      "usage_sensitive": false,
+      "etf": "$15",
+      "efl_url": "",
+      "tos_url": "",
+      "yrac_url": ""
     },
     {
       "supplier": "Chariot Energy",
@@ -1679,7 +2879,15 @@
       "logo": "https://amerigyenergy.com/wp-content/uploads/2020/03/chariot.png",
       "service_area": "centerpoint",
       "plan_name": "Solarize 15",
-      "source": "chariot_api"
+      "source": "chariot_api",
+      "p500": 15.2,
+      "p1000": 14.7,
+      "p2000": 14.4,
+      "usage_sensitive": false,
+      "etf": "$15",
+      "efl_url": "",
+      "tos_url": "",
+      "yrac_url": ""
     },
     {
       "supplier": "Think Energy",
@@ -1691,7 +2899,15 @@
       "service_area": "centerpoint",
       "plan_name": "Think Clean 24",
       "source": "powertochoose",
-      "base_fee_note": "+$4.95/mo base fee"
+      "base_fee_note": "+$4.95/mo base fee",
+      "p500": 15.9,
+      "p1000": 14.9,
+      "p2000": 14.4,
+      "usage_sensitive": false,
+      "etf": "$200",
+      "efl_url": "https://api.thinkenergy.onproton.io/enrollment/get_latest_document?lang=en&product_code=tx.thinkclean.ap.fixed&tdsp_id=5&doc_type=EFL&term=24&promo_code=PTC1",
+      "tos_url": "https://think-docs.s3.us-east-1.amazonaws.com/TOS/2024.11.08/Think+Energy+RESI+TOS_V20241108_EN(US).pdf",
+      "yrac_url": "https://think-docs.s3.amazonaws.com/YRAC/20240130/Think+Energy+RESI+YRAC+20240130_EN(US).pdf"
     },
     {
       "supplier": "Chariot Energy",
@@ -1702,7 +2918,15 @@
       "logo": "https://amerigyenergy.com/wp-content/uploads/2020/03/chariot.png",
       "service_area": "centerpoint",
       "plan_name": "Free Weekends Plus 24",
-      "source": "chariot_api"
+      "source": "chariot_api",
+      "p500": 16.6,
+      "p1000": 15.1,
+      "p2000": 14.4,
+      "usage_sensitive": false,
+      "etf": "$15",
+      "efl_url": "",
+      "tos_url": "",
+      "yrac_url": ""
     },
     {
       "supplier": "Chariot Energy",
@@ -1713,7 +2937,15 @@
       "logo": "https://amerigyenergy.com/wp-content/uploads/2020/03/chariot.png",
       "service_area": "centerpoint",
       "plan_name": "Blaze 24",
-      "source": "chariot_api"
+      "source": "chariot_api",
+      "p500": 15.2,
+      "p1000": 14.7,
+      "p2000": 14.4,
+      "usage_sensitive": false,
+      "etf": "$15",
+      "efl_url": "",
+      "tos_url": "",
+      "yrac_url": ""
     },
     {
       "supplier": "Chariot Energy",
@@ -1724,7 +2956,15 @@
       "logo": "https://amerigyenergy.com/wp-content/uploads/2020/03/chariot.png",
       "service_area": "centerpoint",
       "plan_name": "Solarize 24",
-      "source": "chariot_api"
+      "source": "chariot_api",
+      "p500": 15.2,
+      "p1000": 14.7,
+      "p2000": 14.4,
+      "usage_sensitive": false,
+      "etf": "$15",
+      "efl_url": "",
+      "tos_url": "",
+      "yrac_url": ""
     },
     {
       "supplier": "Chariot Energy",
@@ -1735,7 +2975,15 @@
       "logo": "https://amerigyenergy.com/wp-content/uploads/2020/03/chariot.png",
       "service_area": "centerpoint",
       "plan_name": "Blaze 24",
-      "source": "chariot_api"
+      "source": "chariot_api",
+      "p500": 15.2,
+      "p1000": 14.7,
+      "p2000": 14.4,
+      "usage_sensitive": false,
+      "etf": "$15",
+      "efl_url": "",
+      "tos_url": "",
+      "yrac_url": ""
     },
     {
       "supplier": "Chariot Energy",
@@ -1746,7 +2994,15 @@
       "logo": "https://amerigyenergy.com/wp-content/uploads/2020/03/chariot.png",
       "service_area": "centerpoint",
       "plan_name": "Solarize 24",
-      "source": "chariot_api"
+      "source": "chariot_api",
+      "p500": 15.2,
+      "p1000": 14.7,
+      "p2000": 14.4,
+      "usage_sensitive": false,
+      "etf": "$15",
+      "efl_url": "",
+      "tos_url": "",
+      "yrac_url": ""
     },
     {
       "supplier": "Atlantex Power",
@@ -1757,7 +3013,15 @@
       "logo": "https://amerigyenergy.com/wp-content/uploads/2024/10/ae-texas-temp-logo.png",
       "service_area": "oncor",
       "plan_name": "Luminous",
-      "source": "atlantic_api"
+      "source": "atlantic_api",
+      "p500": 14.97,
+      "p1000": 14.56,
+      "p2000": 14.36,
+      "usage_sensitive": false,
+      "etf": "$20 per month left",
+      "efl_url": "https://enroll.atlantexpower.com/EmailHTML/efl.aspx?RateID=3334&BrandID=3&PromoCodeID=38",
+      "tos_url": "https://enroll.atlantexpower.com/App_Assets/EnrollmentFiles/TOS.pdf",
+      "yrac_url": "https://enroll.atlantexpower.com/App_Assets/EnrollmentFiles/YRAC.pdf"
     },
     {
       "supplier": "Atlantex Power",
@@ -1768,7 +3032,15 @@
       "logo": "https://amerigyenergy.com/wp-content/uploads/2024/10/ae-texas-temp-logo.png",
       "service_area": "centerpoint",
       "plan_name": "Luminous",
-      "source": "atlantic_api"
+      "source": "atlantic_api",
+      "p500": 15.13,
+      "p1000": 14.64,
+      "p2000": 14.4,
+      "usage_sensitive": false,
+      "etf": "$20 per month left",
+      "efl_url": "https://enroll.atlantexpower.com/EmailHTML/efl.aspx?RateID=3331&BrandID=3&PromoCodeID=38",
+      "tos_url": "https://enroll.atlantexpower.com/App_Assets/EnrollmentFiles/TOS.pdf",
+      "yrac_url": "https://enroll.atlantexpower.com/App_Assets/EnrollmentFiles/YRAC.pdf"
     },
     {
       "supplier": "APG&E",
@@ -1779,7 +3051,15 @@
       "logo": "https://amerigyenergy.com/wp-content/uploads/2021/01/APGE2_result-e1611274352488.jpg",
       "service_area": "oncor",
       "plan_name": "Amerigy 36",
-      "source": "apge_api"
+      "source": "apge_api",
+      "p500": 15.0,
+      "p1000": 14.6,
+      "p2000": 14.4,
+      "usage_sensitive": false,
+      "etf": "$225",
+      "efl_url": "",
+      "tos_url": "",
+      "yrac_url": ""
     },
     {
       "supplier": "APG&E",
@@ -1790,7 +3070,15 @@
       "logo": "https://amerigyenergy.com/wp-content/uploads/2021/01/APGE2_result-e1611274352488.jpg",
       "service_area": "centerpoint",
       "plan_name": "Amerigy 36",
-      "source": "apge_api"
+      "source": "apge_api",
+      "p500": 15.1,
+      "p1000": 14.6,
+      "p2000": 14.4,
+      "usage_sensitive": false,
+      "etf": "$225",
+      "efl_url": "",
+      "tos_url": "",
+      "yrac_url": ""
     },
     {
       "supplier": "Frontier Utilities",
@@ -1801,7 +3089,15 @@
       "logo": "https://amerigyenergy.com/wp-content/uploads/2020/03/Frontier-Utilities.jpg",
       "service_area": "tnmp",
       "plan_name": "Frontier Power Saver 12",
-      "source": "powertochoose"
+      "source": "powertochoose",
+      "p500": 15.6,
+      "p1000": 14.8,
+      "p2000": 14.5,
+      "usage_sensitive": false,
+      "etf": "$150",
+      "efl_url": "https://eflviewer.frontierutilities.com/eflviewer.aspx?lang=EN&prodcode=FPOWSVR12&tdspcode=TNMP",
+      "tos_url": "https://eflviewer.frontierutilities.com/eflviewer.aspx?lang=EN&prodcode=TOS",
+      "yrac_url": "https://eflviewer.frontierutilities.com/eflviewer.aspx?lang=EN&prodcode=YRAC"
     },
     {
       "supplier": "Chariot Energy",
@@ -1812,7 +3108,15 @@
       "logo": "https://amerigyenergy.com/wp-content/uploads/2020/03/chariot.png",
       "service_area": "centerpoint",
       "plan_name": "Solarize 12",
-      "source": "chariot_api"
+      "source": "chariot_api",
+      "p500": 15.3,
+      "p1000": 14.8,
+      "p2000": 14.5,
+      "usage_sensitive": false,
+      "etf": "$15",
+      "efl_url": "",
+      "tos_url": "",
+      "yrac_url": ""
     },
     {
       "supplier": "Chariot Energy",
@@ -1823,7 +3127,15 @@
       "logo": "https://amerigyenergy.com/wp-content/uploads/2020/03/chariot.png",
       "service_area": "centerpoint",
       "plan_name": "Blaze 12",
-      "source": "chariot_api"
+      "source": "chariot_api",
+      "p500": 15.3,
+      "p1000": 14.8,
+      "p2000": 14.5,
+      "usage_sensitive": false,
+      "etf": "$15",
+      "efl_url": "",
+      "tos_url": "",
+      "yrac_url": ""
     },
     {
       "supplier": "Chariot Energy",
@@ -1834,7 +3146,15 @@
       "logo": "https://amerigyenergy.com/wp-content/uploads/2020/03/chariot.png",
       "service_area": "centerpoint",
       "plan_name": "Blaze 12",
-      "source": "chariot_api"
+      "source": "chariot_api",
+      "p500": 15.3,
+      "p1000": 14.8,
+      "p2000": 14.5,
+      "usage_sensitive": false,
+      "etf": "$15",
+      "efl_url": "",
+      "tos_url": "",
+      "yrac_url": ""
     },
     {
       "supplier": "Chariot Energy",
@@ -1845,7 +3165,15 @@
       "logo": "https://amerigyenergy.com/wp-content/uploads/2020/03/chariot.png",
       "service_area": "centerpoint",
       "plan_name": "TXPowerSwitch24 12",
-      "source": "chariot_api"
+      "source": "chariot_api",
+      "p500": 15.3,
+      "p1000": 14.8,
+      "p2000": 14.5,
+      "usage_sensitive": false,
+      "etf": "$99",
+      "efl_url": "",
+      "tos_url": "",
+      "yrac_url": ""
     },
     {
       "supplier": "Chariot Energy",
@@ -1856,7 +3184,15 @@
       "logo": "https://amerigyenergy.com/wp-content/uploads/2020/03/chariot.png",
       "service_area": "centerpoint",
       "plan_name": "Free Weekends Plus 12",
-      "source": "chariot_api"
+      "source": "chariot_api",
+      "p500": 16.7,
+      "p1000": 15.2,
+      "p2000": 14.5,
+      "usage_sensitive": false,
+      "etf": "$15",
+      "efl_url": "",
+      "tos_url": "",
+      "yrac_url": ""
     },
     {
       "supplier": "Chariot Energy",
@@ -1867,7 +3203,15 @@
       "logo": "https://amerigyenergy.com/wp-content/uploads/2020/03/chariot.png",
       "service_area": "centerpoint",
       "plan_name": "Solarize 12",
-      "source": "chariot_api"
+      "source": "chariot_api",
+      "p500": 15.3,
+      "p1000": 14.8,
+      "p2000": 14.5,
+      "usage_sensitive": false,
+      "etf": "$15",
+      "efl_url": "",
+      "tos_url": "",
+      "yrac_url": ""
     },
     {
       "supplier": "Atlantex Power",
@@ -1878,18 +3222,15 @@
       "logo": "https://amerigyenergy.com/wp-content/uploads/2024/10/ae-texas-temp-logo.png",
       "service_area": "lubbock",
       "plan_name": "Luminous Green",
-      "source": "atlantic_api"
-    },
-    {
-      "supplier": "BKV Energy",
-      "term": 24,
-      "rate": 14.5,
-      "renewable_pct": 100,
-      "enroll_url": "https://enroll.bkvenergy.com/Home/Promo?Promocode=AFFAME0001",
-      "logo": "https://amerigyenergy.com/wp-content/uploads/2023/09/BKV_Logo_Vertical_RGB.png",
-      "service_area": "oncor",
-      "plan_name": "Verbena Green 24",
-      "source": "bkv_api"
+      "source": "atlantic_api",
+      "p500": 14.9,
+      "p1000": 14.65,
+      "p2000": 14.52,
+      "usage_sensitive": false,
+      "etf": "$20 per month left",
+      "efl_url": "https://enroll.atlantexpower.com/EmailHTML/efl.aspx?RateID=3359&BrandID=3&PromoCodeID=38",
+      "tos_url": "https://enroll.atlantexpower.com/App_Assets/EnrollmentFiles/TOS.pdf",
+      "yrac_url": "https://enroll.atlantexpower.com/App_Assets/EnrollmentFiles/YRAC.pdf"
     },
     {
       "supplier": "BKV Energy",
@@ -1900,7 +3241,34 @@
       "logo": "https://amerigyenergy.com/wp-content/uploads/2023/09/BKV_Logo_Vertical_RGB.png",
       "service_area": "oncor",
       "plan_name": "Verbena 24",
-      "source": "bkv_api"
+      "source": "bkv_api",
+      "p500": 15.1,
+      "p1000": 14.7,
+      "p2000": 14.5,
+      "usage_sensitive": false,
+      "etf": "$20",
+      "efl_url": "https://enroll.bkvenergy.com/Home/EFL?productCode=RN00001354&term=24&promo=AFFAME0001",
+      "tos_url": "https://enroll.bkvenergy.com/Home/TOS?productId=322344&promo=",
+      "yrac_url": "https://enroll.bkvenergy.com/Home/YRAC?productId=322344&promo="
+    },
+    {
+      "supplier": "BKV Energy",
+      "term": 24,
+      "rate": 14.5,
+      "renewable_pct": 100,
+      "enroll_url": "https://enroll.bkvenergy.com/Home/Promo?Promocode=AFFAME0001",
+      "logo": "https://amerigyenergy.com/wp-content/uploads/2023/09/BKV_Logo_Vertical_RGB.png",
+      "service_area": "oncor",
+      "plan_name": "Verbena Green 24",
+      "source": "bkv_api",
+      "p500": 15.1,
+      "p1000": 14.7,
+      "p2000": 14.5,
+      "usage_sensitive": false,
+      "etf": "$20",
+      "efl_url": "https://enroll.bkvenergy.com/Home/EFL?productCode=RN00001351&term=24&promo=AFFAME0001",
+      "tos_url": "https://enroll.bkvenergy.com/Home/TOS?productId=322325&promo=",
+      "yrac_url": "https://enroll.bkvenergy.com/Home/YRAC?productId=322325&promo="
     },
     {
       "supplier": "Chariot Energy",
@@ -1911,7 +3279,15 @@
       "logo": "https://amerigyenergy.com/wp-content/uploads/2020/03/chariot.png",
       "service_area": "centerpoint",
       "plan_name": "GridPlus 24",
-      "source": "chariot_api"
+      "source": "chariot_api",
+      "p500": 21.5,
+      "p1000": 8.5,
+      "p2000": 14.5,
+      "usage_sensitive": true,
+      "etf": "$15",
+      "efl_url": "",
+      "tos_url": "",
+      "yrac_url": ""
     },
     {
       "supplier": "Atlantex Power",
@@ -1922,18 +3298,15 @@
       "logo": "https://amerigyenergy.com/wp-content/uploads/2024/10/ae-texas-temp-logo.png",
       "service_area": "aep",
       "plan_name": "Luminous",
-      "source": "atlantic_api"
-    },
-    {
-      "supplier": "BKV Energy",
-      "term": 36,
-      "rate": 14.5,
-      "renewable_pct": 100,
-      "enroll_url": "https://enroll.bkvenergy.com/Home/Promo?Promocode=AFFAME0001",
-      "logo": "https://amerigyenergy.com/wp-content/uploads/2023/09/BKV_Logo_Vertical_RGB.png",
-      "service_area": "aep",
-      "plan_name": "Verbena Green 36",
-      "source": "bkv_api"
+      "source": "atlantic_api",
+      "p500": 15.01,
+      "p1000": 14.69,
+      "p2000": 14.53,
+      "usage_sensitive": false,
+      "etf": "$20 per month left",
+      "efl_url": "https://enroll.atlantexpower.com/EmailHTML/efl.aspx?RateID=3330&BrandID=3&PromoCodeID=38",
+      "tos_url": "https://enroll.atlantexpower.com/App_Assets/EnrollmentFiles/TOS.pdf",
+      "yrac_url": "https://enroll.atlantexpower.com/App_Assets/EnrollmentFiles/YRAC.pdf"
     },
     {
       "supplier": "BKV Energy",
@@ -1944,7 +3317,34 @@
       "logo": "https://amerigyenergy.com/wp-content/uploads/2023/09/BKV_Logo_Vertical_RGB.png",
       "service_area": "aep",
       "plan_name": "Verbena 36",
-      "source": "bkv_api"
+      "source": "bkv_api",
+      "p500": 15.0,
+      "p1000": 14.6,
+      "p2000": 14.5,
+      "usage_sensitive": false,
+      "etf": "$20",
+      "efl_url": "https://enroll.bkvenergy.com/Home/EFL?productCode=RN00001508&term=36&promo=AFFAME0001",
+      "tos_url": "https://enroll.bkvenergy.com/Home/TOS?productId=322334&promo=",
+      "yrac_url": "https://enroll.bkvenergy.com/Home/YRAC?productId=322334&promo="
+    },
+    {
+      "supplier": "BKV Energy",
+      "term": 36,
+      "rate": 14.5,
+      "renewable_pct": 100,
+      "enroll_url": "https://enroll.bkvenergy.com/Home/Promo?Promocode=AFFAME0001",
+      "logo": "https://amerigyenergy.com/wp-content/uploads/2023/09/BKV_Logo_Vertical_RGB.png",
+      "service_area": "aep",
+      "plan_name": "Verbena Green 36",
+      "source": "bkv_api",
+      "p500": 15.0,
+      "p1000": 14.7,
+      "p2000": 14.5,
+      "usage_sensitive": false,
+      "etf": "$20",
+      "efl_url": "https://enroll.bkvenergy.com/Home/EFL?productCode=RN00001358&term=36&promo=AFFAME0001",
+      "tos_url": "https://enroll.bkvenergy.com/Home/TOS?productId=322316&promo=",
+      "yrac_url": "https://enroll.bkvenergy.com/Home/YRAC?productId=322316&promo="
     },
     {
       "supplier": "Chariot Energy",
@@ -1955,7 +3355,15 @@
       "logo": "https://amerigyenergy.com/wp-content/uploads/2020/03/chariot.png",
       "service_area": "centerpoint",
       "plan_name": "TXPowerSwitch20 36",
-      "source": "chariot_api"
+      "source": "chariot_api",
+      "p500": 15.3,
+      "p1000": 14.8,
+      "p2000": 14.5,
+      "usage_sensitive": false,
+      "etf": "$149",
+      "efl_url": "",
+      "tos_url": "",
+      "yrac_url": ""
     },
     {
       "supplier": "Chariot Energy",
@@ -1966,7 +3374,15 @@
       "logo": "https://amerigyenergy.com/wp-content/uploads/2020/03/chariot.png",
       "service_area": "centerpoint",
       "plan_name": "GridPlus 18",
-      "source": "chariot_api"
+      "source": "chariot_api",
+      "p500": 21.6,
+      "p1000": 8.6,
+      "p2000": 14.6,
+      "usage_sensitive": true,
+      "etf": "$15",
+      "efl_url": "",
+      "tos_url": "",
+      "yrac_url": ""
     },
     {
       "supplier": "Think Energy",
@@ -1978,7 +3394,15 @@
       "service_area": "oncor",
       "plan_name": "Think Clean 24",
       "source": "powertochoose",
-      "base_fee_note": "+$4.95/mo base fee"
+      "base_fee_note": "+$4.95/mo base fee",
+      "p500": 16.0,
+      "p1000": 15.1,
+      "p2000": 14.6,
+      "usage_sensitive": false,
+      "etf": "$200",
+      "efl_url": "https://api.thinkenergy.onproton.io/enrollment/get_latest_document?lang=en&product_code=tx.thinkclean.ap.fixed&tdsp_id=3&doc_type=EFL&term=24&promo_code=PTC1",
+      "tos_url": "https://think-docs.s3.us-east-1.amazonaws.com/TOS/2024.11.08/Think+Energy+RESI+TOS_V20241108_EN(US).pdf",
+      "yrac_url": "https://think-docs.s3.amazonaws.com/YRAC/20240130/Think+Energy+RESI+YRAC+20240130_EN(US).pdf"
     },
     {
       "supplier": "Payless Power",
@@ -1989,18 +3413,15 @@
       "logo": "https://amerigyenergy.com/wp-content/uploads/2021/11/payless-power-logo.png",
       "service_area": "aep",
       "plan_name": "PTC 12 Month - Postpaid",
-      "source": "powertochoose"
-    },
-    {
-      "supplier": "BKV Energy",
-      "term": 24,
-      "rate": 14.7,
-      "renewable_pct": 29,
-      "enroll_url": "https://enroll.bkvenergy.com/Home/Promo?Promocode=AFFAME0001",
-      "logo": "https://amerigyenergy.com/wp-content/uploads/2023/09/BKV_Logo_Vertical_RGB.png",
-      "service_area": "lubbock",
-      "plan_name": "Verbena 24",
-      "source": "bkv_api"
+      "source": "powertochoose",
+      "p500": 15.1,
+      "p1000": 14.8,
+      "p2000": 14.7,
+      "usage_sensitive": false,
+      "etf": "$199",
+      "efl_url": "https://api.paylesspower.com/common/api/document/aec/ERPT92/efl/en/487447",
+      "tos_url": "https://api.paylesspower.com/common/api/document/aec/ERPT92/tos/en/487447",
+      "yrac_url": "https://paylesspower.com/files/yrac_english_92.pdf"
     },
     {
       "supplier": "BKV Energy",
@@ -2011,7 +3432,34 @@
       "logo": "https://amerigyenergy.com/wp-content/uploads/2023/09/BKV_Logo_Vertical_RGB.png",
       "service_area": "lubbock",
       "plan_name": "Verbena Green 24",
-      "source": "bkv_api"
+      "source": "bkv_api",
+      "p500": 15.1,
+      "p1000": 14.8,
+      "p2000": 14.7,
+      "usage_sensitive": false,
+      "etf": "$20",
+      "efl_url": "https://enroll.bkvenergy.com/Home/EFL?productCode=RN00001827&term=24&promo=AFFAME0001",
+      "tos_url": "https://enroll.bkvenergy.com/Home/TOS?productId=322326&promo=",
+      "yrac_url": "https://enroll.bkvenergy.com/Home/YRAC?productId=322326&promo="
+    },
+    {
+      "supplier": "BKV Energy",
+      "term": 24,
+      "rate": 14.7,
+      "renewable_pct": 29,
+      "enroll_url": "https://enroll.bkvenergy.com/Home/Promo?Promocode=AFFAME0001",
+      "logo": "https://amerigyenergy.com/wp-content/uploads/2023/09/BKV_Logo_Vertical_RGB.png",
+      "service_area": "lubbock",
+      "plan_name": "Verbena 24",
+      "source": "bkv_api",
+      "p500": 15.0,
+      "p1000": 14.8,
+      "p2000": 14.7,
+      "usage_sensitive": false,
+      "etf": "$20",
+      "efl_url": "https://enroll.bkvenergy.com/Home/EFL?productCode=RN00001829&term=24&promo=AFFAME0001",
+      "tos_url": "https://enroll.bkvenergy.com/Home/TOS?productId=322345&promo=",
+      "yrac_url": "https://enroll.bkvenergy.com/Home/YRAC?productId=322345&promo="
     },
     {
       "supplier": "Chariot Energy",
@@ -2022,7 +3470,15 @@
       "logo": "https://amerigyenergy.com/wp-content/uploads/2020/03/chariot.png",
       "service_area": "centerpoint",
       "plan_name": "TXPowerSwitch19 36",
-      "source": "chariot_api"
+      "source": "chariot_api",
+      "p500": 15.5,
+      "p1000": 15.0,
+      "p2000": 14.7,
+      "usage_sensitive": false,
+      "etf": "$149",
+      "efl_url": "",
+      "tos_url": "",
+      "yrac_url": ""
     },
     {
       "supplier": "Chariot Energy",
@@ -2033,7 +3489,15 @@
       "logo": "https://amerigyenergy.com/wp-content/uploads/2020/03/chariot.png",
       "service_area": "centerpoint",
       "plan_name": "Free Weekends Plus 12 TOU EFL Update QC",
-      "source": "chariot_api"
+      "source": "chariot_api",
+      "p500": 17.1,
+      "p1000": 15.6,
+      "p2000": 14.8,
+      "usage_sensitive": false,
+      "etf": "$15",
+      "efl_url": "",
+      "tos_url": "",
+      "yrac_url": ""
     },
     {
       "supplier": "Atlantex Power",
@@ -2044,7 +3508,15 @@
       "logo": "https://amerigyenergy.com/wp-content/uploads/2024/10/ae-texas-temp-logo.png",
       "service_area": "tnmp",
       "plan_name": "Luminous",
-      "source": "atlantic_api"
+      "source": "atlantic_api",
+      "p500": 15.97,
+      "p1000": 15.22,
+      "p2000": 14.84,
+      "usage_sensitive": false,
+      "etf": "$20 per month left",
+      "efl_url": "https://enroll.atlantexpower.com/EmailHTML/efl.aspx?RateID=3312&BrandID=3&PromoCodeID=38",
+      "tos_url": "https://enroll.atlantexpower.com/App_Assets/EnrollmentFiles/TOS.pdf",
+      "yrac_url": "https://enroll.atlantexpower.com/App_Assets/EnrollmentFiles/YRAC.pdf"
     },
     {
       "supplier": "Atlantex Power",
@@ -2055,7 +3527,15 @@
       "logo": "https://amerigyenergy.com/wp-content/uploads/2024/10/ae-texas-temp-logo.png",
       "service_area": "oncor",
       "plan_name": "Luminous Green",
-      "source": "atlantic_api"
+      "source": "atlantic_api",
+      "p500": 15.37,
+      "p1000": 14.96,
+      "p2000": 14.76,
+      "usage_sensitive": false,
+      "etf": "$20 per month left",
+      "efl_url": "https://enroll.atlantexpower.com/EmailHTML/efl.aspx?RateID=3386&BrandID=3&PromoCodeID=38",
+      "tos_url": "https://enroll.atlantexpower.com/App_Assets/EnrollmentFiles/TOS.pdf",
+      "yrac_url": "https://enroll.atlantexpower.com/App_Assets/EnrollmentFiles/YRAC.pdf"
     },
     {
       "supplier": "Atlantex Power",
@@ -2066,7 +3546,15 @@
       "logo": "https://amerigyenergy.com/wp-content/uploads/2024/10/ae-texas-temp-logo.png",
       "service_area": "centerpoint",
       "plan_name": "Luminous Green",
-      "source": "atlantic_api"
+      "source": "atlantic_api",
+      "p500": 15.53,
+      "p1000": 15.04,
+      "p2000": 14.8,
+      "usage_sensitive": false,
+      "etf": "$20 per month left",
+      "efl_url": "https://enroll.atlantexpower.com/EmailHTML/efl.aspx?RateID=3383&BrandID=3&PromoCodeID=38",
+      "tos_url": "https://enroll.atlantexpower.com/App_Assets/EnrollmentFiles/TOS.pdf",
+      "yrac_url": "https://enroll.atlantexpower.com/App_Assets/EnrollmentFiles/YRAC.pdf"
     },
     {
       "supplier": "BKV Energy",
@@ -2077,7 +3565,15 @@
       "logo": "https://amerigyenergy.com/wp-content/uploads/2023/09/BKV_Logo_Vertical_RGB.png",
       "service_area": "oncor",
       "plan_name": "Verbena Green 36",
-      "source": "bkv_api"
+      "source": "bkv_api",
+      "p500": 15.4,
+      "p1000": 15.0,
+      "p2000": 14.8,
+      "usage_sensitive": false,
+      "etf": "$20",
+      "efl_url": "https://enroll.bkvenergy.com/Home/EFL?productCode=RN00001350&term=36&promo=AFFAME0001",
+      "tos_url": "https://enroll.bkvenergy.com/Home/TOS?productId=322319&promo=",
+      "yrac_url": "https://enroll.bkvenergy.com/Home/YRAC?productId=322319&promo="
     },
     {
       "supplier": "BKV Energy",
@@ -2088,7 +3584,15 @@
       "logo": "https://amerigyenergy.com/wp-content/uploads/2023/09/BKV_Logo_Vertical_RGB.png",
       "service_area": "oncor",
       "plan_name": "Verbena 36",
-      "source": "bkv_api"
+      "source": "bkv_api",
+      "p500": 15.4,
+      "p1000": 15.0,
+      "p2000": 14.8,
+      "usage_sensitive": false,
+      "etf": "$20",
+      "efl_url": "https://enroll.bkvenergy.com/Home/EFL?productCode=RN00001353&term=36&promo=AFFAME0001",
+      "tos_url": "https://enroll.bkvenergy.com/Home/TOS?productId=322338&promo=",
+      "yrac_url": "https://enroll.bkvenergy.com/Home/YRAC?productId=322338&promo="
     },
     {
       "supplier": "Chariot Energy",
@@ -2099,7 +3603,15 @@
       "logo": "https://amerigyenergy.com/wp-content/uploads/2020/03/chariot.png",
       "service_area": "centerpoint",
       "plan_name": "GridPlus 36",
-      "source": "chariot_api"
+      "source": "chariot_api",
+      "p500": 21.8,
+      "p1000": 8.8,
+      "p2000": 14.8,
+      "usage_sensitive": true,
+      "etf": "$15",
+      "efl_url": "",
+      "tos_url": "",
+      "yrac_url": ""
     },
     {
       "supplier": "Chariot Energy",
@@ -2110,7 +3622,15 @@
       "logo": "https://amerigyenergy.com/wp-content/uploads/2020/03/chariot.png",
       "service_area": "centerpoint",
       "plan_name": "TXPowerSwitch24 36",
-      "source": "chariot_api"
+      "source": "chariot_api",
+      "p500": 15.5,
+      "p1000": 15.0,
+      "p2000": 14.8,
+      "usage_sensitive": false,
+      "etf": "$149",
+      "efl_url": "",
+      "tos_url": "",
+      "yrac_url": ""
     },
     {
       "supplier": "Atlantex Power",
@@ -2121,7 +3641,15 @@
       "logo": "https://amerigyenergy.com/wp-content/uploads/2024/10/ae-texas-temp-logo.png",
       "service_area": "centerpoint",
       "plan_name": "Luminous",
-      "source": "atlantic_api"
+      "source": "atlantic_api",
+      "p500": 15.53,
+      "p1000": 15.04,
+      "p2000": 14.8,
+      "usage_sensitive": false,
+      "etf": "$20 per month left",
+      "efl_url": "https://enroll.atlantexpower.com/EmailHTML/efl.aspx?RateID=3344&BrandID=3&PromoCodeID=38",
+      "tos_url": "https://enroll.atlantexpower.com/App_Assets/EnrollmentFiles/TOS.pdf",
+      "yrac_url": "https://enroll.atlantexpower.com/App_Assets/EnrollmentFiles/YRAC.pdf"
     },
     {
       "supplier": "Chariot Energy",
@@ -2132,7 +3660,15 @@
       "logo": "https://amerigyenergy.com/wp-content/uploads/2020/03/chariot.png",
       "service_area": "centerpoint",
       "plan_name": "Test SBB Index",
-      "source": "chariot_api"
+      "source": "chariot_api",
+      "p500": 17.1,
+      "p1000": 15.6,
+      "p2000": 14.9,
+      "usage_sensitive": false,
+      "etf": "$15",
+      "efl_url": "",
+      "tos_url": "",
+      "yrac_url": ""
     },
     {
       "supplier": "Atlantex Power",
@@ -2143,7 +3679,15 @@
       "logo": "https://amerigyenergy.com/wp-content/uploads/2024/10/ae-texas-temp-logo.png",
       "service_area": "lubbock",
       "plan_name": "Luminous",
-      "source": "atlantic_api"
+      "source": "atlantic_api",
+      "p500": 15.3,
+      "p1000": 15.05,
+      "p2000": 14.92,
+      "usage_sensitive": false,
+      "etf": "$20 per month left",
+      "efl_url": "https://enroll.atlantexpower.com/EmailHTML/efl.aspx?RateID=3333&BrandID=3&PromoCodeID=38",
+      "tos_url": "https://enroll.atlantexpower.com/App_Assets/EnrollmentFiles/TOS.pdf",
+      "yrac_url": "https://enroll.atlantexpower.com/App_Assets/EnrollmentFiles/YRAC.pdf"
     },
     {
       "supplier": "Atlantex Power",
@@ -2154,7 +3698,15 @@
       "logo": "https://amerigyenergy.com/wp-content/uploads/2024/10/ae-texas-temp-logo.png",
       "service_area": "oncor",
       "plan_name": "Luminous",
-      "source": "atlantic_api"
+      "source": "atlantic_api",
+      "p500": 15.47,
+      "p1000": 15.06,
+      "p2000": 14.86,
+      "usage_sensitive": false,
+      "etf": "$20 per month left",
+      "efl_url": "https://enroll.atlantexpower.com/EmailHTML/efl.aspx?RateID=3347&BrandID=3&PromoCodeID=38",
+      "tos_url": "https://enroll.atlantexpower.com/App_Assets/EnrollmentFiles/TOS.pdf",
+      "yrac_url": "https://enroll.atlantexpower.com/App_Assets/EnrollmentFiles/YRAC.pdf"
     },
     {
       "supplier": "Chariot Energy",
@@ -2165,7 +3717,15 @@
       "logo": "https://amerigyenergy.com/wp-content/uploads/2020/03/chariot.png",
       "service_area": "centerpoint",
       "plan_name": "Shine 12",
-      "source": "chariot_api"
+      "source": "chariot_api",
+      "p500": 17.2,
+      "p1000": 15.7,
+      "p2000": 15.0,
+      "usage_sensitive": false,
+      "etf": "$15",
+      "efl_url": "",
+      "tos_url": "",
+      "yrac_url": ""
     },
     {
       "supplier": "Chariot Energy",
@@ -2176,7 +3736,15 @@
       "logo": "https://amerigyenergy.com/wp-content/uploads/2020/03/chariot.png",
       "service_area": "centerpoint",
       "plan_name": "Shine 18",
-      "source": "chariot_api"
+      "source": "chariot_api",
+      "p500": 17.2,
+      "p1000": 15.7,
+      "p2000": 15.0,
+      "usage_sensitive": false,
+      "etf": "$15",
+      "efl_url": "",
+      "tos_url": "",
+      "yrac_url": ""
     },
     {
       "supplier": "Chariot Energy",
@@ -2187,7 +3755,15 @@
       "logo": "https://amerigyenergy.com/wp-content/uploads/2020/03/chariot.png",
       "service_area": "centerpoint",
       "plan_name": "Shine 24",
-      "source": "chariot_api"
+      "source": "chariot_api",
+      "p500": 17.2,
+      "p1000": 15.7,
+      "p2000": 15.0,
+      "usage_sensitive": false,
+      "etf": "$15",
+      "efl_url": "",
+      "tos_url": "",
+      "yrac_url": ""
     },
     {
       "supplier": "Atlantex Power",
@@ -2198,7 +3774,15 @@
       "logo": "https://amerigyenergy.com/wp-content/uploads/2024/10/ae-texas-temp-logo.png",
       "service_area": "aep",
       "plan_name": "Luminous Green",
-      "source": "atlantic_api"
+      "source": "atlantic_api",
+      "p500": 15.51,
+      "p1000": 15.19,
+      "p2000": 15.03,
+      "usage_sensitive": false,
+      "etf": "$20 per month left",
+      "efl_url": "https://enroll.atlantexpower.com/EmailHTML/efl.aspx?RateID=3382&BrandID=3&PromoCodeID=38",
+      "tos_url": "https://enroll.atlantexpower.com/App_Assets/EnrollmentFiles/TOS.pdf",
+      "yrac_url": "https://enroll.atlantexpower.com/App_Assets/EnrollmentFiles/YRAC.pdf"
     },
     {
       "supplier": "Chariot Energy",
@@ -2209,7 +3793,15 @@
       "logo": "https://amerigyenergy.com/wp-content/uploads/2020/03/chariot.png",
       "service_area": "centerpoint",
       "plan_name": "EV Ride 36",
-      "source": "chariot_api"
+      "source": "chariot_api",
+      "p500": 17.2,
+      "p1000": 15.7,
+      "p2000": 15.0,
+      "usage_sensitive": false,
+      "etf": "$15",
+      "efl_url": "",
+      "tos_url": "",
+      "yrac_url": ""
     },
     {
       "supplier": "Chariot Energy",
@@ -2220,7 +3812,15 @@
       "logo": "https://amerigyenergy.com/wp-content/uploads/2020/03/chariot.png",
       "service_area": "oncor",
       "plan_name": "Blaze 12",
-      "source": "chariot_api"
+      "source": "chariot_api",
+      "p500": 15.7,
+      "p1000": 15.3,
+      "p2000": 15.1,
+      "usage_sensitive": false,
+      "etf": "$15",
+      "efl_url": "",
+      "tos_url": "",
+      "yrac_url": ""
     },
     {
       "supplier": "Chariot Energy",
@@ -2231,7 +3831,15 @@
       "logo": "https://amerigyenergy.com/wp-content/uploads/2020/03/chariot.png",
       "service_area": "centerpoint",
       "plan_name": "GridEdge 12 CNP - NTOU",
-      "source": "chariot_api"
+      "source": "chariot_api",
+      "p500": 20.3,
+      "p1000": 10.8,
+      "p2000": 15.1,
+      "usage_sensitive": true,
+      "etf": "$15",
+      "efl_url": "",
+      "tos_url": "",
+      "yrac_url": ""
     },
     {
       "supplier": "Chariot Energy",
@@ -2242,7 +3850,15 @@
       "logo": "https://amerigyenergy.com/wp-content/uploads/2020/03/chariot.png",
       "service_area": "centerpoint",
       "plan_name": "EV Ride 24",
-      "source": "chariot_api"
+      "source": "chariot_api",
+      "p500": 17.3,
+      "p1000": 15.8,
+      "p2000": 15.1,
+      "usage_sensitive": false,
+      "etf": "$15",
+      "efl_url": "",
+      "tos_url": "",
+      "yrac_url": ""
     },
     {
       "supplier": "Atlantex Power",
@@ -2253,7 +3869,15 @@
       "logo": "https://amerigyenergy.com/wp-content/uploads/2024/10/ae-texas-temp-logo.png",
       "service_area": "aep",
       "plan_name": "Luminous",
-      "source": "atlantic_api"
+      "source": "atlantic_api",
+      "p500": 15.61,
+      "p1000": 15.29,
+      "p2000": 15.13,
+      "usage_sensitive": false,
+      "etf": "$20 per month left",
+      "efl_url": "https://enroll.atlantexpower.com/EmailHTML/efl.aspx?RateID=3343&BrandID=3&PromoCodeID=38",
+      "tos_url": "https://enroll.atlantexpower.com/App_Assets/EnrollmentFiles/TOS.pdf",
+      "yrac_url": "https://enroll.atlantexpower.com/App_Assets/EnrollmentFiles/YRAC.pdf"
     },
     {
       "supplier": "Atlantex Power",
@@ -2264,7 +3888,15 @@
       "logo": "https://amerigyenergy.com/wp-content/uploads/2024/10/ae-texas-temp-logo.png",
       "service_area": "tnmp",
       "plan_name": "Luminous Green",
-      "source": "atlantic_api"
+      "source": "atlantic_api",
+      "p500": 16.37,
+      "p1000": 15.62,
+      "p2000": 15.24,
+      "usage_sensitive": false,
+      "etf": "$20 per month left",
+      "efl_url": "https://enroll.atlantexpower.com/EmailHTML/efl.aspx?RateID=3364&BrandID=3&PromoCodeID=38",
+      "tos_url": "https://enroll.atlantexpower.com/App_Assets/EnrollmentFiles/TOS.pdf",
+      "yrac_url": "https://enroll.atlantexpower.com/App_Assets/EnrollmentFiles/YRAC.pdf"
     },
     {
       "supplier": "BKV Energy",
@@ -2275,7 +3907,15 @@
       "logo": "https://amerigyenergy.com/wp-content/uploads/2023/09/BKV_Logo_Vertical_RGB.png",
       "service_area": "lubbock",
       "plan_name": "Verbena 36",
-      "source": "bkv_api"
+      "source": "bkv_api",
+      "p500": 15.6,
+      "p1000": 15.4,
+      "p2000": 15.2,
+      "usage_sensitive": false,
+      "etf": "$20",
+      "efl_url": "https://enroll.bkvenergy.com/Home/EFL?productCode=RN00001828&term=36&promo=AFFAME0001",
+      "tos_url": "https://enroll.bkvenergy.com/Home/TOS?productId=322339&promo=",
+      "yrac_url": "https://enroll.bkvenergy.com/Home/YRAC?productId=322339&promo="
     },
     {
       "supplier": "Chariot Energy",
@@ -2286,7 +3926,15 @@
       "logo": "https://amerigyenergy.com/wp-content/uploads/2020/03/chariot.png",
       "service_area": "centerpoint",
       "plan_name": "TXPowerSwitch23 36",
-      "source": "chariot_api"
+      "source": "chariot_api",
+      "p500": 15.9,
+      "p1000": 15.4,
+      "p2000": 15.2,
+      "usage_sensitive": false,
+      "etf": "$149",
+      "efl_url": "",
+      "tos_url": "",
+      "yrac_url": ""
     },
     {
       "supplier": "Atlantex Power",
@@ -2297,7 +3945,15 @@
       "logo": "https://amerigyenergy.com/wp-content/uploads/2024/10/ae-texas-temp-logo.png",
       "service_area": "centerpoint",
       "plan_name": "Luminous Green",
-      "source": "atlantic_api"
+      "source": "atlantic_api",
+      "p500": 15.93,
+      "p1000": 15.44,
+      "p2000": 15.2,
+      "usage_sensitive": false,
+      "etf": "$20 per month left",
+      "efl_url": "https://enroll.atlantexpower.com/EmailHTML/efl.aspx?RateID=3396&BrandID=3&PromoCodeID=38",
+      "tos_url": "https://enroll.atlantexpower.com/App_Assets/EnrollmentFiles/TOS.pdf",
+      "yrac_url": "https://enroll.atlantexpower.com/App_Assets/EnrollmentFiles/YRAC.pdf"
     },
     {
       "supplier": "Chariot Energy",
@@ -2308,7 +3964,15 @@
       "logo": "https://amerigyenergy.com/wp-content/uploads/2020/03/chariot.png",
       "service_area": "centerpoint",
       "plan_name": "TXPowerSwitch23 12",
-      "source": "chariot_api"
+      "source": "chariot_api",
+      "p500": 16.0,
+      "p1000": 15.5,
+      "p2000": 15.3,
+      "usage_sensitive": false,
+      "etf": "$99",
+      "efl_url": "",
+      "tos_url": "",
+      "yrac_url": ""
     },
     {
       "supplier": "Chariot Energy",
@@ -2319,7 +3983,15 @@
       "logo": "https://amerigyenergy.com/wp-content/uploads/2020/03/chariot.png",
       "service_area": "centerpoint",
       "plan_name": "EcoSave12 CNP",
-      "source": "chariot_api"
+      "source": "chariot_api",
+      "p500": 16.0,
+      "p1000": 15.5,
+      "p2000": 15.3,
+      "usage_sensitive": false,
+      "etf": "$15",
+      "efl_url": "",
+      "tos_url": "",
+      "yrac_url": ""
     },
     {
       "supplier": "Atlantex Power",
@@ -2330,7 +4002,15 @@
       "logo": "https://amerigyenergy.com/wp-content/uploads/2024/10/ae-texas-temp-logo.png",
       "service_area": "lubbock",
       "plan_name": "Luminous Green",
-      "source": "atlantic_api"
+      "source": "atlantic_api",
+      "p500": 15.7,
+      "p1000": 15.45,
+      "p2000": 15.32,
+      "usage_sensitive": false,
+      "etf": "$20 per month left",
+      "efl_url": "https://enroll.atlantexpower.com/EmailHTML/efl.aspx?RateID=3385&BrandID=3&PromoCodeID=38",
+      "tos_url": "https://enroll.atlantexpower.com/App_Assets/EnrollmentFiles/TOS.pdf",
+      "yrac_url": "https://enroll.atlantexpower.com/App_Assets/EnrollmentFiles/YRAC.pdf"
     },
     {
       "supplier": "BKV Energy",
@@ -2341,7 +4021,15 @@
       "logo": "https://amerigyenergy.com/wp-content/uploads/2023/09/BKV_Logo_Vertical_RGB.png",
       "service_area": "lubbock",
       "plan_name": "Verbena Green 36",
-      "source": "bkv_api"
+      "source": "bkv_api",
+      "p500": 15.7,
+      "p1000": 15.4,
+      "p2000": 15.3,
+      "usage_sensitive": false,
+      "etf": "$20",
+      "efl_url": "https://enroll.bkvenergy.com/Home/EFL?productCode=RN00001832&term=36&promo=AFFAME0001",
+      "tos_url": "https://enroll.bkvenergy.com/Home/TOS?productId=322320&promo=",
+      "yrac_url": "https://enroll.bkvenergy.com/Home/YRAC?productId=322320&promo="
     },
     {
       "supplier": "Chariot Energy",
@@ -2352,7 +4040,15 @@
       "logo": "https://amerigyenergy.com/wp-content/uploads/2020/03/chariot.png",
       "service_area": "centerpoint",
       "plan_name": "GridEdge 36",
-      "source": "chariot_api"
+      "source": "chariot_api",
+      "p500": 20.6,
+      "p1000": 11.1,
+      "p2000": 15.3,
+      "usage_sensitive": true,
+      "etf": "$15",
+      "efl_url": "",
+      "tos_url": "",
+      "yrac_url": ""
     },
     {
       "supplier": "Chariot Energy",
@@ -2363,7 +4059,15 @@
       "logo": "https://amerigyenergy.com/wp-content/uploads/2020/03/chariot.png",
       "service_area": "centerpoint",
       "plan_name": "MT Import-Copy",
-      "source": "chariot_api"
+      "source": "chariot_api",
+      "p500": 16.7,
+      "p1000": 15.8,
+      "p2000": 15.3,
+      "usage_sensitive": false,
+      "etf": "$10",
+      "efl_url": "",
+      "tos_url": "",
+      "yrac_url": ""
     },
     {
       "supplier": "Atlantex Power",
@@ -2374,7 +4078,15 @@
       "logo": "https://amerigyenergy.com/wp-content/uploads/2024/10/ae-texas-temp-logo.png",
       "service_area": "oncor",
       "plan_name": "Luminous Green",
-      "source": "atlantic_api"
+      "source": "atlantic_api",
+      "p500": 15.87,
+      "p1000": 15.46,
+      "p2000": 15.26,
+      "usage_sensitive": false,
+      "etf": "$20 per month left",
+      "efl_url": "https://enroll.atlantexpower.com/EmailHTML/efl.aspx?RateID=3399&BrandID=3&PromoCodeID=38",
+      "tos_url": "https://enroll.atlantexpower.com/App_Assets/EnrollmentFiles/TOS.pdf",
+      "yrac_url": "https://enroll.atlantexpower.com/App_Assets/EnrollmentFiles/YRAC.pdf"
     },
     {
       "supplier": "Chariot Energy",
@@ -2385,7 +4097,15 @@
       "logo": "https://amerigyenergy.com/wp-content/uploads/2020/03/chariot.png",
       "service_area": "centerpoint",
       "plan_name": "Chariot Preferred 15",
-      "source": "chariot_api"
+      "source": "chariot_api",
+      "p500": 16.1,
+      "p1000": 15.6,
+      "p2000": 15.4,
+      "usage_sensitive": false,
+      "etf": "$150",
+      "efl_url": "",
+      "tos_url": "",
+      "yrac_url": ""
     },
     {
       "supplier": "Chariot Energy",
@@ -2396,7 +4116,15 @@
       "logo": "https://amerigyenergy.com/wp-content/uploads/2020/03/chariot.png",
       "service_area": "centerpoint",
       "plan_name": "Chariot Preferred 15",
-      "source": "chariot_api"
+      "source": "chariot_api",
+      "p500": 16.1,
+      "p1000": 15.6,
+      "p2000": 15.4,
+      "usage_sensitive": false,
+      "etf": "$150",
+      "efl_url": "",
+      "tos_url": "",
+      "yrac_url": ""
     },
     {
       "supplier": "Chariot Energy",
@@ -2407,7 +4135,15 @@
       "logo": "https://amerigyenergy.com/wp-content/uploads/2020/03/chariot.png",
       "service_area": "centerpoint",
       "plan_name": "Chariot Preferred 15",
-      "source": "chariot_api"
+      "source": "chariot_api",
+      "p500": 16.1,
+      "p1000": 15.6,
+      "p2000": 15.4,
+      "usage_sensitive": false,
+      "etf": "$150",
+      "efl_url": "",
+      "tos_url": "",
+      "yrac_url": ""
     },
     {
       "supplier": "Payless Power",
@@ -2418,7 +4154,15 @@
       "logo": "https://amerigyenergy.com/wp-content/uploads/2021/11/payless-power-logo.png",
       "service_area": "centerpoint",
       "plan_name": "PTC 12 Month - Postpaid",
-      "source": "powertochoose"
+      "source": "powertochoose",
+      "p500": 16.2,
+      "p1000": 15.8,
+      "p2000": 15.5,
+      "usage_sensitive": false,
+      "etf": "$199",
+      "efl_url": "https://api.paylesspower.com/common/api/document/ctp/ERPT92/efl/en/487447",
+      "tos_url": "https://api.paylesspower.com/common/api/document/ctp/ERPT92/tos/en/487447",
+      "yrac_url": "https://paylesspower.com/files/yrac_english_92.pdf"
     },
     {
       "supplier": "Think Energy",
@@ -2430,7 +4174,15 @@
       "service_area": "tnmp",
       "plan_name": "Think Clean 12",
       "source": "powertochoose",
-      "base_fee_note": "+$4.95/mo base fee"
+      "base_fee_note": "+$4.95/mo base fee",
+      "p500": 17.4,
+      "p1000": 16.2,
+      "p2000": 15.5,
+      "usage_sensitive": false,
+      "etf": "$200",
+      "efl_url": "https://api.thinkenergy.onproton.io/enrollment/get_latest_document?lang=es&product_code=tx.thinkclean.noap.fixed&tdsp_id=8&doc_type=EFL&term=12&promo_code=PTC1",
+      "tos_url": "https://think-docs.s3.us-east-1.amazonaws.com/TOS/2024.11.08/Think+Energy+RESI+TOS_V20241108_ES(US).pdf",
+      "yrac_url": "https://think-docs.s3.amazonaws.com/YRAC/20240130/Think+Energy+RESI+YRAC+20240130_ES(US).pdf"
     },
     {
       "supplier": "Chariot Energy",
@@ -2441,7 +4193,15 @@
       "logo": "https://amerigyenergy.com/wp-content/uploads/2020/03/chariot.png",
       "service_area": "centerpoint",
       "plan_name": "EV Ride 12",
-      "source": "chariot_api"
+      "source": "chariot_api",
+      "p500": 17.7,
+      "p1000": 16.2,
+      "p2000": 15.5,
+      "usage_sensitive": false,
+      "etf": "$15",
+      "efl_url": "",
+      "tos_url": "",
+      "yrac_url": ""
     },
     {
       "supplier": "Chariot Energy",
@@ -2452,7 +4212,15 @@
       "logo": "https://amerigyenergy.com/wp-content/uploads/2020/03/chariot.png",
       "service_area": "centerpoint",
       "plan_name": "GridEdge 12",
-      "source": "chariot_api"
+      "source": "chariot_api",
+      "p500": 20.8,
+      "p1000": 11.3,
+      "p2000": 15.5,
+      "usage_sensitive": true,
+      "etf": "$15",
+      "efl_url": "",
+      "tos_url": "",
+      "yrac_url": ""
     },
     {
       "supplier": "Chariot Energy",
@@ -2463,7 +4231,15 @@
       "logo": "https://amerigyenergy.com/wp-content/uploads/2020/03/chariot.png",
       "service_area": "centerpoint",
       "plan_name": "GridEdge 18",
-      "source": "chariot_api"
+      "source": "chariot_api",
+      "p500": 20.8,
+      "p1000": 11.3,
+      "p2000": 15.5,
+      "usage_sensitive": true,
+      "etf": "$15",
+      "efl_url": "",
+      "tos_url": "",
+      "yrac_url": ""
     },
     {
       "supplier": "Chariot Energy",
@@ -2474,7 +4250,15 @@
       "logo": "https://amerigyenergy.com/wp-content/uploads/2020/03/chariot.png",
       "service_area": "centerpoint",
       "plan_name": "GridEdge 24",
-      "source": "chariot_api"
+      "source": "chariot_api",
+      "p500": 20.8,
+      "p1000": 11.3,
+      "p2000": 15.5,
+      "usage_sensitive": true,
+      "etf": "$15",
+      "efl_url": "",
+      "tos_url": "",
+      "yrac_url": ""
     },
     {
       "supplier": "Atlantex Power",
@@ -2485,7 +4269,15 @@
       "logo": "https://amerigyenergy.com/wp-content/uploads/2024/10/ae-texas-temp-logo.png",
       "service_area": "tnmp",
       "plan_name": "Luminous",
-      "source": "atlantic_api"
+      "source": "atlantic_api",
+      "p500": 16.67,
+      "p1000": 15.92,
+      "p2000": 15.54,
+      "usage_sensitive": false,
+      "etf": "$20 per month left",
+      "efl_url": "https://enroll.atlantexpower.com/EmailHTML/efl.aspx?RateID=3338&BrandID=3&PromoCodeID=38",
+      "tos_url": "https://enroll.atlantexpower.com/App_Assets/EnrollmentFiles/TOS.pdf",
+      "yrac_url": "https://enroll.atlantexpower.com/App_Assets/EnrollmentFiles/YRAC.pdf"
     },
     {
       "supplier": "Atlantex Power",
@@ -2496,7 +4288,15 @@
       "logo": "https://amerigyenergy.com/wp-content/uploads/2024/10/ae-texas-temp-logo.png",
       "service_area": "lubbock",
       "plan_name": "Luminous",
-      "source": "atlantic_api"
+      "source": "atlantic_api",
+      "p500": 15.9,
+      "p1000": 15.65,
+      "p2000": 15.52,
+      "usage_sensitive": false,
+      "etf": "$20 per month left",
+      "efl_url": "https://enroll.atlantexpower.com/EmailHTML/efl.aspx?RateID=3346&BrandID=3&PromoCodeID=38",
+      "tos_url": "https://enroll.atlantexpower.com/App_Assets/EnrollmentFiles/TOS.pdf",
+      "yrac_url": "https://enroll.atlantexpower.com/App_Assets/EnrollmentFiles/YRAC.pdf"
     },
     {
       "supplier": "Payless Power",
@@ -2507,7 +4307,15 @@
       "logo": "https://amerigyenergy.com/wp-content/uploads/2021/11/payless-power-logo.png",
       "service_area": "oncor",
       "plan_name": "PTC 12 Month - Postpaid",
-      "source": "powertochoose"
+      "source": "powertochoose",
+      "p500": 16.2,
+      "p1000": 15.8,
+      "p2000": 15.6,
+      "usage_sensitive": false,
+      "etf": "$199",
+      "efl_url": "https://api.paylesspower.com/common/api/document/onc/ERPT92/efl/en/487447",
+      "tos_url": "https://api.paylesspower.com/common/api/document/onc/ERPT92/tos/en/487447",
+      "yrac_url": "https://paylesspower.com/files/yrac_english_92.pdf"
     },
     {
       "supplier": "Chariot Energy",
@@ -2518,7 +4326,15 @@
       "logo": "https://amerigyenergy.com/wp-content/uploads/2020/03/chariot.png",
       "service_area": "centerpoint",
       "plan_name": "TXPowerSwitch19 12",
-      "source": "chariot_api"
+      "source": "chariot_api",
+      "p500": 16.4,
+      "p1000": 15.9,
+      "p2000": 15.6,
+      "usage_sensitive": false,
+      "etf": "$99",
+      "efl_url": "",
+      "tos_url": "",
+      "yrac_url": ""
     },
     {
       "supplier": "Chariot Energy",
@@ -2529,7 +4345,15 @@
       "logo": "https://amerigyenergy.com/wp-content/uploads/2020/03/chariot.png",
       "service_area": "centerpoint",
       "plan_name": "GridEdge 15",
-      "source": "chariot_api"
+      "source": "chariot_api",
+      "p500": 20.9,
+      "p1000": 11.4,
+      "p2000": 15.6,
+      "usage_sensitive": true,
+      "etf": "$15",
+      "efl_url": "",
+      "tos_url": "",
+      "yrac_url": ""
     },
     {
       "supplier": "Chariot Energy",
@@ -2540,7 +4364,15 @@
       "logo": "https://amerigyenergy.com/wp-content/uploads/2020/03/chariot.png",
       "service_area": "centerpoint",
       "plan_name": "EV Ride 18",
-      "source": "chariot_api"
+      "source": "chariot_api",
+      "p500": 17.8,
+      "p1000": 16.3,
+      "p2000": 15.6,
+      "usage_sensitive": false,
+      "etf": "$15",
+      "efl_url": "",
+      "tos_url": "",
+      "yrac_url": ""
     },
     {
       "supplier": "Chariot Energy",
@@ -2551,7 +4383,15 @@
       "logo": "https://amerigyenergy.com/wp-content/uploads/2020/03/chariot.png",
       "service_area": "oncor",
       "plan_name": "TexPowerMB-ONC",
-      "source": "chariot_api"
+      "source": "chariot_api",
+      "p500": 16.2,
+      "p1000": 15.8,
+      "p2000": 15.6,
+      "usage_sensitive": false,
+      "etf": "$125",
+      "efl_url": "",
+      "tos_url": "",
+      "yrac_url": ""
     },
     {
       "supplier": "Chariot Energy",
@@ -2562,7 +4402,15 @@
       "logo": "https://amerigyenergy.com/wp-content/uploads/2020/03/chariot.png",
       "service_area": "oncor",
       "plan_name": "TexPowerMB-ONC-Copy",
-      "source": "chariot_api"
+      "source": "chariot_api",
+      "p500": 16.2,
+      "p1000": 15.8,
+      "p2000": 15.6,
+      "usage_sensitive": false,
+      "etf": "$125",
+      "efl_url": "",
+      "tos_url": "",
+      "yrac_url": ""
     },
     {
       "supplier": "Chariot Energy",
@@ -2573,7 +4421,15 @@
       "logo": "https://amerigyenergy.com/wp-content/uploads/2020/03/chariot.png",
       "service_area": "centerpoint",
       "plan_name": "Chariot Choice 24 CNP",
-      "source": "chariot_api"
+      "source": "chariot_api",
+      "p500": 16.3,
+      "p1000": 15.8,
+      "p2000": 15.6,
+      "usage_sensitive": false,
+      "etf": "$15",
+      "efl_url": "",
+      "tos_url": "",
+      "yrac_url": ""
     },
     {
       "supplier": "Chariot Energy",
@@ -2584,7 +4440,15 @@
       "logo": "https://amerigyenergy.com/wp-content/uploads/2020/03/chariot.png",
       "service_area": "centerpoint",
       "plan_name": "Blaze 24 CNP",
-      "source": "chariot_api"
+      "source": "chariot_api",
+      "p500": 16.3,
+      "p1000": 15.8,
+      "p2000": 15.6,
+      "usage_sensitive": false,
+      "etf": "$15",
+      "efl_url": "",
+      "tos_url": "",
+      "yrac_url": ""
     },
     {
       "supplier": "Chariot Energy",
@@ -2595,7 +4459,15 @@
       "logo": "https://amerigyenergy.com/wp-content/uploads/2020/03/chariot.png",
       "service_area": "centerpoint",
       "plan_name": "Chariot Choice 24 CNP",
-      "source": "chariot_api"
+      "source": "chariot_api",
+      "p500": 16.3,
+      "p1000": 15.8,
+      "p2000": 15.6,
+      "usage_sensitive": false,
+      "etf": "$15",
+      "efl_url": "",
+      "tos_url": "",
+      "yrac_url": ""
     },
     {
       "supplier": "Chariot Energy",
@@ -2606,7 +4478,15 @@
       "logo": "https://amerigyenergy.com/wp-content/uploads/2020/03/chariot.png",
       "service_area": "centerpoint",
       "plan_name": "Blaze 24 CNP",
-      "source": "chariot_api"
+      "source": "chariot_api",
+      "p500": 16.3,
+      "p1000": 15.8,
+      "p2000": 15.6,
+      "usage_sensitive": false,
+      "etf": "$15",
+      "efl_url": "",
+      "tos_url": "",
+      "yrac_url": ""
     },
     {
       "supplier": "Atlantex Power",
@@ -2617,7 +4497,15 @@
       "logo": "https://amerigyenergy.com/wp-content/uploads/2024/10/ae-texas-temp-logo.png",
       "service_area": "aep",
       "plan_name": "Luminous Green",
-      "source": "atlantic_api"
+      "source": "atlantic_api",
+      "p500": 16.11,
+      "p1000": 15.79,
+      "p2000": 15.63,
+      "usage_sensitive": false,
+      "etf": "$20 per month left",
+      "efl_url": "https://enroll.atlantexpower.com/EmailHTML/efl.aspx?RateID=3395&BrandID=3&PromoCodeID=38",
+      "tos_url": "https://enroll.atlantexpower.com/App_Assets/EnrollmentFiles/TOS.pdf",
+      "yrac_url": "https://enroll.atlantexpower.com/App_Assets/EnrollmentFiles/YRAC.pdf"
     },
     {
       "supplier": "Chariot Energy",
@@ -2628,7 +4516,15 @@
       "logo": "https://amerigyenergy.com/wp-content/uploads/2020/03/chariot.png",
       "service_area": "centerpoint",
       "plan_name": "EcoSBB12 CNP",
-      "source": "chariot_api"
+      "source": "chariot_api",
+      "p500": 18.0,
+      "p1000": 16.5,
+      "p2000": 15.8,
+      "usage_sensitive": false,
+      "etf": "$15",
+      "efl_url": "",
+      "tos_url": "",
+      "yrac_url": ""
     },
     {
       "supplier": "Atlantex Power",
@@ -2639,7 +4535,15 @@
       "logo": "https://amerigyenergy.com/wp-content/uploads/2024/10/ae-texas-temp-logo.png",
       "service_area": "tnmp",
       "plan_name": "Luminous Green",
-      "source": "atlantic_api"
+      "source": "atlantic_api",
+      "p500": 17.07,
+      "p1000": 16.32,
+      "p2000": 15.94,
+      "usage_sensitive": false,
+      "etf": "$20 per month left",
+      "efl_url": "https://enroll.atlantexpower.com/EmailHTML/efl.aspx?RateID=3390&BrandID=3&PromoCodeID=38",
+      "tos_url": "https://enroll.atlantexpower.com/App_Assets/EnrollmentFiles/TOS.pdf",
+      "yrac_url": "https://enroll.atlantexpower.com/App_Assets/EnrollmentFiles/YRAC.pdf"
     },
     {
       "supplier": "Atlantex Power",
@@ -2650,7 +4554,15 @@
       "logo": "https://amerigyenergy.com/wp-content/uploads/2024/10/ae-texas-temp-logo.png",
       "service_area": "tnmp",
       "plan_name": "Luminous",
-      "source": "atlantic_api"
+      "source": "atlantic_api",
+      "p500": 17.07,
+      "p1000": 16.32,
+      "p2000": 15.94,
+      "usage_sensitive": false,
+      "etf": "$20 per month left",
+      "efl_url": "https://enroll.atlantexpower.com/EmailHTML/efl.aspx?RateID=3351&BrandID=3&PromoCodeID=38",
+      "tos_url": "https://enroll.atlantexpower.com/App_Assets/EnrollmentFiles/TOS.pdf",
+      "yrac_url": "https://enroll.atlantexpower.com/App_Assets/EnrollmentFiles/YRAC.pdf"
     },
     {
       "supplier": "Atlantex Power",
@@ -2661,7 +4573,15 @@
       "logo": "https://amerigyenergy.com/wp-content/uploads/2024/10/ae-texas-temp-logo.png",
       "service_area": "lubbock",
       "plan_name": "Luminous Green",
-      "source": "atlantic_api"
+      "source": "atlantic_api",
+      "p500": 16.3,
+      "p1000": 16.05,
+      "p2000": 15.92,
+      "usage_sensitive": false,
+      "etf": "$20 per month left",
+      "efl_url": "https://enroll.atlantexpower.com/EmailHTML/efl.aspx?RateID=3398&BrandID=3&PromoCodeID=38",
+      "tos_url": "https://enroll.atlantexpower.com/App_Assets/EnrollmentFiles/TOS.pdf",
+      "yrac_url": "https://enroll.atlantexpower.com/App_Assets/EnrollmentFiles/YRAC.pdf"
     },
     {
       "supplier": "Chariot Energy",
@@ -2672,7 +4592,15 @@
       "logo": "https://amerigyenergy.com/wp-content/uploads/2020/03/chariot.png",
       "service_area": "centerpoint",
       "plan_name": "EV Ride 15",
-      "source": "chariot_api"
+      "source": "chariot_api",
+      "p500": 18.2,
+      "p1000": 16.7,
+      "p2000": 16.0,
+      "usage_sensitive": false,
+      "etf": "$15",
+      "efl_url": "",
+      "tos_url": "",
+      "yrac_url": ""
     },
     {
       "supplier": "Think Energy",
@@ -2684,7 +4612,15 @@
       "service_area": "tnmp",
       "plan_name": "Think Clean 24",
       "source": "powertochoose",
-      "base_fee_note": "+$4.95/mo base fee"
+      "base_fee_note": "+$4.95/mo base fee",
+      "p500": 18.1,
+      "p1000": 16.8,
+      "p2000": 16.2,
+      "usage_sensitive": false,
+      "etf": "$200",
+      "efl_url": "https://api.thinkenergy.onproton.io/enrollment/get_latest_document?lang=en&product_code=tx.thinkclean.ap.fixed&tdsp_id=8&doc_type=EFL&term=24&promo_code=PTC1",
+      "tos_url": "https://think-docs.s3.us-east-1.amazonaws.com/TOS/2024.11.08/Think+Energy+RESI+TOS_V20241108_EN(US).pdf",
+      "yrac_url": "https://think-docs.s3.amazonaws.com/YRAC/20240130/Think+Energy+RESI+YRAC+20240130_EN(US).pdf"
     },
     {
       "supplier": "Chariot Energy",
@@ -2695,7 +4631,15 @@
       "logo": "https://amerigyenergy.com/wp-content/uploads/2020/03/chariot.png",
       "service_area": "centerpoint",
       "plan_name": "Chariot Fusion 24",
-      "source": "chariot_api"
+      "source": "chariot_api",
+      "p500": 20.1,
+      "p1000": 17.6,
+      "p2000": 16.3,
+      "usage_sensitive": false,
+      "etf": "$15",
+      "efl_url": "",
+      "tos_url": "",
+      "yrac_url": ""
     },
     {
       "supplier": "Atlantex Power",
@@ -2706,7 +4650,15 @@
       "logo": "https://amerigyenergy.com/wp-content/uploads/2024/10/ae-texas-temp-logo.png",
       "service_area": "tnmp",
       "plan_name": "Luminous Green",
-      "source": "atlantic_api"
+      "source": "atlantic_api",
+      "p500": 17.57,
+      "p1000": 16.82,
+      "p2000": 16.44,
+      "usage_sensitive": false,
+      "etf": "$20 per month left",
+      "efl_url": "https://enroll.atlantexpower.com/EmailHTML/efl.aspx?RateID=3403&BrandID=3&PromoCodeID=38",
+      "tos_url": "https://enroll.atlantexpower.com/App_Assets/EnrollmentFiles/TOS.pdf",
+      "yrac_url": "https://enroll.atlantexpower.com/App_Assets/EnrollmentFiles/YRAC.pdf"
     },
     {
       "supplier": "Chariot Energy",
@@ -2717,7 +4669,15 @@
       "logo": "https://amerigyenergy.com/wp-content/uploads/2020/03/chariot.png",
       "service_area": "centerpoint",
       "plan_name": "Chariot Preferred 18",
-      "source": "chariot_api"
+      "source": "chariot_api",
+      "p500": 17.3,
+      "p1000": 16.8,
+      "p2000": 16.5,
+      "usage_sensitive": false,
+      "etf": "$15",
+      "efl_url": "",
+      "tos_url": "",
+      "yrac_url": ""
     },
     {
       "supplier": "Chariot Energy",
@@ -2728,7 +4688,15 @@
       "logo": "https://amerigyenergy.com/wp-content/uploads/2020/03/chariot.png",
       "service_area": "centerpoint",
       "plan_name": "Chariot Preferred 18",
-      "source": "chariot_api"
+      "source": "chariot_api",
+      "p500": 17.3,
+      "p1000": 16.8,
+      "p2000": 16.5,
+      "usage_sensitive": false,
+      "etf": "$15",
+      "efl_url": "",
+      "tos_url": "",
+      "yrac_url": ""
     },
     {
       "supplier": "Chariot Energy",
@@ -2739,7 +4707,15 @@
       "logo": "https://amerigyenergy.com/wp-content/uploads/2020/03/chariot.png",
       "service_area": "centerpoint",
       "plan_name": "Chariot Preferred 18",
-      "source": "chariot_api"
+      "source": "chariot_api",
+      "p500": 17.3,
+      "p1000": 16.8,
+      "p2000": 16.5,
+      "usage_sensitive": false,
+      "etf": "$15",
+      "efl_url": "",
+      "tos_url": "",
+      "yrac_url": ""
     },
     {
       "supplier": "Chariot Energy",
@@ -2750,7 +4726,15 @@
       "logo": "https://amerigyenergy.com/wp-content/uploads/2020/03/chariot.png",
       "service_area": "centerpoint",
       "plan_name": "Chariot Fusion 12",
-      "source": "chariot_api"
+      "source": "chariot_api",
+      "p500": 20.5,
+      "p1000": 18.0,
+      "p2000": 16.8,
+      "usage_sensitive": false,
+      "etf": "$15",
+      "efl_url": "",
+      "tos_url": "",
+      "yrac_url": ""
     },
     {
       "supplier": "Chariot Energy",
@@ -2761,7 +4745,15 @@
       "logo": "https://amerigyenergy.com/wp-content/uploads/2020/03/chariot.png",
       "service_area": "centerpoint",
       "plan_name": "PowerBank 12",
-      "source": "chariot_api"
+      "source": "chariot_api",
+      "p500": 20.5,
+      "p1000": 18.0,
+      "p2000": 16.8,
+      "usage_sensitive": false,
+      "etf": "$15",
+      "efl_url": "",
+      "tos_url": "",
+      "yrac_url": ""
     },
     {
       "supplier": "BKV Energy",
@@ -2772,7 +4764,15 @@
       "logo": "https://amerigyenergy.com/wp-content/uploads/2023/09/BKV_Logo_Vertical_RGB.png",
       "service_area": "tnmp",
       "plan_name": "Verbena 18",
-      "source": "bkv_api"
+      "source": "bkv_api",
+      "p500": 17.9,
+      "p1000": 17.2,
+      "p2000": 16.8,
+      "usage_sensitive": false,
+      "etf": "$20",
+      "efl_url": "https://enroll.bkvenergy.com/Home/EFL?productCode=RN00089782&term=18&promo=AFFAME0001",
+      "tos_url": "https://enroll.bkvenergy.com/Home/TOS?productId=322793&promo=",
+      "yrac_url": "https://enroll.bkvenergy.com/Home/YRAC?productId=322793&promo="
     },
     {
       "supplier": "BKV Energy",
@@ -2783,7 +4783,15 @@
       "logo": "https://amerigyenergy.com/wp-content/uploads/2023/09/BKV_Logo_Vertical_RGB.png",
       "service_area": "tnmp",
       "plan_name": "Verbena Green 12",
-      "source": "bkv_api"
+      "source": "bkv_api",
+      "p500": 18.0,
+      "p1000": 17.3,
+      "p2000": 16.9,
+      "usage_sensitive": false,
+      "etf": "$20",
+      "efl_url": "https://enroll.bkvenergy.com/Home/EFL?productCode=RN00001496&term=12&promo=AFFAME0001",
+      "tos_url": "https://enroll.bkvenergy.com/Home/TOS?productId=322329&promo=",
+      "yrac_url": "https://enroll.bkvenergy.com/Home/YRAC?productId=322329&promo="
     },
     {
       "supplier": "BKV Energy",
@@ -2794,7 +4802,15 @@
       "logo": "https://amerigyenergy.com/wp-content/uploads/2023/09/BKV_Logo_Vertical_RGB.png",
       "service_area": "tnmp",
       "plan_name": "Verbena 12",
-      "source": "bkv_api"
+      "source": "bkv_api",
+      "p500": 18.0,
+      "p1000": 17.2,
+      "p2000": 16.9,
+      "usage_sensitive": false,
+      "etf": "$20",
+      "efl_url": "https://enroll.bkvenergy.com/Home/EFL?productCode=RN00001491&term=12&promo=AFFAME0001",
+      "tos_url": "https://enroll.bkvenergy.com/Home/TOS?productId=322349&promo=",
+      "yrac_url": "https://enroll.bkvenergy.com/Home/YRAC?productId=322349&promo="
     },
     {
       "supplier": "BKV Energy",
@@ -2805,7 +4821,15 @@
       "logo": "https://amerigyenergy.com/wp-content/uploads/2023/09/BKV_Logo_Vertical_RGB.png",
       "service_area": "tnmp",
       "plan_name": "Verbena 13",
-      "source": "bkv_api"
+      "source": "bkv_api",
+      "p500": 18.0,
+      "p1000": 17.3,
+      "p2000": 16.9,
+      "usage_sensitive": false,
+      "etf": "$20",
+      "efl_url": "https://enroll.bkvenergy.com/Home/EFL?productCode=RN00197362&term=13&promo=AFFAME0001",
+      "tos_url": "https://enroll.bkvenergy.com/Home/TOS?productId=323058&promo=",
+      "yrac_url": "https://enroll.bkvenergy.com/Home/YRAC?productId=323058&promo="
     },
     {
       "supplier": "BKV Energy",
@@ -2816,7 +4840,15 @@
       "logo": "https://amerigyenergy.com/wp-content/uploads/2023/09/BKV_Logo_Vertical_RGB.png",
       "service_area": "tnmp",
       "plan_name": "Verbena 14",
-      "source": "bkv_api"
+      "source": "bkv_api",
+      "p500": 18.1,
+      "p1000": 17.3,
+      "p2000": 16.9,
+      "usage_sensitive": false,
+      "etf": "$20",
+      "efl_url": "https://enroll.bkvenergy.com/Home/EFL?productCode=RN00197356&term=14&promo=AFFAME0001",
+      "tos_url": "https://enroll.bkvenergy.com/Home/TOS?productId=323064&promo=",
+      "yrac_url": "https://enroll.bkvenergy.com/Home/YRAC?productId=323064&promo="
     },
     {
       "supplier": "BKV Energy",
@@ -2827,7 +4859,15 @@
       "logo": "https://amerigyenergy.com/wp-content/uploads/2023/09/BKV_Logo_Vertical_RGB.png",
       "service_area": "tnmp",
       "plan_name": "Verbena 15",
-      "source": "bkv_api"
+      "source": "bkv_api",
+      "p500": 18.1,
+      "p1000": 17.3,
+      "p2000": 16.9,
+      "usage_sensitive": false,
+      "etf": "$20",
+      "efl_url": "https://enroll.bkvenergy.com/Home/EFL?productCode=RN00089776&term=15&promo=AFFAME0001",
+      "tos_url": "https://enroll.bkvenergy.com/Home/TOS?productId=322798&promo=",
+      "yrac_url": "https://enroll.bkvenergy.com/Home/YRAC?productId=322798&promo="
     },
     {
       "supplier": "Chariot Energy",
@@ -2838,7 +4878,15 @@
       "logo": "https://amerigyenergy.com/wp-content/uploads/2020/03/chariot.png",
       "service_area": "centerpoint",
       "plan_name": "Green Saver 18",
-      "source": "chariot_api"
+      "source": "chariot_api",
+      "p500": 17.8,
+      "p1000": 17.3,
+      "p2000": 17.0,
+      "usage_sensitive": false,
+      "etf": "$15",
+      "efl_url": "",
+      "tos_url": "",
+      "yrac_url": ""
     },
     {
       "supplier": "Chariot Energy",
@@ -2849,7 +4897,15 @@
       "logo": "https://amerigyenergy.com/wp-content/uploads/2020/03/chariot.png",
       "service_area": "centerpoint",
       "plan_name": "Green Saver 18",
-      "source": "chariot_api"
+      "source": "chariot_api",
+      "p500": 17.8,
+      "p1000": 17.3,
+      "p2000": 17.0,
+      "usage_sensitive": false,
+      "etf": "$15",
+      "efl_url": "",
+      "tos_url": "",
+      "yrac_url": ""
     },
     {
       "supplier": "Chariot Energy",
@@ -2860,7 +4916,15 @@
       "logo": "https://amerigyenergy.com/wp-content/uploads/2020/03/chariot.png",
       "service_area": "centerpoint",
       "plan_name": "Green Saver 36",
-      "source": "chariot_api"
+      "source": "chariot_api",
+      "p500": 17.8,
+      "p1000": 17.3,
+      "p2000": 17.0,
+      "usage_sensitive": false,
+      "etf": "$15",
+      "efl_url": "",
+      "tos_url": "",
+      "yrac_url": ""
     },
     {
       "supplier": "Chariot Energy",
@@ -2871,7 +4935,15 @@
       "logo": "https://amerigyenergy.com/wp-content/uploads/2020/03/chariot.png",
       "service_area": "centerpoint",
       "plan_name": "Green Saver 36",
-      "source": "chariot_api"
+      "source": "chariot_api",
+      "p500": 17.8,
+      "p1000": 17.3,
+      "p2000": 17.0,
+      "usage_sensitive": false,
+      "etf": "$15",
+      "efl_url": "",
+      "tos_url": "",
+      "yrac_url": ""
     },
     {
       "supplier": "Chariot Energy",
@@ -2882,7 +4954,15 @@
       "logo": "https://amerigyenergy.com/wp-content/uploads/2020/03/chariot.png",
       "service_area": "centerpoint",
       "plan_name": "Green Saver 24",
-      "source": "chariot_api"
+      "source": "chariot_api",
+      "p500": 17.9,
+      "p1000": 17.4,
+      "p2000": 17.1,
+      "usage_sensitive": false,
+      "etf": "$15",
+      "efl_url": "",
+      "tos_url": "",
+      "yrac_url": ""
     },
     {
       "supplier": "Chariot Energy",
@@ -2893,7 +4973,15 @@
       "logo": "https://amerigyenergy.com/wp-content/uploads/2020/03/chariot.png",
       "service_area": "centerpoint",
       "plan_name": "Green Saver 24",
-      "source": "chariot_api"
+      "source": "chariot_api",
+      "p500": 17.9,
+      "p1000": 17.4,
+      "p2000": 17.1,
+      "usage_sensitive": false,
+      "etf": "$15",
+      "efl_url": "",
+      "tos_url": "",
+      "yrac_url": ""
     },
     {
       "supplier": "Chariot Energy",
@@ -2904,7 +4992,15 @@
       "logo": "https://amerigyenergy.com/wp-content/uploads/2020/03/chariot.png",
       "service_area": "centerpoint",
       "plan_name": "TXPowerSwitch21 36",
-      "source": "chariot_api"
+      "source": "chariot_api",
+      "p500": 17.8,
+      "p1000": 17.3,
+      "p2000": 17.1,
+      "usage_sensitive": false,
+      "etf": "$149",
+      "efl_url": "",
+      "tos_url": "",
+      "yrac_url": ""
     },
     {
       "supplier": "Chariot Energy",
@@ -2915,7 +5011,15 @@
       "logo": "https://amerigyenergy.com/wp-content/uploads/2020/03/chariot.png",
       "service_area": "centerpoint",
       "plan_name": "Green Saver 12",
-      "source": "chariot_api"
+      "source": "chariot_api",
+      "p500": 18.0,
+      "p1000": 17.5,
+      "p2000": 17.2,
+      "usage_sensitive": false,
+      "etf": "$15",
+      "efl_url": "",
+      "tos_url": "",
+      "yrac_url": ""
     },
     {
       "supplier": "Chariot Energy",
@@ -2926,18 +5030,15 @@
       "logo": "https://amerigyenergy.com/wp-content/uploads/2020/03/chariot.png",
       "service_area": "centerpoint",
       "plan_name": "Green Saver 12",
-      "source": "chariot_api"
-    },
-    {
-      "supplier": "BKV Energy",
-      "term": 24,
-      "rate": 17.2,
-      "renewable_pct": 29,
-      "enroll_url": "https://enroll.bkvenergy.com/Home/Promo?Promocode=AFFAME0001",
-      "logo": "https://amerigyenergy.com/wp-content/uploads/2023/09/BKV_Logo_Vertical_RGB.png",
-      "service_area": "tnmp",
-      "plan_name": "Verbena 24",
-      "source": "bkv_api"
+      "source": "chariot_api",
+      "p500": 18.0,
+      "p1000": 17.5,
+      "p2000": 17.2,
+      "usage_sensitive": false,
+      "etf": "$15",
+      "efl_url": "",
+      "tos_url": "",
+      "yrac_url": ""
     },
     {
       "supplier": "BKV Energy",
@@ -2948,7 +5049,34 @@
       "logo": "https://amerigyenergy.com/wp-content/uploads/2023/09/BKV_Logo_Vertical_RGB.png",
       "service_area": "tnmp",
       "plan_name": "Verbena Green 24",
-      "source": "bkv_api"
+      "source": "bkv_api",
+      "p500": 18.3,
+      "p1000": 17.6,
+      "p2000": 17.2,
+      "usage_sensitive": false,
+      "etf": "$20",
+      "efl_url": "https://enroll.bkvenergy.com/Home/EFL?productCode=RN00001360&term=24&promo=AFFAME0001",
+      "tos_url": "https://enroll.bkvenergy.com/Home/TOS?productId=322324&promo=",
+      "yrac_url": "https://enroll.bkvenergy.com/Home/YRAC?productId=322324&promo="
+    },
+    {
+      "supplier": "BKV Energy",
+      "term": 24,
+      "rate": 17.2,
+      "renewable_pct": 29,
+      "enroll_url": "https://enroll.bkvenergy.com/Home/Promo?Promocode=AFFAME0001",
+      "logo": "https://amerigyenergy.com/wp-content/uploads/2023/09/BKV_Logo_Vertical_RGB.png",
+      "service_area": "tnmp",
+      "plan_name": "Verbena 24",
+      "source": "bkv_api",
+      "p500": 18.3,
+      "p1000": 17.5,
+      "p2000": 17.2,
+      "usage_sensitive": false,
+      "etf": "$20",
+      "efl_url": "https://enroll.bkvenergy.com/Home/EFL?productCode=RN00001501&term=24&promo=AFFAME0001",
+      "tos_url": "https://enroll.bkvenergy.com/Home/TOS?productId=322342&promo=",
+      "yrac_url": "https://enroll.bkvenergy.com/Home/YRAC?productId=322342&promo="
     },
     {
       "supplier": "Chariot Energy",
@@ -2959,7 +5087,15 @@
       "logo": "https://amerigyenergy.com/wp-content/uploads/2020/03/chariot.png",
       "service_area": "centerpoint",
       "plan_name": "TXPowerSwitch21 24",
-      "source": "chariot_api"
+      "source": "chariot_api",
+      "p500": 18.0,
+      "p1000": 17.5,
+      "p2000": 17.2,
+      "usage_sensitive": false,
+      "etf": "$99",
+      "efl_url": "",
+      "tos_url": "",
+      "yrac_url": ""
     },
     {
       "supplier": "Chariot Energy",
@@ -2970,7 +5106,15 @@
       "logo": "https://amerigyenergy.com/wp-content/uploads/2020/03/chariot.png",
       "service_area": "centerpoint",
       "plan_name": "Shine 12",
-      "source": "chariot_api"
+      "source": "chariot_api",
+      "p500": 19.5,
+      "p1000": 18.0,
+      "p2000": 17.3,
+      "usage_sensitive": false,
+      "etf": "$15",
+      "efl_url": "",
+      "tos_url": "",
+      "yrac_url": ""
     },
     {
       "supplier": "BKV Energy",
@@ -2981,7 +5125,15 @@
       "logo": "https://amerigyenergy.com/wp-content/uploads/2023/09/BKV_Logo_Vertical_RGB.png",
       "service_area": "tnmp",
       "plan_name": "Verbena Green 36",
-      "source": "bkv_api"
+      "source": "bkv_api",
+      "p500": 18.6,
+      "p1000": 17.8,
+      "p2000": 17.4,
+      "usage_sensitive": false,
+      "etf": "$20",
+      "efl_url": "https://enroll.bkvenergy.com/Home/EFL?productCode=RN00001356&term=36&promo=AFFAME0001",
+      "tos_url": "https://enroll.bkvenergy.com/Home/TOS?productId=322318&promo=",
+      "yrac_url": "https://enroll.bkvenergy.com/Home/YRAC?productId=322318&promo="
     },
     {
       "supplier": "BKV Energy",
@@ -2992,7 +5144,15 @@
       "logo": "https://amerigyenergy.com/wp-content/uploads/2023/09/BKV_Logo_Vertical_RGB.png",
       "service_area": "tnmp",
       "plan_name": "Verbena 36",
-      "source": "bkv_api"
+      "source": "bkv_api",
+      "p500": 18.5,
+      "p1000": 17.8,
+      "p2000": 17.4,
+      "usage_sensitive": false,
+      "etf": "$20",
+      "efl_url": "https://enroll.bkvenergy.com/Home/EFL?productCode=RN00001506&term=36&promo=AFFAME0001",
+      "tos_url": "https://enroll.bkvenergy.com/Home/TOS?productId=322336&promo=",
+      "yrac_url": "https://enroll.bkvenergy.com/Home/YRAC?productId=322336&promo="
     },
     {
       "supplier": "Chariot Energy",
@@ -3003,7 +5163,15 @@
       "logo": "https://amerigyenergy.com/wp-content/uploads/2020/03/chariot.png",
       "service_area": "centerpoint",
       "plan_name": "Helios 36",
-      "source": "chariot_api"
+      "source": "chariot_api",
+      "p500": 18.1,
+      "p1000": 17.6,
+      "p2000": 17.4,
+      "usage_sensitive": false,
+      "etf": "$15",
+      "efl_url": "",
+      "tos_url": "",
+      "yrac_url": ""
     },
     {
       "supplier": "Chariot Energy",
@@ -3014,7 +5182,15 @@
       "logo": "https://amerigyenergy.com/wp-content/uploads/2020/03/chariot.png",
       "service_area": "centerpoint",
       "plan_name": "Helios 36",
-      "source": "chariot_api"
+      "source": "chariot_api",
+      "p500": 18.1,
+      "p1000": 17.6,
+      "p2000": 17.4,
+      "usage_sensitive": false,
+      "etf": "$15",
+      "efl_url": "",
+      "tos_url": "",
+      "yrac_url": ""
     },
     {
       "supplier": "Chariot Energy",
@@ -3025,7 +5201,15 @@
       "logo": "https://amerigyenergy.com/wp-content/uploads/2020/03/chariot.png",
       "service_area": "oncor",
       "plan_name": "MTR12",
-      "source": "chariot_api"
+      "source": "chariot_api",
+      "p500": 17.8,
+      "p1000": 17.8,
+      "p2000": 17.8,
+      "usage_sensitive": false,
+      "etf": "$123",
+      "efl_url": "",
+      "tos_url": "",
+      "yrac_url": ""
     },
     {
       "supplier": "Chariot Energy",
@@ -3036,7 +5220,15 @@
       "logo": "https://amerigyenergy.com/wp-content/uploads/2020/03/chariot.png",
       "service_area": "centerpoint",
       "plan_name": "Shine 12_Req Auto Pay w/o Ebill-Copy",
-      "source": "chariot_api"
+      "source": "chariot_api",
+      "p500": 20.0,
+      "p1000": 18.5,
+      "p2000": 17.8,
+      "usage_sensitive": false,
+      "etf": "$15",
+      "efl_url": "",
+      "tos_url": "",
+      "yrac_url": ""
     },
     {
       "supplier": "Chariot Energy",
@@ -3047,7 +5239,15 @@
       "logo": "https://amerigyenergy.com/wp-content/uploads/2020/03/chariot.png",
       "service_area": "tnmp",
       "plan_name": "Shine 18",
-      "source": "chariot_api"
+      "source": "chariot_api",
+      "p500": 20.9,
+      "p1000": 19.1,
+      "p2000": 18.3,
+      "usage_sensitive": false,
+      "etf": "$15",
+      "efl_url": "",
+      "tos_url": "",
+      "yrac_url": ""
     },
     {
       "supplier": "Payless Power",
@@ -3058,7 +5258,15 @@
       "logo": "https://amerigyenergy.com/wp-content/uploads/2021/11/payless-power-logo.png",
       "service_area": "tnmp",
       "plan_name": "PTC 12 Month - Postpaid",
-      "source": "powertochoose"
+      "source": "powertochoose",
+      "p500": 19.6,
+      "p1000": 18.8,
+      "p2000": 18.4,
+      "usage_sensitive": false,
+      "etf": "$199",
+      "efl_url": "https://api.paylesspower.com/common/api/document/tnm/ERPT92/efl/en/487447",
+      "tos_url": "https://api.paylesspower.com/common/api/document/tnm/ERPT92/tos/en/487447",
+      "yrac_url": "https://paylesspower.com/files/yrac_english_92.pdf"
     },
     {
       "supplier": "Chariot Energy",
@@ -3069,7 +5277,15 @@
       "logo": "https://amerigyenergy.com/wp-content/uploads/2020/03/chariot.png",
       "service_area": "centerpoint",
       "plan_name": "GreenVolt 18",
-      "source": "chariot_api"
+      "source": "chariot_api",
+      "p500": 24.0,
+      "p1000": 20.5,
+      "p2000": 18.8,
+      "usage_sensitive": false,
+      "etf": "$150",
+      "efl_url": "",
+      "tos_url": "",
+      "yrac_url": ""
     },
     {
       "supplier": "Chariot Energy",
@@ -3080,7 +5296,15 @@
       "logo": "https://amerigyenergy.com/wp-content/uploads/2020/03/chariot.png",
       "service_area": "centerpoint",
       "plan_name": "REQ_AUTOPAY",
-      "source": "chariot_api"
+      "source": "chariot_api",
+      "p500": 19.6,
+      "p1000": 19.1,
+      "p2000": 18.9,
+      "usage_sensitive": false,
+      "etf": "$50",
+      "efl_url": "",
+      "tos_url": "",
+      "yrac_url": ""
     },
     {
       "supplier": "Chariot Energy",
@@ -3091,7 +5315,15 @@
       "logo": "https://amerigyenergy.com/wp-content/uploads/2020/03/chariot.png",
       "service_area": "centerpoint",
       "plan_name": "GreenVolt 12",
-      "source": "chariot_api"
+      "source": "chariot_api",
+      "p500": 24.3,
+      "p1000": 20.8,
+      "p2000": 19.1,
+      "usage_sensitive": false,
+      "etf": "$150",
+      "efl_url": "",
+      "tos_url": "",
+      "yrac_url": ""
     },
     {
       "supplier": "Chariot Energy",
@@ -3102,7 +5334,15 @@
       "logo": "https://amerigyenergy.com/wp-content/uploads/2020/03/chariot.png",
       "service_area": "centerpoint",
       "plan_name": "GreenVolt 24",
-      "source": "chariot_api"
+      "source": "chariot_api",
+      "p500": 24.8,
+      "p1000": 21.3,
+      "p2000": 19.6,
+      "usage_sensitive": false,
+      "etf": "$150",
+      "efl_url": "",
+      "tos_url": "",
+      "yrac_url": ""
     },
     {
       "supplier": "Chariot Energy",
@@ -3113,7 +5353,15 @@
       "logo": "https://amerigyenergy.com/wp-content/uploads/2020/03/chariot.png",
       "service_area": "centerpoint",
       "plan_name": "GreenVolt 36",
-      "source": "chariot_api"
+      "source": "chariot_api",
+      "p500": 25.0,
+      "p1000": 21.5,
+      "p2000": 19.8,
+      "usage_sensitive": false,
+      "etf": "$150",
+      "efl_url": "",
+      "tos_url": "",
+      "yrac_url": ""
     },
     {
       "supplier": "Chariot Energy",
@@ -3124,7 +5372,15 @@
       "logo": "https://amerigyenergy.com/wp-content/uploads/2020/03/chariot.png",
       "service_area": "centerpoint",
       "plan_name": "Illuminate 18",
-      "source": "chariot_api"
+      "source": "chariot_api",
+      "p500": 21.2,
+      "p1000": 20.7,
+      "p2000": 20.5,
+      "usage_sensitive": false,
+      "etf": "$15",
+      "efl_url": "",
+      "tos_url": "",
+      "yrac_url": ""
     },
     {
       "supplier": "Chariot Energy",
@@ -3135,7 +5391,15 @@
       "logo": "https://amerigyenergy.com/wp-content/uploads/2020/03/chariot.png",
       "service_area": "centerpoint",
       "plan_name": "Illuminate 18",
-      "source": "chariot_api"
+      "source": "chariot_api",
+      "p500": 21.2,
+      "p1000": 20.7,
+      "p2000": 20.5,
+      "usage_sensitive": false,
+      "etf": "$15",
+      "efl_url": "",
+      "tos_url": "",
+      "yrac_url": ""
     },
     {
       "supplier": "Chariot Energy",
@@ -3146,7 +5410,15 @@
       "logo": "https://amerigyenergy.com/wp-content/uploads/2020/03/chariot.png",
       "service_area": "centerpoint",
       "plan_name": "Lumen 12",
-      "source": "chariot_api"
+      "source": "chariot_api",
+      "p500": 25.1,
+      "p1000": 24.1,
+      "p2000": 23.6,
+      "usage_sensitive": false,
+      "etf": "$15",
+      "efl_url": "",
+      "tos_url": "",
+      "yrac_url": ""
     },
     {
       "supplier": "Chariot Energy",
@@ -3157,7 +5429,15 @@
       "logo": "https://amerigyenergy.com/wp-content/uploads/2020/03/chariot.png",
       "service_area": "centerpoint",
       "plan_name": "Lumen 24",
-      "source": "chariot_api"
+      "source": "chariot_api",
+      "p500": 25.1,
+      "p1000": 24.1,
+      "p2000": 23.6,
+      "usage_sensitive": false,
+      "etf": "$15",
+      "efl_url": "",
+      "tos_url": "",
+      "yrac_url": ""
     },
     {
       "supplier": "Chariot Energy",
@@ -3168,7 +5448,15 @@
       "logo": "https://amerigyenergy.com/wp-content/uploads/2020/03/chariot.png",
       "service_area": "centerpoint",
       "plan_name": "Lumen 36",
-      "source": "chariot_api"
+      "source": "chariot_api",
+      "p500": 25.1,
+      "p1000": 24.1,
+      "p2000": 23.6,
+      "usage_sensitive": false,
+      "etf": "$15",
+      "efl_url": "",
+      "tos_url": "",
+      "yrac_url": ""
     },
     {
       "supplier": "Chariot Energy",
@@ -3179,7 +5467,15 @@
       "logo": "https://amerigyenergy.com/wp-content/uploads/2020/03/chariot.png",
       "service_area": "centerpoint",
       "plan_name": "TXPowerSwitch20 12",
-      "source": "chariot_api"
+      "source": "chariot_api",
+      "p500": 27.1,
+      "p1000": 26.6,
+      "p2000": 26.4,
+      "usage_sensitive": false,
+      "etf": "$99",
+      "efl_url": "",
+      "tos_url": "",
+      "yrac_url": ""
     },
     {
       "supplier": "Chariot Energy",
@@ -3190,7 +5486,15 @@
       "logo": "https://amerigyenergy.com/wp-content/uploads/2020/03/chariot.png",
       "service_area": "centerpoint",
       "plan_name": "Rise 36",
-      "source": "chariot_api"
+      "source": "chariot_api",
+      "p500": 32.0,
+      "p1000": 28.5,
+      "p2000": 26.8,
+      "usage_sensitive": false,
+      "etf": "$15",
+      "efl_url": "",
+      "tos_url": "",
+      "yrac_url": ""
     },
     {
       "supplier": "Chariot Energy",
@@ -3201,7 +5505,15 @@
       "logo": "https://amerigyenergy.com/wp-content/uploads/2020/03/chariot.png",
       "service_area": "centerpoint",
       "plan_name": "Rise 36 - NE",
-      "source": "chariot_api"
+      "source": "chariot_api",
+      "p500": 32.0,
+      "p1000": 28.5,
+      "p2000": 26.8,
+      "usage_sensitive": false,
+      "etf": "",
+      "efl_url": "",
+      "tos_url": "",
+      "yrac_url": ""
     },
     {
       "supplier": "Chariot Energy",
@@ -3212,7 +5524,15 @@
       "logo": "https://amerigyenergy.com/wp-content/uploads/2020/03/chariot.png",
       "service_area": "centerpoint",
       "plan_name": "Rise 24 - NE",
-      "source": "chariot_api"
+      "source": "chariot_api",
+      "p500": 32.2,
+      "p1000": 28.7,
+      "p2000": 27.0,
+      "usage_sensitive": false,
+      "etf": "",
+      "efl_url": "",
+      "tos_url": "",
+      "yrac_url": ""
     },
     {
       "supplier": "Chariot Energy",
@@ -3223,7 +5543,15 @@
       "logo": "https://amerigyenergy.com/wp-content/uploads/2020/03/chariot.png",
       "service_area": "centerpoint",
       "plan_name": "Rise 12",
-      "source": "chariot_api"
+      "source": "chariot_api",
+      "p500": 34.2,
+      "p1000": 30.7,
+      "p2000": 29.0,
+      "usage_sensitive": false,
+      "etf": "$15",
+      "efl_url": "",
+      "tos_url": "",
+      "yrac_url": ""
     },
     {
       "supplier": "Chariot Energy",
@@ -3234,7 +5562,15 @@
       "logo": "https://amerigyenergy.com/wp-content/uploads/2020/03/chariot.png",
       "service_area": "centerpoint",
       "plan_name": "Rise 12 - NE",
-      "source": "chariot_api"
+      "source": "chariot_api",
+      "p500": 34.2,
+      "p1000": 30.7,
+      "p2000": 29.0,
+      "usage_sensitive": false,
+      "etf": "",
+      "efl_url": "",
+      "tos_url": "",
+      "yrac_url": ""
     },
     {
       "supplier": "Chariot Energy",
@@ -3245,7 +5581,15 @@
       "logo": "https://amerigyenergy.com/wp-content/uploads/2020/03/chariot.png",
       "service_area": "centerpoint",
       "plan_name": "Rise 18",
-      "source": "chariot_api"
+      "source": "chariot_api",
+      "p500": 34.2,
+      "p1000": 30.7,
+      "p2000": 29.0,
+      "usage_sensitive": false,
+      "etf": "$15",
+      "efl_url": "",
+      "tos_url": "",
+      "yrac_url": ""
     },
     {
       "supplier": "Chariot Energy",
@@ -3256,7 +5600,15 @@
       "logo": "https://amerigyenergy.com/wp-content/uploads/2020/03/chariot.png",
       "service_area": "centerpoint",
       "plan_name": "Rise 18 - NE",
-      "source": "chariot_api"
+      "source": "chariot_api",
+      "p500": 34.2,
+      "p1000": 30.7,
+      "p2000": 29.0,
+      "usage_sensitive": false,
+      "etf": "",
+      "efl_url": "",
+      "tos_url": "",
+      "yrac_url": ""
     },
     {
       "supplier": "Chariot Energy",
@@ -3267,7 +5619,15 @@
       "logo": "https://amerigyenergy.com/wp-content/uploads/2020/03/chariot.png",
       "service_area": "lubbock",
       "plan_name": "Rise 36",
-      "source": "chariot_api"
+      "source": "chariot_api",
+      "p500": 34.3,
+      "p1000": 31.6,
+      "p2000": 30.2,
+      "usage_sensitive": false,
+      "etf": "$15",
+      "efl_url": "",
+      "tos_url": "",
+      "yrac_url": ""
     },
     {
       "supplier": "Chariot Energy",
@@ -3278,7 +5638,15 @@
       "logo": "https://amerigyenergy.com/wp-content/uploads/2020/03/chariot.png",
       "service_area": "centerpoint",
       "plan_name": "TOU_NMF h22",
-      "source": "chariot_api"
+      "source": "chariot_api",
+      "p500": 445.1,
+      "p1000": 444.6,
+      "p2000": 444.4,
+      "usage_sensitive": false,
+      "etf": "$150",
+      "efl_url": "",
+      "tos_url": "",
+      "yrac_url": ""
     },
     {
       "supplier": "Chariot Energy",
@@ -3289,7 +5657,15 @@
       "logo": "https://amerigyenergy.com/wp-content/uploads/2020/03/chariot.png",
       "service_area": "centerpoint",
       "plan_name": "TOU_NMF",
-      "source": "chariot_api"
+      "source": "chariot_api",
+      "p500": 445.1,
+      "p1000": 444.6,
+      "p2000": 444.4,
+      "usage_sensitive": false,
+      "etf": "$150",
+      "efl_url": "",
+      "tos_url": "",
+      "yrac_url": ""
     }
   ]
 }
