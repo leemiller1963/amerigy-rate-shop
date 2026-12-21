@@ -34,6 +34,12 @@ jobs:
 
       - name: Run rate fetcher
         run: python amerigy_rate_scraper.py
+        env:
+          BKV_API_KEY: ${{ secrets.BKV_API_KEY }}
+          CHARIOT_API_KEY: ${{ secrets.CHARIOT_API_KEY }}
+          ATLANTIC_USER: ${{ secrets.ATLANTIC_USER }}
+          ATLANTIC_PASS: ${{ secrets.ATLANTIC_PASS }}
+          APGE_API_KEY: ${{ secrets.APGE_API_KEY }}
         # Falls back to manual rates automatically if live API is unreachable
 
       - name: Commit and push updated rates
