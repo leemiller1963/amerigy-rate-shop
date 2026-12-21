@@ -5,6 +5,9 @@ on:
     - cron: '0 13 * * *'   # 7AM CT
     - cron: '0 1 * * *'    # 7PM CT
   workflow_dispatch:        # manual trigger from GitHub UI
+  push:
+    branches: [main]
+    paths: ['amerigy_rate_scraper.py', 'prerender.py']   # refresh rates when the scraper changes
 
 env:
   FORCE_JAVASCRIPT_ACTIONS_TO_NODE24: true

@@ -787,84 +787,189 @@ FALLBACK_PLANS = [
 ]
 
 
+# ── THINK ENERGY (Amerigy referral link: enroll.thinkenergy.com/?referralType=amerigy) ──
+THINK_API_URL = "https://api.thinkenergy.onproton.io/enrollment/get_tdsps_and_offers"
+THINK_CHANNEL = "amerigy"
+THINK_TDSP_TO_AREA = {
+    "oncor": "oncor", "centerpoint": "centerpoint", "aep": "aep",
+    "tnmp": "tnmp", "texas-new mexico": "tnmp", "lubbock": "lubbock",
+}
+AREA_ZIPS = {
+    "oncor": ["75901"], "centerpoint": ["77002"], "aep": ["79601", "78401"],
+    "tnmp": ["76528"], "lubbock": ["79401"],
+}
+
+
+def _think_area(tdsp):
+    t = ((tdsp.get("edi_name") or "") + " " + (tdsp.get("name") or "")).lower()
+    for k, v in THINK_TDSP_TO_AREA.items():
+        if k in t:
+            return v
+    return None
+
+
+def fetch_think_plans():
+    """Think Energy offers exactly as the Amerigy referral link shows them."""
+    cfg = SUPPLIER_CONFIG["think energy"]
+    plans, seen = [], set()
+    for area_key, zips in AREA_ZIPS.items():
+        for z in zips:
+            try:
+                r = requests.post(THINK_API_URL, timeout=20, json={
+                    "postal_code": z, "promoCode": "default", "locale": "en",
+                    "sales_channel": THINK_CHANNEL})
+                if r.status_code != 200:
+                    print(f"  Think {z}: HTTP {r.status_code}")
+                    continue
+                data = r.json()
+            except Exception as e:
+                print(f"  Think {z}: {e}")
+                continue
+            for t in data.get("tdsps") or []:
+                area = _think_area(t) or area_key
+                for o in t.get("offers") or []:
+                    if (o.get("product_type") or "").lower() != "fixed":
+                        continue
+                    try:
+                        term = int(o.get("term_months") or 0)
+                    except ValueError:
+                        continue
+                    if term < 12:
+                        continue
+                    key = (area, o.get("rate_id"))
+                    if key in seen:
+                        continue
+                    seen.add(key)
+                    try:
+                        disp = json.loads(o.get("display") or "{}")
+                        bill = json.loads(o.get("billing") or "{}")
+                        meta = json.loads(o.get("meta_data") or "{}")
+                    except ValueError:
+                        disp, bill, meta = {}, {}, {}
+                    avg = disp.get("average_rate") or {}
+                    p5, p10, p20 = cents(avg.get("500kWh")), cents(avg.get("1000kWh")), cents(avg.get("2000kWh"))
+                    if not p20:
+                        continue
+                    etf_d = bill.get("early_termination_fee") or {}
+                    etf = money(etf_d.get("amount"))
+                    etf_txt = ""
+                    if etf:
+                        etf_txt = f"${etf:,.0f} per month left" if "month" in str(etf_d.get("type", "")).lower() else f"${etf:,.0f}"
+                    docs = {}
+                    try:
+                        for d in json.loads(o.get("documents") or "[]"):
+                            docs[(d.get("name") or "").upper()] = d.get("location")
+                    except ValueError:
+                        pass
+                    plan = add_points({
+                        "supplier": "Think Energy", "term": term, "rate": round(p20, 1),
+                        "renewable_pct": int(meta.get("green_percentage") or 0),
+                        "enroll_url": cfg["enroll_url"], "logo": cfg["logo"],
+                        "service_area": area, "plan_name": o.get("name", ""),
+                        "source": "think_api",
+                    }, p5, p10, p20, etf=etf_txt,
+                       efl=docs.get("EFL"), tos=docs.get("TOS"), yrac=docs.get("YRAC"))
+                    # Thermostat plans carry a monthly bill credit and need a smart thermostat
+                    if "thermostat" in (o.get("name") or "").lower():
+                        plan["usage_sensitive"] = True
+                    plans.append(plan)
+    print(f"  Think API total: {len(plans)} plans")
+    return plans
+
+
+# ── PAYLESS POWER (Amerigy agent link: account.paylesspower.com/enroll/318875) ──
+PAYLESS_BASE = "https://account.paylesspower.com/api/enrollment"
+PAYLESS_AGENT = "318875"
+PAYLESS_UTIL_TO_AREA = {"onc": "oncor", "ctp": "centerpoint", "aen": "aep", "aec": "aep",
+                        "tnm": "tnmp", "lub": "lubbock"}
+
+
+def fetch_payless_plans():
+    """Payless Power products as the Amerigy agent link (318875) shows them."""
+    cfg = SUPPLIER_CONFIG["payless power"]
+    H = {"User-Agent": "Mozilla/5.0", "Accept": "application/json"}
+    plans, done = [], set()
+    for area_key, zips in AREA_ZIPS.items():
+        for z in zips:
+            try:
+                utils = requests.get(f"{PAYLESS_BASE}/utilities", params={"zipCode": z}, headers=H, timeout=20).json()
+            except Exception as e:
+                print(f"  Payless {z}: {e}")
+                continue
+            for u in (utils if isinstance(utils, list) else []):
+                uid = u.get("id")
+                if not uid or uid in done:
+                    continue
+                done.add(uid)
+                area = PAYLESS_UTIL_TO_AREA.get(uid, area_key)
+                try:
+                    prods = requests.get(f"{PAYLESS_BASE}/products", headers=H, timeout=20, params={
+                        "utilityId": uid, "agentId": PAYLESS_AGENT, "languageId": "en"}).json()
+                except Exception as e:
+                    print(f"  Payless {uid}: {e}")
+                    continue
+                if not isinstance(prods, list):
+                    print(f"  Payless {uid}: no products ({str(prods)[:80]})")
+                    continue
+                for p in prods:
+                    if not isinstance(p, dict):
+                        continue
+                    try:
+                        term = int(p.get("term") or 0)
+                    except ValueError:
+                        continue
+                    if term < 12:
+                        continue
+                    pr = p.get("price") or {}
+                    p5, p10, p20 = (cents(pr.get("price500Kwh"), 5), cents(pr.get("price1000Kwh"), 5),
+                                    cents(pr.get("price2000Kwh"), 5))
+                    if not p20:
+                        continue
+                    etf = money(p.get("earlyTerminationFee"))
+                    docs = {}
+                    for d in p.get("documents") or []:
+                        if (d.get("languageId") or "en") == "en":
+                            docs.setdefault((d.get("documentTypeId") or "").upper(), d.get("documentURL"))
+                    name = (p.get("name") or "").title().replace(" - ", " ")
+                    plan = add_points({
+                        "supplier": "Payless Power", "term": term, "rate": round(p20, 1),
+                        "renewable_pct": 100 if p.get("green") else 0,
+                        "enroll_url": cfg["enroll_url"], "logo": cfg["logo"],
+                        "service_area": area, "plan_name": name,
+                        "source": "payless_api",
+                    }, p5, p10, p20, etf=(f"${etf:,.0f}" if etf else ""),
+                       efl=docs.get("EFL"), tos=docs.get("TOS"), yrac=docs.get("YRAC"))
+                    if money(pr.get("monthlyCreditAmount")):
+                        plan["usage_sensitive"] = True
+                    plans.append(plan)
+    print(f"  Payless API total: {len(plans)} plans")
+    return plans
+
+
 # ── MAIN BUILD FUNCTION ────────────────────────────────────────────────────────
 
 def build_rates_json():
-    print("Fetching BKV rates from Broker API...")
-    bkv_plans = fetch_bkv_plans()
-
-    print("Fetching Chariot rates from Broker API...")
-    chariot_plans = fetch_chariot_plans()
-
-    print("Fetching Atlantex rates from Broker API...")
-    atlantic_plans = fetch_atlantic_plans()
-
-    print("Fetching APG&E rates from Broker API...")
-    apge_plans = fetch_apge_plans()
-
-    print("Downloading Power to Choose CSV...")
-    raw = fetch_all_ptc_plans()
-
-    if raw:
-        matched = process_ptc_plans(raw, exclude=["BKV Energy", "APG&E", "Chariot Energy", "Atlantex Power", "Clean Sky Energy"])
-        if matched:
-            # Show summary by area
-            from collections import Counter
-            area_counts = Counter(p["service_area"] for p in matched)
-            supplier_counts = Counter(p["supplier"] for p in matched)
-            for area_key, label in SERVICE_AREA_LABELS.items():
-                count = area_counts.get(area_key, 0)
-                print(f"  {label}: {count} plans matched")
-
-            print(f"  Suppliers: {dict(supplier_counts)}")
-            # Debug: find Clean Sky name in CSV
-            sky = sorted(set((p.get("[RepCompany]") or "").strip() for p in raw if "sky" in (p.get("[RepCompany]") or "").lower() or "clean" in (p.get("[RepCompany]") or "").lower()))
-            atlantex = sorted(set((p.get("[RepCompany]") or "").strip() for p in raw if any(x in (p.get("[RepCompany]") or "").lower() for x in ["atlantex", "ae texas", "aetexas"])))
-            if atlantex: print(f"  Atlantex variants in CSV: {atlantex}")
-            else:
-                # Broader search — anything short with "texas" 
-                broad = sorted(set((p.get("[RepCompany]") or "").strip() for p in raw if "texas" in (p.get("[RepCompany]") or "").lower() and len((p.get("[RepCompany]") or "")) < 25))
-                print(f"  Atlantex NOT found. Short Texas names in CSV: {broad}")
-            if sky: print(f"  Clean Sky variants in CSV: {sky}")
-            plans = matched + bkv_plans + apge_plans + chariot_plans + atlantic_plans
-            live_count = len(plans)
-            areas_live = list(SERVICE_AREA_LABELS.values())
-            areas_fallback = []
-        else:
-            print("  CSV fetched but 0 of our suppliers matched — check company names")
-            # Debug: show sample company names
-            companies = sorted(set(
-                (p.get("[RepCompany]") or "").strip()
-                for p in raw[:200]
-            ))
-            print(f"  Sample company names: {companies[:20]}")
-            # Also print actual CSV column headers
-            if raw:
-                print(f"  CSV columns: {list(raw[0].keys())}")
-            # Show sample RepCompany and TduCompanyName values
-            companies2 = sorted(set((p.get("[RepCompany]") or "").strip() for p in raw if p.get("[RepCompany]","").strip()))
-            tdus = sorted(set((p.get("[TduCompanyName]") or "").strip() for p in raw if p.get("[TduCompanyName]","").strip()))
-            print(f"  Sample [RepCompany]: {companies2[:15]}")
-            print(f"  All [TduCompanyName]: {tdus}")
-            plans = FALLBACK_PLANS.copy()
-            live_count = 0
-            areas_live = []
-            areas_fallback = list(SERVICE_AREA_LABELS.values())
+    # Every price comes from the supplier's own Amerigy broker feed or Amerigy
+    # referral link, so what a shopper sees is what that link offers.
+    # Power to Choose is no longer used for prices.
+    plans = []
+    for label, fn in [("BKV", fetch_bkv_plans), ("Chariot", fetch_chariot_plans),
+                      ("Atlantex", fetch_atlantic_plans), ("APG&E", fetch_apge_plans),
+                      ("Think Energy", fetch_think_plans), ("Payless Power", fetch_payless_plans)]:
+        print(f"Fetching {label} rates (Amerigy link)...")
+        try:
+            plans += fn()
+        except Exception as e:
+            print(f"  {label} failed: {e}")
+    live_count = len(plans)
+    if plans:
+        areas_live = list(SERVICE_AREA_LABELS.values())
+        areas_fallback = []
     else:
-        print("  CSV fetch failed — using manual fallback")
-        plans = FALLBACK_PLANS.copy()
-        live_count = 0
+        print("  No live supplier data — using manual fallback")
+        plans = [p for p in FALLBACK_PLANS if p.get("supplier") != "Frontier Utilities"]
         areas_live = []
         areas_fallback = list(SERVICE_AREA_LABELS.values())
-
-    # Adjust rates: add 1¢ broker margin to PTC suppliers
-    # BKV and Think Energy already return correct broker pricing via their APIs
-    for p in plans:
-        if p["supplier"] not in ("Think Energy", "BKV Energy", "APG&E", "Chariot Energy", "Atlantex Power") and p.get("source") not in ("bkv_api", "apge_api", "chariot_api", "atlantic_api"):
-            p["rate"] = round(p["rate"] + 1.0, 1)
-            for k in ("p500", "p1000", "p2000"):
-                if p.get(k):
-                    p[k] = round(p[k] + 1.0, 2)
 
     # Remove plans under 12 months — Amerigy focuses on longer-term contracts
     plans = [p for p in plans if p["term"] >= 12]
@@ -885,7 +990,7 @@ def build_rates_json():
     output = {
         "updated_at":           now.strftime("%Y-%m-%dT%H:%M:%SZ"),
         "updated_display":      now.strftime("%I:%M %p UTC, %B %d, %Y").lstrip("0").replace(" 0", " "),
-        "source":               "powertochoose" if live_count else "fallback",
+        "source":               "amerigy_links" if live_count else "fallback",
         "service_areas_live":   areas_live,
         "service_areas_fallback": areas_fallback,
         "usage_kwh":            2000,
