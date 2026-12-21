@@ -112,6 +112,7 @@
   .tag { font-size: 11px; font-weight: 700; padding: 2px 8px; border-radius: 100px; background: var(--green-lt); color: var(--green); }
   .tag.warn { background: var(--amber-lt); color: var(--amber); }
   .tag.plain { background: var(--primary-lt); color: var(--primary); }
+  .tag.ours { background: var(--primary); color: #fff; }
 
   .list-tools { display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; margin-bottom: 10px; }
   .list-tools h3 { font-size: 19px; }
@@ -347,7 +348,7 @@ var amxLeadSent=false;window.addEventListener('message',function(e){try{if(amxLe
     <h2>How we price plans for you</h2>
     <div class="how">
       <div><h3>Your usage, not ours</h3><p>An advertised rate is only true at one usage level. We work out the bill at the usage you pick, month by month, with summer higher than spring and fall.</p></div>
-      <div><h3>No gimmick plans up top</h3><p>Plans with bill credits or minimum-usage fees can look cheap and cost more. We keep them out of your top three and flag them in the list.</p></div>
+      <div><h3>No gimmick plans up top</h3><p>Plans with bill credits or minimum-usage fees can look cheap and cost more. We keep them out of your top three and flag them in the list. Plans marked ★ Amerigy pick come from suppliers we know and trust for service; the full list is always in price order.</p></div>
       <div><h3>A real person if you want one</h3><p>Our brokers live in the towns they serve. Pick a plan and enroll online, or have a broker finish it for you.</p></div>
     </div>
   </div>
@@ -392,6 +393,11 @@ var amxLeadSent=false;window.addEventListener('message',function(e){try{if(amxLe
    saves the shopper's contact info and chosen plan before they leave for the
    supplier's site. Leave blank to skip that step.                          */
 const LEAD_WEBHOOK = '';
+// Suppliers marked "Amerigy pick". In each top-3 slot, an Amerigy-pick plan is shown
+// instead of a cheaper plan when it costs no more than PICK_GAP dollars a month extra.
+// The full list below always stays in price order.
+const AMERIGY_PICKS = ['BKV Energy', 'APG&E'];
+const PICK_GAP = 5;
 
 const AREAS = {
   oncor:       { label: 'Oncor',                 where: 'Dallas–Fort Worth, East and Central Texas' },
@@ -537,6 +543,7 @@ function docLinks(p) {
 }
 function tags(p) {
   const t = [];
+  if (isPick(p)) t.push('<span class="tag ours">★ Amerigy pick</span>');
   if (p.tricky) t.push('<span class="tag warn">Bill depends on hitting a usage target</span>');
   else t.push('<span class="tag">No bill credits</span>');
   t.push('<span class="tag plain">Fixed rate</span>');
@@ -544,6 +551,7 @@ function tags(p) {
   else if (p.green > 0) t.push(`<span class="tag">${p.green}% renewable</span>`);
   return t.join('');
 }
+function isPick(p) { return AMERIGY_PICKS.includes(p.supplier) && !p.tricky; }
 function logo(p) { return p.logo ? `<img src="${esc(p.logo)}" alt="${esc(p.supplier)}" loading="lazy" onerror="this.style.display='none'">` : ''; }
 
 function renderPicks() {
@@ -551,8 +559,13 @@ function renderPicks() {
   const box = document.getElementById('picks');
   if (!all.length) { box.innerHTML = ''; return; }
   const used = new Set(), picks = [];
-  const take = (why, list) => { const p = list.find(x => !used.has(x.id)); if (p) { used.add(p.id); picks.push([why, p]); } };
-  take('Lowest estimated cost', all);
+  const take = (why, list) => {
+    const open = list.filter(x => !used.has(x.id)); if (!open.length) return;
+    let p = open[0];
+    if (!isPick(p)) { const ours = open.find(x => isPick(x) && x.monthly - open[0].monthly <= PICK_GAP); if (ours) p = ours; }
+    used.add(p.id); picks.push([why, p]);
+  };
+  take('Best overall', all);
   take('Longest price lock', all.filter(p => p.term >= 24));
   take('Best 12-month plan', all.filter(p => p.term === 12));
   if (picks.length < 3) take('Also worth a look', all);
@@ -582,6 +595,7 @@ function renderList() {
   const rows = list.slice(0, S.shown).map(p => `
     <div class="row">
       <div class="c-plan"><div class="sup">${logo(p)}<div class="nm">${esc(p.supplier)}<small>${esc(p.name)}</small></div></div>
+        ${isPick(p) ? '<div class="tagrow" style="margin-top:6px"><span class="tag ours">★ Amerigy pick</span></div>' : ''}
         <div class="docs" style="margin-top:6px">${docLinks(p)}</div></div>
       <div><div class="big">${$(p.monthly)}</div><div class="sm">/mo avg · ${$(p.annual)}/yr</div></div>
       <div><b>${p.cents.toFixed(1)}¢</b><div class="sm">per kWh</div></div>
