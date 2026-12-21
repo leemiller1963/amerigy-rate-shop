@@ -869,6 +869,16 @@ def build_rates_json():
     # Remove plans under 12 months — Amerigy focuses on longer-term contracts
     plans = [p for p in plans if p["term"] >= 12]
 
+    # Drop exact repeats (same supplier, plan, term, area and prices)
+    seen, unique = set(), []
+    for p in plans:
+        k = (p["supplier"], p.get("plan_name"), p["term"], p.get("service_area"),
+             p.get("p500"), p.get("p1000"), p.get("p2000"), p["rate"])
+        if k not in seen:
+            seen.add(k)
+            unique.append(p)
+    plans = unique
+
     plans.sort(key=lambda x: (x["rate"], x["term"]))
 
     now = datetime.now(timezone.utc)
